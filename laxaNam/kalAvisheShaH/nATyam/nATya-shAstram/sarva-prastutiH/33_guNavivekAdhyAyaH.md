@@ -3,6 +3,11 @@ title = "३३ गुणविवेकाध्यायः"
 
 +++
 
+**॥ श्रीः ॥**
+
+
+**अथ त्रयस्त्रिंशोऽध्यायः ।**
+
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>अभिनवगुप्तः - अवतारिका</summary>
@@ -22,9 +27,10 @@ title = "३३ गुणविवेकाध्यायः"
 
 <pb n="399"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १ गुणात्</summary>
 
-**॥
+गुणात् प्रवर्तते गानं दोषं चै (षाच्चै)व निरस्यते ।  
+तस्माद् यत्नेन विज्ञेयौ गुण-दोषौ समासतः ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -36,56 +42,13 @@ title = "३३ गुणविवेकाध्यायः"
 
 <details><summary>मूलम्</summary>
 
-**॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-श्रीः ॥**
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-श्रीः ॥**
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-अथ **केचित्** मन्यन्ते ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-**अथ त्रयस्त्रिंशो ऽध्यायः ।**
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-**अथ त्रयस्त्रिंशोऽध्यायः ।**
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १ गुणात्</summary>
-
-गुणात् प्रवर्तते गानं दोषं चै (षाच्चै)व निरस्यते ।  
-तस्माद् यत्नेन विज्ञेयौ गुण-दोषौ समासतः ॥ १ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
 गुणात् प्रवर्तते गानं दोषं चै (षाच्चै)व निरस्यते ।  
 तस्माद् यत्नेन विज्ञेयौ गुणदोषौ समासतः ॥ १ ॥
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
+
+अथ **केचित्** मन्यन्ते ।
 
 उपरञ्जनात्मनि गान एव सुतरां गुणग्रहणं दोषाववर्जनं चादृत्य उपरञ्जनप्राणं  
 हि गानम् ।

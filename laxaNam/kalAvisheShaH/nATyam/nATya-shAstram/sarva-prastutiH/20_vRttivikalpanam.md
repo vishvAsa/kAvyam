@@ -21,52 +21,14 @@ title = "२० वृत्तिविकल्पनम्"
 
 <pb n="083"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-**श्रीगण-पतये नमः**
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-1\. I shall now narrate fully (lit. from the beginning) the [story of the] rise of Styles (*vṛtti*) and [in relation to them] the origin and the formation of dramas.[^mg22_1_1]
-
-[^mg22_1_1]: Sāgaranandin explains the vṛtti differently. See NL, 1044ff.
-</details>
-
 <details><summary>मूलम्</summary>
 
 **श्रीगणपतये नमः**
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-**नाट्य-शास्त्रम्**
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-**नाट्यशास्त्रम्**
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-विंशो ऽध्यायः
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-विंशोऽध्यायः[^p083_m_1]
-
-[^p083_m_1]: जादिबान्तेषु द्वाविंशोऽध्यायः, **चयट** N - एकविंशोऽध्यायः **भ**-- एकोनविंशोऽध्यायः
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>

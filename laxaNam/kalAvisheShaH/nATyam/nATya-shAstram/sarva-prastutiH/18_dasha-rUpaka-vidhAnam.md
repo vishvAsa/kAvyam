@@ -5,7 +5,6 @@ title = "१८ दश-रूपक-विधानम्"
 
 **श्रीः**
 
-
 **नाट्यशास्त्रम्**
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -19,20 +18,6 @@ title = "१८ दश-रूपक-विधानम्"
 </details>
 
 <pb n="406"/>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अष्टादशो ऽध्यायः
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-1\. I shall now describe the division of plays into ten classes[^mg20_1_1] with their names, functions and modes of production.
-
-[^mg20_1_1]: Early writers on the subject like Kohala mentioned additional types of play such as, Saṭṭaka, Toṭaka and Rāsaka (Ag.). Bhoja ignores Toṭaka and recognizes only twelve kinds of play including the Nāṭikā mentioned in the NŚ. See V. Raghavan, Śr. Pr. p. 27.
-</details>
 
 <details><summary>मूलम्</summary>
 

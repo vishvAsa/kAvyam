@@ -5,7 +5,6 @@ title = "१३ कक्ष्यावृत्ति-धर्म्यभि
 
 **श्रीः**
 
-
 **नाट्यशास्त्रम्**
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -80,20 +79,6 @@ title = "१३ कक्ष्यावृत्ति-धर्म्यभि
 </details>
 
 <pb n="196"/>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-त्रयोदशो ऽध्यायः+
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-1.[^mg14_1_1] One should fix the Zones [of the stage] after knowing the division of three [kinds of] playhouse, that have been mentioned before by me.
-
-[^mg14_1_1]: See II. 630.
-</details>
 
 <details><summary>मूलम्</summary>
 

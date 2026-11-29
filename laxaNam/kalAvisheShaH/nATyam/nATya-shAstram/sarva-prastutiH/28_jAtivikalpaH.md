@@ -5,7 +5,6 @@ title = "२८ जातिविकल्पः"
 
 **श्रीरस्तु**
 
-
 **भरतमुनिप्रणीतं**
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -43,18 +42,6 @@ title = "२८ जातिविकल्पः"
 </details>
 
 <pb n="001"/>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-**नाटयशास्त्रम्**
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-I shall now explain the formal aspects (lit. rule) of the instrumental music (*ātodya*). They are as follows:
-</details>
 
 <details><summary>मूलम्</summary>
 
@@ -102,20 +89,6 @@ I shall now explain the formal aspects (lit. rule) of the instrumental music (*�
 
 किंच ।
 </details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-**अष्टाविंशो ऽध्यायः**
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-**अष्टाविंशोऽध्यायः[^p001_m_1]**
-
-[^p001_m_1]: **भ**-- पञ्चविंशः र-- N सप्तविंशः **नच**--एकोनविंशः 1a. N--आतोद्यमिदानीं वक्ष्यामः
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>

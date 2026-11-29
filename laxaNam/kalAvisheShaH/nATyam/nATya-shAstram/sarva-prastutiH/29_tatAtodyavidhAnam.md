@@ -15,22 +15,6 @@ title = "२९ ततातोद्यविधानम्"
 
 <pb n="067"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-**अथैकोनत्रिंशो ऽध्यायः**
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-1\. The Ṣaḍjodīcyavatī and the Ṣaḍjamadhyā should be applied in the Erotic and the Comic Sentiments respectively because Madhyama and Pañcama[^mg29_1_1] are amplified in them.[^mg29_2_2]
-
-[^mg29_1_1]: The notes marked-out for amplification are the Aṃśa notes of the Jātis (See 15 below). In the present case, Madhyama only is the Aṃśa note of the Ṣaḍjodīcyavatī (°cyavā), and while both Madhyama and Pañcama are such notes to the Ṣaḍjamadhyā. See XXVIII, 84, 91.
-
-[^mg29_2_2]: As songs included in the performance of a play, were to serve its principal purpose which was the evocation of Sentiments, the author discusses here how Jātis can be applied for this purpose. The seven notes which have already been assigned to different Sentiments (XIX. 31-40), played an important part in this connexion. All these ultimately led to the formation of the Rāgas of the later Indian Music, in which the particular melody-types were meant not only to create a Sentiment appropriate to a situation in a play, but also to act on the hearers’ emotion in such a way that they might experience in imagination the particular situations described in isolated songs as well.
-</details>
-
 <details><summary>मूलम्</summary>
 
 **अथैकोनत्रिंशोऽध्यायः[^p067_m_1]**

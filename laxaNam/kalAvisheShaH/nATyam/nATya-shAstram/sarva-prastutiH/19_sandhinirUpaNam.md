@@ -20,22 +20,6 @@ title = "१९ सन्धिनिरूपणम्"
 
 <pb n="001"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-श्रीगण-पतये नमः
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-1\. The Plot (*itivṛtta*)[^mg21_1_1] has been called the body of the drama (lit. poem). It is known to be divided into five Segments (*sandhi*)[^mg21_2_2].
-
-[^mg21_1_1]: Also called vastu. Cf. DR, 1. II, SD. 294-295.
-
-[^mg21_2_2]: See DR. I, 22-23. Cf. SD, 330 and etc. See also NL. 216-217.
-</details>
-
 <details><summary>मूलम्</summary>
 
 श्रीगणपतये नमः
@@ -44,32 +28,8 @@ title = "१९ सन्धिनिरूपणम्"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-**नाट्य-शास्त्रम्**
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-**नाट्यशास्त्रम्**
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-एकोन-विंशो ऽध्यायः
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-एकोनविंशोऽध्यायः[^p001_m_1]
-
-[^p001_m_1]: **भ**-- अत्राध्यायविभागो नास्ति **ट**-- विंशोऽध्यायः जादिबान्तेषु यसंज्ञके च एकविंशः
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
