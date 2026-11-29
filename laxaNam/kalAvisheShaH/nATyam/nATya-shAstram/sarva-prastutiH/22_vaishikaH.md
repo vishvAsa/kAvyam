@@ -1134,7 +1134,7 @@ title = "२२ वैशिकः"
 <details><summary>मूलम्</summary>
 
 माल्याच्छादनभूषण[^p159_m_3] विलेपनानामनादरन्यासः ।  
-स्वल्पोऽपि परां[^p159_m_4] शोभां [^p159_m_5]जनयति [^p159_m_6]यस्मात्तु विच्छित्तिः ।। १६ ।
+स्वल्पोऽपि परां[^p159_m_4] शोभां [^p159_m_5]जनयति [^p159_m_6]यस्मात्तु विच्छित्तिः ।। १६ ।।
 
 [^p159_m_3]: **ड** -- विभूषा
 
@@ -1164,7 +1164,7 @@ title = "२२ वैशिकः"
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 </details>
 
@@ -2255,7 +2255,7 @@ title = "२२ वैशिकः"
 <details><summary>मूलम्</summary>
 
 वाक्यार्थो वाक्यं वा [^p169_m_1]सत्त्वाङ्गैः 1सत्त्वाङ्गैः सूच्यते यदा पूर्वम् ।  
-पश्चा[^p169_m_2]द्वाक्याभिनयः [^p169_m_3]सूचेत्यभिसंज्ञिता सा तु ।। ४५ ।
+पश्चा[^p169_m_2]द्वाक्याभिनयः [^p169_m_3]सूचेत्यभिसंज्ञिता सा तु ।। ४५ ।।
 
 [^p169_m_1]: **न** -- सर्वाङ्गैः
 
@@ -2390,7 +2390,7 @@ title = "२२ वैशिकः"
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 </details>
 
@@ -3053,7 +3053,7 @@ title = "२२ वैशिकः"
 <details><summary>मूलम्</summary>
 
 इदं कुरु गृहाणेति ह्युपदेशः प्रकीर्तितः[^p177_m_4] ।  
-5aअन्यार्थकथनं यत् स्यात्[^p177_m_5] सोऽपदेशः प्रकीर्तितः[^p177_m_6] ।। ५९ ।
+5aअन्यार्थकथनं यत् स्यात्[^p177_m_5] सोऽपदेशः प्रकीर्तितः[^p177_m_6] ।। ५९ ।।
 
 [^p177_m_4]: **ड**--N इदमुपदेश इति स्मृतः 5a N: अन्यार्थकथनं यत्तु
 
@@ -3090,7 +3090,7 @@ title = "२२ वैशिकः"
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 </details>
 
@@ -3658,7 +3658,7 @@ title = "२२ वैशिकः"
 <details><summary>मूलम्</summary>
 
 अनेन लक्ष्यते यस्मात्[^p181_m_11] प्रयोगः कर्म चैव हि[^p181_m_12] ।  
-तस्माल्लक्षणमेतद्धि नाट्येऽस्मिन् संप्रयोजितम्[^p181_m_13] ।। ७९ ।
+तस्माल्लक्षणमेतद्धि नाट्येऽस्मिन् संप्रयोजितम्[^p181_m_13] ।। ७९ ।।
 
 [^p181_m_11]: **ब**--यस्मिन्
 
@@ -3691,7 +3691,7 @@ title = "२२ वैशिकः"
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 </details>
 
@@ -3818,7 +3818,7 @@ title = "२२ वैशिकः"
 <details><summary>मूलम्</summary>
 
 किंचिदाकुञ्चिते नेत्रे कृत्वा भ्रूक्षेपमेव च[^p183_m_1] ।  
-तथांऽसगण्डयोः स्पर्शात् स्पर्शमेव विनिर्दिशेत् ।। ८३ ।
+तथांऽसगण्डयोः स्पर्शात् स्पर्शमेव विनिर्दिशेत् ।। ८३ ।।
 
 [^p183_m_1]: **ज**-- भ्रुवोरुत्क्षेपणेन च
 
@@ -3835,7 +3835,7 @@ title = "२२ वैशिकः"
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -3886,7 +3886,7 @@ title = "२२ वैशिकः"
 <details><summary>मूलम्</summary>
 
 किंचिदाकुञ्चिते नेत्रे [^p183_m_4]कृत्वोत्फुल्लां च नासिकाम्[^p183_m_5] ।  
-एकोच्छ्वासेन चेष्टौ तु[^p183_m_6]रसगन्धौ विनिर्दिशेत् ।। ८५ ।
+एकोच्छ्वासेन चेष्टौ तु[^p183_m_6]रसगन्धौ विनिर्दिशेत् ।। ८५ ।।
 
 [^p183_m_4]: **य**-- कृत्वा फुल्लां
 
@@ -3915,7 +3915,7 @@ title = "२२ वैशिकः"
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 </details>
 
@@ -4416,7 +4416,7 @@ That which is a description of another person is called “external” (*parasth
 <details><summary>मूलम्</summary>
 
 [^p187_m_1]भूयिष्ठमेव लोकोऽयं सुखमिच्छति सर्वदा[^p187_m_2] ।  
-[^p187_m_3]सुखस्य हि स्त्रियो मूलं नाना[^p187_m_4]शीलाश्च ताः पुनः ।। ९९ ।
+[^p187_m_3]सुखस्य हि स्त्रियो मूलं नाना[^p187_m_4]शीलाश्च ताः पुनः ।। ९९ ।।
 
 [^p187_m_1]: **य** --प्रायेण सर्व......नित्यशः **च**--N सर्वः प्रायेण **ढ**--इह प्रायेण लोकोऽयं शुभमिच्छति नित्यशः
 
@@ -4460,7 +4460,7 @@ That which is a description of another person is called “external” (*parasth
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 </details>
 
@@ -4506,7 +4506,7 @@ That which is a description of another person is called “external” (*parasth
 <details><summary>मूलम्</summary>
 
 मृगमीनोष्ट्रमकर[^p187_m_6]खरसूकरवाजिनाम् ।  
-[^p187_m_7]महिषाजगवादीनां तुल्यशीलाः स्त्रियः स्मृताः ।। १०१ ।
+[^p187_m_7]महिषाजगवादीनां तुल्यशीलाः स्त्रियः स्मृताः ।। १०१ ।।
 
 [^p187_m_6]: **ढ**-- वन
 
@@ -4523,7 +4523,7 @@ That which is a description of another person is called “external” (*parasth
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 </details>
 
@@ -4729,7 +4729,7 @@ That which is a description of another person is called “external” (*parasth
 <details><summary>मूलम्</summary>
 
 नखदन्तक्षतकरी क्रोधेर्ष्याकलहप्रिया ।  
-[^p189_m_5]निशाविहारशीला च राक्षसं [^p189_m_6]शीलमाश्रिता ।। १०९ ।
+[^p189_m_5]निशाविहारशीला च राक्षसं [^p189_m_6]शीलमाश्रिता ।। १०९ ।।
 
 [^p189_m_5]: **भ** -- निशापि चारशीला या
 
@@ -4746,7 +4746,7 @@ That which is a description of another person is called “external” (*parasth
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 </details>
 
@@ -4863,7 +4863,7 @@ That which is a description of another person is called “external” (*parasth
 <details><summary>मूलम्</summary>
 
 [^p190_m_1]ऊनाधिकाङ्गुलिकरा[^p190_m_2] [^p190_m_3]रात्रौ निष्कुटचारिणी ।  
-बालोद्वेजनशीला च पिशुना [^p190_m_4]क्लिष्टभाषिणी ।। ११४ ।
+बालोद्वेजनशीला च पिशुना [^p190_m_4]क्लिष्टभाषिणी ।। ११४ ।।
 
 [^p190_m_1]: **ड** -- न्यून
 
@@ -4891,7 +4891,7 @@ That which is a description of another person is called “external” (*parasth
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 </details>
 
@@ -5888,7 +5888,7 @@ That which is a description of another person is called “external” (*parasth
 
 [^p195_m_14]त्रिविधा प्रकृतिः स्त्रीणां नानासत्त्वसमुद्भवा ।  
   
-[^p196_m_1]बाह्या चाभ्यन्तरा चैव [^p196_m_2]स्याद्बाह्याभ्यन्तरापरा ।। १५२ ।
+[^p196_m_1]बाह्या चाभ्यन्तरा चैव [^p196_m_2]स्याद्बाह्याभ्यन्तरापरा ।। १५२ ।।
 
 [^p195_m_14]: **ड**--द्विविधा
 
@@ -5918,7 +5918,7 @@ That which is a description of another person is called “external” (*parasth
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 </details>
 
@@ -5938,7 +5938,7 @@ That which is a description of another person is called “external” (*parasth
 <details><summary>मूलम्</summary>
 
 कुलीनाभ्यन्तरा ज्ञेया बाह्या वेश्याङ्गना स्मृता[^p196_m_3] ।  
-कृतशौचा तु[^p196_m_4] या नारी सा बाह्याभ्यन्तरा स्मृता ।। १५३ ।
+कृतशौचा तु[^p196_m_4] या नारी सा बाह्याभ्यन्तरा स्मृता ।। १५३ ।।
 
 [^p196_m_3]: **च** -- मता
 
@@ -5963,7 +5963,7 @@ That which is a description of another person is called “external” (*parasth
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 </details>
 
@@ -6572,7 +6572,7 @@ That which is a description of another person is called “external” (*parasth
 <details><summary>मूलम्</summary>
 
 निर्याति विशति च मुहुः[^p200_m_3] करोति चाकारमेव मदनस्य ।  
-तिष्ठति च दर्शनपथे प्रथम[^p200_m_4]स्थाने स्थिता कामे ।। १७४ ।
+तिष्ठति च दर्शनपथे प्रथम[^p200_m_4]स्थाने स्थिता कामे ।। १७४ ।।
 
 [^p200_m_3]: **भ** --निर्गच्छति प्रविशति च
 
@@ -6600,7 +6600,7 @@ That which is a description of another person is called “external” (*parasth
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 </details>
 
@@ -6970,7 +6970,7 @@ That which is a description of another person is called “external” (*parasth
 <details><summary>मूलम्</summary>
 
 तिष्ठत्यनिमिष8दृष्टिर्दीर्घ निःश्वसिति गच्छति ध्यानम् ।  
-रोदिति [^p202_m_9]विहारकाले [^p202_m_10]नाट्यमिदं स्यात्तथोन्मादे ।। १८६ ।
+रोदिति [^p202_m_9]विहारकाले [^p202_m_10]नाट्यमिदं स्यात्तथोन्मादे ।। १८६ ।।
 
 [^p202_m_9]: **भ**--विकार
 
@@ -6995,7 +6995,7 @@ That which is a description of another person is called “external” (*parasth
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 </details>
 
@@ -7017,13 +7017,15 @@ That which is a description of another person is called “external” (*parasth
 <details><summary>मूलम्</summary>
 
 सामदानार्थसंभोगैः[^p202_m_11]काम्यैः [^p202_m_12]संप्रेषणैरपि ।  
-13aसर्वै13र्निराकृतैः पश्चाद्[^p202_m_14] व्याधिः समुपजायते ।। १८७ ।
+13aसर्वै13र्निराकृतैः पश्चाद्[^p202_m_14] व्याधिः समुपजायते ।। १८७ ।।[^p202_m_star]
 
 [^p202_m_11]: **भ**--काम्य
 
 [^p202_m_12]: **च** -- संपेक्षणैः 13a N: सर्वनिरस्तीकरणात् 13. **भ** --निरन्तरकृतैस्ततो व्याधिर्भवेदिह
 
 [^p202_m_14]: **च** सर्वैरवनाकारणात् (?)
+
+[^p202_m_star]: पटच्छेदाकाशरावाद्य--क
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -7055,12 +7057,8 @@ That which is a description of another person is called “external” (*parasth
 
 <details><summary>मूलम्</summary>
 
-।[^p202_m_star]  
-  
 मुह्यति हृदयं [^p203_m_1]क्वापि प्रयाति शिरसश्च वेदना तीव्रा ।  
 न धृतिं चाप्युपलभते ह्यष्टममेवं प्रयुञ्जीत[^p203_m_2] ।। १८८ ।।
-
-[^p202_m_star]: पटच्छेदाकाशरावाद्य--क
 
 [^p203_m_1]: **भ** --क्वापि हि गच्छति शिरश्च **ड**--दह्यत्यङ्गं
 
@@ -7282,7 +7280,7 @@ That which is a description of another person is called “external” (*parasth
 <details><summary>मूलम्</summary>
 
 आकाशवीक्षणाच्चापि तथा दीनप्रभाषणात् ।  
-स्पर्शनान्मोटनाच्चापि तथा [^p204_m_4]सापाश्रयाश्रयात् ।। १९६ ।
+स्पर्शनान्मोटनाच्चापि तथा [^p204_m_4]सापाश्रयाश्रयात् ।। १९६ ।।
 
 [^p204_m_4]: **च** -पापाश्रय **ड**--चोपाश्रय
 </details>
@@ -7297,7 +7295,7 @@ That which is a description of another person is called “external” (*parasth
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 </details>
 
@@ -8053,7 +8051,7 @@ G.S.
 <details><summary>मूलम्</summary>
 
 [^p209_m_9]नानाकार्याणि सन्धाय यस्या वै प्रोषितः [^p209_m_10]प्रियः ।  
-सा(प्र? )रूढालककेशान्ता भवेत् प्रोषितभर्तृका ।। २१९ ।
+सा(प्र? )रूढालककेशान्ता भवेत् प्रोषितभर्तृका ।। २१९ ।।
 
 [^p209_m_9]: **च**--गुरुकार्यान्तरवशाद्यस्या विप्रोषितः
 
@@ -8088,7 +8086,7 @@ G.S.
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 </details>
 
@@ -8208,7 +8206,7 @@ G.S.
 <details><summary>मूलम्</summary>
 
 9खण्डिता विप्रलब्धा वा कलहान्तरितापि वा ।  
-तथा प्रोषितकान्ता च 10भावानेतान् प्रयोजयेत् ।। २२४ ।
+तथा प्रोषितकान्ता च 10भावानेतान् प्रयोजयेत् ।। २२४ ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -8227,7 +8225,7 @@ G.S.
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -8448,7 +8446,7 @@ G.S.
 <details><summary>मूलम्</summary>
 
 अलङ्कारेण कुलजा वेश्या गन्धैस्तु शीतलैः ।  
-प्रेष्या [^p211_m_11]तु वस्त्रव्यजनैः [^p211_m_12]कुर्वीत प्रतिबोधनम् ।। २३१ ।
+प्रेष्या [^p211_m_11]तु वस्त्रव्यजनैः [^p211_m_12]कुर्वीत प्रतिबोधनम् ।। २३१ ।।
 
 [^p211_m_11]: **ड** --अथ वस्तु
 
@@ -8470,7 +8468,7 @@ G.S.
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 </details>
 
@@ -8492,7 +8490,7 @@ G.S.
 <details><summary>मूलम्</summary>
 
 [^p212_m_1]कुलाङ्गनानामेवायं [^p212_m_2]नोक्तः कामाश्रयो विधिः ।  
-[^p212_m_3a]सर्वावस्थानु[^p212_m_3]भाव्यं हि[^p212_m_4] यस्माद्भवति नाटकम् ।। २३२ ।
+[^p212_m_3a]सर्वावस्थानु[^p212_m_3]भाव्यं हि[^p212_m_4] यस्माद्भवति नाटकम् ।। २३२ ।।
 
 [^p212_m_1]: ड --मातृकायामधिकः पाठः-- निर्भर्त्सनपरं प्रायस्तथाश्वसनपेशलम् । निष्ठुरं मधुरं चैव सखीनामपि जल्पनम्
 
@@ -8527,7 +8525,7 @@ G.S.
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 </details>
 
@@ -9028,7 +9026,7 @@ G.S.
 <details><summary>मूलम्</summary>
 
 [^p216_m_6]शङ्कां चिन्तां भयं चैव प्रकुर्यात्तोरणाश्रिता ।  
-6aअदृष्ट्वा रमणं नारी विषण्णा च[^p216_m_7] क्षणं भवेत् ।। २४८ ।
+6aअदृष्ट्वा रमणं नारी विषण्णा च[^p216_m_7] क्षणं भवेत् ।। २४८ ।।
 
 [^p216_m_6]: **च** --शुभाशङ्कां भयं चैव कुर्यात् तोरणसंस्थिता **भ**--सशङ्का चैव रूपं च कुर्यात् तोरणमाश्रिता 6a N: अदृष्ट्वा रमणं पूर्णविषण्णा तु क्षणाद्भवेत् ।
 
@@ -9045,7 +9043,7 @@ G.S.
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 </details>
 
@@ -9486,7 +9484,7 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 <details><summary>मूलम्</summary>
 
 [^p219_m_3]स्त्रीपुंसयोः क्रोधकृते पृथङ्मिश्रे तथापि वा ।  
-अनाभाष्योऽपि संभाष्यः प्रिय एभिस्तु कारणैः ।। २६४ ।
+अनाभाष्योऽपि संभाष्यः प्रिय एभिस्तु कारणैः ।। २६४ ।।
 
 [^p219_m_3]: **भ**--हास्योपस्थानसंप्राप्तौ **दोषप्र**क्षेणनिह्णवे (**च**--N दोषोप)
 </details>
@@ -9512,7 +9510,7 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 </details>
 
@@ -9615,7 +9613,7 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 <details><summary>मूलम्</summary>
 
 [^p220_m_3]निद्राभ्यसूयितावेक्षणेन रोषप्रकम्पमानाङ्ग्या ।  
-साध्विति सुष्ठि्वति [^p220_m_4]वचनैः शोभत इत्येवमभिनेयम् ।। २६८ ।
+साध्विति सुष्ठि्वति [^p220_m_4]वचनैः शोभत इत्येवमभिनेयम् ।। २६८ ।।
 
 [^p220_m_3]: **च** N --तीव्रासूयितवचनाद्रोषाद्बहुशः प्रकम्पमानोष्ठी **भ**--निद्राघूर्णितनयने रोषस्फुरितोष्ठकम्पितापाङ्ग्या **ड**--निद्रासूयितवदना रोषाद्बहुशः प्रवेपमानाङ्गी
 
@@ -9637,7 +9635,7 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 </details>
 
@@ -9691,7 +9689,7 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 <details><summary>मूलम्</summary>
 
 कृत्वोरसि वामकरं दक्षिणहस्तं [^p220_m_8]तथा विधुन्वन्त्या ।  
-चरणविनिष्टम्भेन[^p220_m_9] च कार्योऽभिनयो व्यलीके तु[^p220_m_10] ।। २७० ।
+चरणविनिष्टम्भेन[^p220_m_9] च कार्योऽभिनयो व्यलीके तु[^p220_m_10] ।। २७० ।।
 
 [^p220_m_8]: **चरुषा**--विधुन्वाना
 
@@ -9710,7 +9708,7 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 </details>
 
@@ -9759,7 +9757,7 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 <details><summary>मूलम्</summary>
 
 दूतीलेखप्रतिवचनभेदनैः क्रोधहसितरुदितैश्च ।  
-विप्रियकरणेऽभिनयः सशिरः कम्पैश्च कर्तव्यः[^p220_m_12] ।। २७२ ।
+विप्रियकरणेऽभिनयः सशिरः कम्पैश्च कर्तव्यः[^p220_m_12] ।। २७२ ।।
 
 [^p220_m_12]: **च** N-- कम्पः प्रयोक्तव्यः
 </details>
@@ -9774,7 +9772,7 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -10004,7 +10002,7 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 <details><summary>मूलम्</summary>
 
 शोभसे साधु दृष्टोऽसि गच्छ त्वं किं[^p222_m_11] विलम्बसे ।  
-मा[^p222_m_12] मां स्प्राक्षीः प्रिया यत्र[^p222_m_13]तत्र या ते हृदि स्थिता ।। २८० ।
+मा[^p222_m_12] मां स्प्राक्षीः प्रिया यत्र[^p222_m_13]तत्र या ते हृदि स्थिता ।। २८० ।।
 
 [^p222_m_11]: **च**--कस्मात्
 
@@ -10023,7 +10021,7 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 </details>
 
@@ -10360,7 +10358,7 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 <details><summary>मूलम्</summary>
 
 यदा चाकाशपुरुष[^p224_m_10]परस्थवचनाश्रयम् ।  
-भवेत्काव्यं[^p224_m_11] तदा ह्येष [^p224_m_12]कर्तव्योऽभिनयः स्त्रिया ।। २९३ ।
+भवेत्काव्यं[^p224_m_11] तदा ह्येष [^p224_m_12]कर्तव्योऽभिनयः स्त्रिया ।। २९३ ।।
 
 [^p224_m_10]: **भ**--आकारमात्रेण **ड**-- पुरुषं
 
@@ -10388,7 +10386,7 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 </details>
 
@@ -10625,7 +10623,9 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 <details><summary>मूलम्</summary>
 
 प्रियेषु वचनानीह यानि तानि निबोधत ।  
-प्रियः 1कान्तो विनीतश्च नाथः स्वाम्यथ जीवितम् ।। ३०२ ।
+प्रियः 1कान्तो विनीतश्च नाथः स्वाम्यथ जीवितम् ।। ३०२ ।।[^p226_m_star]
+
+[^p226_m_star]: 1a = N: अन्तःपु**रगतः**
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -10653,13 +10653,8 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 
 <details><summary>मूलम्</summary>
 
-।[^p226_m_star]  
-  
-  
 नन्दनश्चेत्यभिप्रीते[^p226_m_2] वचनानि भवन्ति हि ।  
-दुःशीलोऽथ[^p226_m_3] दुराचारः शठो वामो विकत्थनः[^p226_m_4] ।। ३०३ ।
-
-[^p226_m_star]: 1a = N: अन्तःपु**रगतः**
+दुःशीलोऽथ[^p226_m_3] दुराचारः शठो वामो विकत्थनः[^p226_m_4] ।। ३०३ ।।
 
 [^p226_m_2]: **म** --अतिप्रीतो **भ** अभिहितो **ड** -- अभिप्रेतो **च** --अभिजने
 
@@ -10678,7 +10673,7 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 </details>
 
@@ -11275,7 +11270,7 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 <details><summary>मूलम्</summary>
 
 नित्यमेव सुखः कालो [^p229_m_5]देवानां ललिताश्रयः ।  
-[^p229_m_6]न चेर्ष्या नैव च क्रोधो नासूया न प्रसादनम्[^p229_m_7] ।। ३२५ ।
+[^p229_m_6]न चेर्ष्या नैव च क्रोधो नासूया न प्रसादनम्[^p229_m_7] ।। ३२५ ।।
 
 [^p229_m_5]: **च** -- देवीनां
 
@@ -11294,7 +11289,7 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 </details>
 
@@ -11464,7 +11459,7 @@ Here ends Chapter XXIV of Bharata’s Nāṭyaśāstra which treats of the Harmo
 <details><summary>मूलम्</summary>
 
 स्वभावोपगतो यस्तु नासावत्यर्थभाविकः[^p230_m_12] ।  
-एवं राजोपचारो हि कर्तव्योऽभ्यन्तराश्रयः ।। ३३२ ।
+एवं राजोपचारो हि कर्तव्योऽभ्यन्तराश्रयः ।। ३३२ ।।
 
 [^p230_m_12]: **च** --भावकः **ड**--लोके नास्त्यसौ डम्बभावितः **भ**-- गतं चापि नात्यर्थमधिको भवेत्
 </details>
@@ -11483,7 +11478,7 @@ Here ends Chapter XXIV of Bharata’s Nāṭyaśāstra which treats of the Harmo
 
 <details><summary>मूलम्</summary>
 
-। [^p230_m_12a]  
+[^p230_m_12a]  
   
 बाह्य[^p231_m_1]मप्युपचारं तु प्रवक्ष्याम्यथ वैशिके ।  
 इति भारतीये नाट्यशास्त्रे सामान्याभिनयो  
@@ -11518,6 +11513,6 @@ Here ends Chapter XXIV of Bharata’s Nāṭyaśāstra which treats of the Harmo
 <details><summary>मूलम्</summary>
 
 **इति महामाहेश्वराभिनवगुप्तविरचितायां नाट्यवेदवृत्तावभिनवभारत्यां  
-सामान्याभिनयो द्वाविंशः** ।
+सामान्याभिनयो द्वाविंशः** ।।
 </details>
 </details>

@@ -483,9 +483,11 @@ title = "३४ ० पुष्कराध्यायः"
 <details><summary>मूलम्</summary>
 
 चर्मणा चावनद्धांस्तु मृदङ्गान् दर्दरं तथा ।  
-तन्त्रीभिः पणवं चैवमूहापोहविशारदः[^p411_m_4] ।। ११ ।
+तन्त्रीभिः पणवं चैवमूहापोहविशारदः[^p411_m_4] ।। ११ ।।[^p411_m_4a]
 
 [^p411_m_4]: **भ**. समन्वितम् ।
+
+[^p411_m_4a]: N: तन्त्रीभिः पणवं चैव......निर्णयं (V.१०ab-(N) )
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -517,13 +519,8 @@ title = "३४ ० पुष्कराध्यायः"
 
 <details><summary>मूलम्</summary>
 
-।[^p411_m_4a]  
-  
-  
 [^p411_m_5]त्रयं चान्यान्यपि तथा काष्ठायसकृतान्यथ ।  
-[^p411_m_6]झल्लरीपटहादीनि चर्मनद्धानि तानि च[^p411_m_7] ।। १२ ।
-
-[^p411_m_4a]: N: तन्त्रीभिः पणवं चैव......निर्णयं (V.१०ab-(N) )
+[^p411_m_6]झल्लरीपटहादीनि चर्मनद्धानि तानि च[^p411_m_7] ।। १२ ।।
 
 [^p411_m_5]: **ज**. भूयश्चान्यान्यपि तथा काष्ठायसकृतान्यथ ।
 
@@ -563,7 +560,7 @@ title = "३४ ० पुष्कराध्यायः"
 
 <details><summary>मूलम्</summary>
 
-।7a
+7a
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -594,7 +591,7 @@ title = "३४ ० पुष्कराध्यायः"
 <details><summary>मूलम्</summary>
 
 आतोद्यसमवाये तु यानि योज्यानि वादकैः ।  
-[^p412_m_1]अङ्गप्रत्यङ्गयोगेन गदतो मे निबोधत ।। १३ ।
+[^p412_m_1]अङ्गप्रत्यङ्गयोगेन गदतो मे निबोधत ।। १३ ।।
 
 [^p412_m_1]: **भ**. अङ्गोपाङ्गानि चैतेषां । 1a N: अङ्गोपाङ्गानि एतस्य प्रत्यङ्गानि तथैव च ।।
 
@@ -631,7 +628,7 @@ title = "३४ ० पुष्कराध्यायः"
 
 <details><summary>मूलम्</summary>
 
-।1a
+1a
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -2560,7 +2557,7 @@ Among these *m* is a stroke with the level-hand and is controlled; *g*, *d* and 
 
 <details><summary>मूलम्</summary>
 
-गदकारौ चैवोर्ध्वे[^p421_m_8](चोर्ध्वाख्ये) [^p421_m_9]दठडोण(खठडध)लाः स्युरालिङ्गे ।। ४२ ।
+गदकारौ चैवोर्ध्वे[^p421_m_8](चोर्ध्वाख्ये) [^p421_m_9]दठडोण(खठडध)लाः स्युरालिङ्गे ।। ४२ ।।
 
 [^p421_m_8]: **भ**. ऊर्ध्वगतौ
 
@@ -2587,7 +2584,7 @@ Among these *m* is a stroke with the level-hand and is controlled; *g*, *d* and 
 
 <details><summary>मूलम्</summary>
 
-।9a
+9a
 </details>
 </details>
 
@@ -4074,7 +4071,9 @@ In the loosely trimmed Paṇava there should always the strokes like *la tha*.
 <details><summary>मूलम्</summary>
 
 यत्त्वनुगतं मृदङ्गैरनुवादितमुच्यते तु तद्वाद्यम् ।  
-समवादितं मृदङ्गैर्ज्ञेयं साम्येन यद्वाद्यम् ।। ६८ ।
+समवादितं मृदङ्गैर्ज्ञेयं साम्येन यद्वाद्यम् ।। ६८ ।।[^p428_m_3]
+
+[^p428_m_3]: N (G.O.S. V ६८ is not read fully, but parts are read as:) यत्वनुगतं मृदङ्गैर्ज्ञेयं साम्येन यद्वाद्यम् ।।(V. ६१ cd: N) V.६७ cd: (G.O.S.) V. ६१ ab (N).
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -4101,12 +4100,8 @@ In the loosely trimmed Paṇava there should always the strokes like *la tha*.
 
 <details><summary>मूलम्</summary>
 
-।[^p428_m_3]  
-  
 कखगा ठठणा देह्वा णरलाः क्रुलिलंध्रणेति किरिकिह्णा ।  
 [^p429_m_1]एते वर्णाः पणवातोद्यविधाने विधातव्याः ।। ६९ ।।
-
-[^p428_m_3]: N (G.O.S. V ६८ is not read fully, but parts are read as:) यत्वनुगतं मृदङ्गैर्ज्ञेयं साम्येन यद्वाद्यम् ।।(V. ६१ cd: N) V.६७ cd: (G.O.S.) V. ६१ ab (N).
 
 [^p429_m_1]: N: एते वर्णाः सततं पणवे विधातव्याः (V ६२ cd: N)
 </details>
@@ -4157,7 +4152,9 @@ In the loosely trimmed Paṇava there should always the strokes like *la tha*.
 <details><summary>मूलम्</summary>
 
 कंथित्वाढेढेंढणां पणववाद्यम् ।  
-ह्णोणिकिमिकिर्लैणोण इति पणववाद्यं तु ।। ७० ।
+ह्णोणिकिमिकिर्लैणोण इति पणववाद्यं तु ।। ७० ।।[^p429_m_2]
+
+[^p429_m_2]: N:V. ७० (G.O.S.) V. ६३ (N) read as: धोधोणाधो कुल्लटण्हा किकिकिरिकिणां धधः दण्णी । कृमिणि कित्थि खो धो धां धे णां पणव वाद्यं ।। Third line of V. ७० (G.O.S.) is not read in (N)
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -4183,13 +4180,8 @@ I shall now similarly speak of the syllabic strokes of the Dardura.
 
 <details><summary>मूलम्</summary>
 
-।[^p429_m_2]  
-  
-  
 तस्य प्रहतं कार्यं कनिष्ठिकानामिकाग्रकोणेन ।  
 नानाकरणविभागैः पणवे शिथिलाञ्चिते तज्ज्ञैः ।। ७१ ।।
-
-[^p429_m_2]: N:V. ७० (G.O.S.) V. ६३ (N) read as: धोधोणाधो कुल्लटण्हा किकिकिरिकिणां धधः दण्णी । कृमिणि कित्थि खो धो धां धे णां पणव वाद्यं ।। Third line of V. ७० (G.O.S.) is not read in (N)
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -5221,7 +5213,9 @@ The three Pāṇis are Sama Pāṇi, Ardha Pāṇi and Upari Pāṇi, the three 
 <details><summary>मूलम्</summary>
 
 रूपं कृतप्रतिकृतं प्रतिभेदो रूपशेषमोघस्य (श्च) ।  
-षष्ठी च प्रतिशुक्लेत्येवं ज्ञेयं करणजातम् ।। १०२ ।
+षष्ठी च प्रतिशुक्लेत्येवं ज्ञेयं करणजातम् ।। १०२ ।।[^p434_m_2]
+
+[^p434_m_2]: Verse १०२ (G.O.S.)is not read in (N) but (N) reads three verses (vs. ७९--८१) as:
 </details>
 </details>
 
@@ -5244,14 +5238,9 @@ The three Pāṇis are Sama Pāṇi, Ardha Pāṇi and Upari Pāṇi, the three 
 
 <details><summary>मूलम्</summary>
 
-।[^p434_m_2]  
-  
-  
 तत्र रूपं[^p434_m_3] नाम विभक्तकरणम् । यथा ।  
 घं(दें)घंगेघं किटिमा किटिमा घटत्थि घटपत्थि ।  
 [^p434_m_4]घदुगुरुकिटिकट कृह्णं दोघे दोघे क्ले ।। १०३ ।।
-
-[^p434_m_2]: Verse १०२ (G.O.S.)is not read in (N) but (N) reads three verses (vs. ७९--८१) as:
 
 [^p434_m_3]: (N)रूटं (पं ?);
 
@@ -5465,11 +5454,13 @@ The three Pāṇis are Sama Pāṇi, Ardha Pāṇi and Upari Pāṇi, the three 
 
 रूपशेषं तु[^p435_m_3] [रूपशेषं(षो)नाम करणानामविशेषो[^p435_m_4] यथा ।  
 खुखुणं णणणणणां मढाघेव मथिटां घेटां घेदो ।  
-ये घेटमढिणष्णरवो इति वाद्यं रूपशेषं तु] ।। १०६ ।
+ये घेटमढिणष्णरवो इति वाद्यं रूपशेषं तु] ।। १०६ ।।[^p435_m_5]
 
 [^p435_m_3]: (N) तु not read in (N)
 
 [^p435_m_4]: करणा**नामविरामे** यथा ।
+
+[^p435_m_5]: (N) reads two verses here: खु खु णा णणणणं माथे घण्णाट मथि घेटं । घेटां घेटं मथि णे दा दे णा खु खु खु खुणां । ध्रुण श्लाण स्णा खु खु खि घेण्णां । खु द्रुम घेण्णां वाद्यमिदं रूपशेषं तु ।। ८५ ।। (N) ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -5502,14 +5493,9 @@ The three Pāṇis are Sama Pāṇi, Ardha Pāṇi and Upari Pāṇi, the three 
 
 <details><summary>मूलम्</summary>
 
-।[^p435_m_5]  
-  
-  
 [^p435_m_6]प्रतिशुल्कं(ल्को)नामानुस्वारो मार्दङ्गिकदर्दरवादकानाम् । यथा ।  
 7घटमथि कुणकिटि गखाखा कथिधिजाणणकोखोणाखा ।  
 कुटकटि कुणकिटि कटखे प्रतिशुल्काख्यं सदा करणम् ।। १०७ ।।
-
-[^p435_m_5]: (N) reads two verses here: खु खु णा णणणणं माथे घण्णाट मथि घेटं । घेटां घेटं मथि णे दा दे णा खु खु खु खुणां । ध्रुण श्लाण स्णा खु खु खि घेण्णां । खु द्रुम घेण्णां वाद्यमिदं रूपशेषं तु ।। ८५ ।। (N) ।।
 
 [^p435_m_6]: (N)
 
@@ -5548,7 +5534,9 @@ The three Pāṇis are Sama Pāṇi, Ardha Pāṇi and Upari Pāṇi, the three 
 
 ओ नाम सर्वभाण्डविधेयो द्रुतपाणिलयो नद्योघवत् । ओघो यथा ।  
 घंकिटिमथकिटिकिटिघे घदघुदेदेण घाण दाधानणोखो ।  
-घदुगुदुघुदुगुदुपदघेरेणिण एते तथौघे च ।। १०८ ।
+घदुगुदुघुदुगुदुपदघेरेणिण एते तथौघे च ।। १०८ ।।[^p435_m_8]
+
+[^p435_m_8]: ओघो नाम......तथौघे च ।। १०८ ।। not read in N.
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -5583,12 +5571,8 @@ The three Pāṇis are Sama Pāṇi, Ardha Pāṇi and Upari Pāṇi, the three 
 
 <details><summary>मूलम्</summary>
 
-।[^p435_m_8]  
-  
 करणानां समायोगः षड्विधः परिकीर्तितः ।  
 [^p436_m_1]अनेनैव विधानेन योज्यं वाक्करणं बुधैः ।। १०९ ।।
-
-[^p435_m_8]: ओघो नाम......तथौघे च ।। १०८ ।। not read in N.
 
 [^p436_m_1]: **प**. (N) अनेन तु ।
 </details>
@@ -7203,7 +7187,9 @@ Pārṣṇi-samastā Jāti should be played on the face of Ūrdhvāṅkika and D
 
 3  
 एकाक्षरकृतं वाद्यं यद्भवेत् सार्वमार्गिकम् ।  
-नित्यं करणयोगेन सा शुद्धा नामतो यथा ।। १५० ।
+नित्यं करणयोगेन सा शुद्धा नामतो यथा ।। १५० ।।[^p443_m_4]
+
+[^p443_m_4]: V १५० (G.O.S.): V १२२ (N) it reads as--एकाक्षरं द्वयक्षरं वा वाद्यं यत्सर्वमार्गिकम् । भवेत्का(क)रणयोगेन सा शुद्धा जातिरुच्यते ।। (V १२२--N)
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -7231,12 +7217,10 @@ Pārṣṇi-samastā Jāti should be played on the face of Ūrdhvāṅkika and D
 
 <details><summary>मूलम्</summary>
 
-।[^p443_m_4]  
-  
 धंधंद्रंद्रंक्लाखोखोहाणेति विहितवाक्या ।  
-सा शुद्धा विज्ञेया मध्यस्त्रीणां सदा जातिः ।। १५१ ।
+सा शुद्धा विज्ञेया मध्यस्त्रीणां सदा जातिः ।। १५१ ।।[^p444_m_1]
 
-[^p443_m_4]: V १५० (G.O.S.): V १२२ (N) it reads as--एकाक्षरं द्वयक्षरं वा वाद्यं यत्सर्वमार्गिकम् । भवेत्का(क)रणयोगेन सा शुद्धा जातिरुच्यते ।। (V १२२--N)
+[^p444_m_1]: VS. १५१--१६९ (pp. ४४०) (G.O.S.): Vs १२३--१३९ (N) which read totally differently is given as appendix--IV
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -7262,13 +7246,8 @@ Pārṣṇi-samastā Jāti should be played on the face of Ūrdhvāṅkika and D
 
 <details><summary>मूलम्</summary>
 
-।[^p444_m_1]  
-  
-  
 स्वस्तिकहस्तविचारा सर्वमृदङ्गप्रहारसंयुक्ता ।  
 सा त्रिलयवाद्ययुक्ता पुष्करकरणा भवेज्जातिः ।। १५२ ।।
-
-[^p444_m_1]: VS. १५१--१६९ (pp. ४४०) (G.O.S.): Vs १२३--१३९ (N) which read totally differently is given as appendix--IV
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -11330,7 +11309,11 @@ On this there are the following couplets:
 <details><summary>मूलम्</summary>
 
 एवमेते ग्रहा मोक्षा ध्रुवाणां गदिता मया ।  
-निष्कामे च प्रवेशे च त्वाक्षेपिक्यन्तरासु च ।। २५१ ।
+निष्कामे च प्रवेशे च त्वाक्षेपिक्यन्तरासु च ।। २५१ ।।[^p461_m_1]
+
+[^p461_m_1]: N:This is V १९७ (N) But from pp ४५१ तस्य (स्यैव)चान्ते
+
+    ......: to V. २५० (G.O.S.), N.reads differently which is given as Appendix V
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -11357,13 +11340,7 @@ On this there are the following couplets:
 
 <details><summary>मूलम्</summary>
 
-।[^p461_m_1]  
-  
 एवं तालकलाज्ञाने मार्दङ्गिकेन प्रयतितव्यम् ।
-
-[^p461_m_1]: N:This is V १९७ (N) But from pp ४५१ तस्य (स्यैव)चान्ते
-
-    ......: to V. २५० (G.O.S.), N.reads differently which is given as Appendix V
 
 > **पाठान्तरम् (पु. 462, 4)**: **भ**. (N) तालान् स्तानर्थतालं च ।
 </details>
@@ -12189,7 +12166,9 @@ The Mṛdaṅga should be placed in a heap of dried cowdung.
 <details><summary>मूलम्</summary>
 
 त्र्यम्बकाय प्रदातव्यः सगणायोर्ध्वके बलिः ।  
-स्वस्तिकैर्लाजिकापुष्परूपपिण्डाष्टकैः सह ।। २८० ।
+स्वस्तिकैर्लाजिकापुष्परूपपिण्डाष्टकैः सह ।। २८० ।।[^p465_m_3]
+
+[^p465_m_3]: N: त्र्यम्बकस्य च दातव्यं सगणस्यार्धके बलिः । स्वस्तिकोल्लापिकी पूप(रूप ?) भाषपिष्टतिलैः सह ।। (V. २२२-N ).
 </details>
 </details>
 
@@ -12212,12 +12191,8 @@ The Mṛdaṅga should be placed in a heap of dried cowdung.
 
 <details><summary>मूलम्</summary>
 
-।[^p465_m_3]  
-  
 उन्मत्तकरवीरार्कपुष्पैरन्यैश्च भूषितः ।  
 बलिः कार्यः प्रयत्नेन रक्तकौदुम्बरैः सह ।। २८१ ।।
-
-[^p465_m_3]: N: त्र्यम्बकस्य च दातव्यं सगणस्यार्धके बलिः । स्वस्तिकोल्लापिकी पूप(रूप ?) भाषपिष्टतिलैः सह ।। (V. २२२-N ).
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -12266,7 +12241,9 @@ The Mṛdaṅga should be placed in a heap of dried cowdung.
 <details><summary>मूलम्</summary>
 
 वाचयित्वा द्विजैः स्वस्तिं दत्त्वा पूर्वं च दक्षिणाम् ।  
-पूजयित्वादिगन्धर्वान् पश्चाद्वाद्यं समाचरेत् ।। २८३ ।
+पूजयित्वादिगन्धर्वान् पश्चाद्वाद्यं समाचरेत् ।। २८३ ।।[^p466_m_3]
+
+[^p466_m_3]: after V. २८३ which is V.२२५, N reads तिथिभिः पणवानदृधाः अवकृष्टा समासतः । वातपुष्करिकाश्चैव योजयेत्तनुं चर्मणा । एवं मृदङ्गपणवाः कर्तव्याः दर्दूरास्तथा । (२२७- ab N); V २८४ ab (G.O.S.) V २२७ cd N
 </details>
 </details>
 
@@ -12287,13 +12264,8 @@ These are the characteristics of Mṛdaṅgas that should be known by wise [prod
 
 <details><summary>मूलम्</summary>
 
-।[^p466_m_3]  
-  
-  
 दैवतानि च वक्ष्यामि येषां ते च भवन्ति हि ।  
 वज्रेक्षणः शङ्कुकर्णो ग्रहश्चापि[^p466_m_4] तथा महान् ।। २८४ ।।
-
-[^p466_m_3]: after V. २८३ which is V.२२५, N reads तिथिभिः पणवानदृधाः अवकृष्टा समासतः । वातपुष्करिकाश्चैव योजयेत्तनुं चर्मणा । एवं मृदङ्गपणवाः कर्तव्याः दर्दूरास्तथा । (२२७- ab N); V २८४ ab (G.O.S.) V २२७ cd N
 
 [^p466_m_4]: N: ग्रामणीश्च,
 </details>
@@ -12693,9 +12665,11 @@ These are the characteristics of Mṛdaṅgas that should be known by wise [prod
 <details><summary>मूलम्</summary>
 
 [^p468_m_2]मृदङ्गं पणवं चैव दर्दरं चैव वादयेत् ।  
-एवमेतद् बुधैर्ज्ञेयं मृदङ्गानां तु लक्षणम् ।। २९५ ।
+एवमेतद् बुधैर्ज्ञेयं मृदङ्गानां तु लक्षणम् ।। २९५ ।।[^p468_m_3]
 
 [^p468_m_2]: N मृदङ्गपणवांश्चापि दर्दरं चापि वादयेत् । (V २३९ cd- N)
+
+[^p468_m_3]: N after एवमेतत् ....लक्षणम् । (N) reads: अत ऊर्ध्वं प्रवक्ष्यामि वादकानां तु लक्षणम् ।
 </details>
 </details>
 
@@ -12709,13 +12683,8 @@ These are the characteristics of Mṛdaṅgas that should be known by wise [prod
 
 <details><summary>मूलम्</summary>
 
-।[^p468_m_3]  
-  
-  
 गतिवाद्यतालपाठ्यग्रहमोक्षविशारदोऽथ लघुहस्तः ।  
 [^p468_m_4]छिद्राच्छेदविधिज्ञः सिद्धस्थाने ध्रुवाकुशलः ।। २९६ ।।
-
-[^p468_m_3]: N after एवमेतत् ....लक्षणम् । (N) reads: अत ऊर्ध्वं प्रवक्ष्यामि वादकानां तु लक्षणम् ।
 
 [^p468_m_4]: N: छिद्राचरणविधिज्ञः सिद्धिस्थाने...(V २४१ cd N);
 </details>
@@ -12993,7 +12962,7 @@ Here ends the Chapter XXXIII of Bharata’s Nāṭyaśāstra, which treats of Co
 
 <details><summary>मूलम्</summary>
 
-[^p469_m_4]इति भारतीये नाट्यशास्त्रे पुष्करवाद्यो नामाध्यायश्चतुस्त्रिंशः ।
+[^p469_m_4]इति भारतीये नाट्यशास्त्रे पुष्करवाद्यो नामाध्यायश्चतुस्त्रिंशः ।।
 
 [^p469_m_4]: N: इति भारतीये द्वात्रिंशः
 </details>
