@@ -1202,7 +1202,7 @@ title = "०१ नाट्योत्पत्तिः"
 महेन्द्र-प्रमुखैर् देवैर्  
 उक्तः किल पितामहः ।  
 **क्रीडनीयकम्** इच्छामो  
-दृश्यं श्रव्यं[^p010_m_3] च यद्भवेत्[^p010_m_4] ॥ ११ ।
+दृश्यं श्रव्यं[^p010_m_3] च यद्भवेत्[^p010_m_4] ॥ ११ ।।
 
 [^p010_m_3]: ठ. म. त. श्राव्यम् ।
 
@@ -1228,7 +1228,7 @@ title = "०१ नाट्योत्पत्तिः"
 
 <details><summary>मूलम्</summary>
 
-।+++(5)+++
++++(5)+++
 </details>
 </details>
 
@@ -1249,7 +1249,7 @@ title = "०१ नाट्योत्पत्तिः"
 न वेद-व्यवहारोऽयं  
 संश्राव्यः शूद्र-जातिषु ।  
 तस्मात् सृजापरं वेदं  
-पञ्चमं सार्व-वर्णिकम् ।। १२ ।
+पञ्चमं सार्व-वर्णिकम् ।। १२ ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -1296,7 +1296,7 @@ title = "०१ नाट्योत्पत्तिः"
 
 <details><summary>मूलम्</summary>
 
-।+++(5)+++
++++(5)+++
 </details>
 </details>
 
@@ -1654,13 +1654,15 @@ title = "०१ नाट्योत्पत्तिः"
 [^p014_m_1]एवं सङ्कल्प्य भगवान्  
 [^p014_m_2]सर्व-वेदान्[^p014_m_3] अनुस्मरन् ।  
 **नाट्यवेदं** ततश् चक्रे  
-चतुर्वेदाङ्ग-सम्भवम् ।। १६ ।
+चतुर्वेदाङ्ग-सम्भवम् ।। १६ ।।[^p014_m_4]
 
 [^p014_m_1]: न.त.म. प्रोक्त्वा तु भगवानेवं वेदान सर्वान् । प. स्मृत्वा तु भगवानेवम् । ग. सङ्कल्प्य भगवानेवम् । N. ड. ततः स भगवान् ब्रह्मा वेदान् सर्वाननुस्मनरन् ।
 
 [^p014_m_2]: ज.म.त. सर्वान् वेदान् ।
 
 [^p014_m_3]: झ. पितामहः ।
+
+[^p014_m_4]: N. असृजन्नाट्यवेदं तु सर्ववेदाङ्गसम्भवम् ।
 
 > **पाठान्तरम् (पु. 014, 6)**: ब. नृत्ताना ।
 </details>
@@ -1710,15 +1712,10 @@ title = "०१ नाट्योत्पत्तिः"
 
 <details><summary>मूलम्</summary>
 
-।[^p014_m_4]  
-  
-  
 जग्राह पाठ्यम् ऋग्-वेदात्  
 सामभ्यो6 गीतम् एव च ।  
 यजुर्-वेदाद् अभिनयान्  
-रसान्6 आथर्वणाद् अपि ।। १७ ।
-
-[^p014_m_4]: N. असृजन्नाट्यवेदं तु सर्ववेदाङ्गसम्भवम् ।
+रसान्6 आथर्वणाद् अपि ।। १७ ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -1821,7 +1818,7 @@ title = "०१ नाट्योत्पत्तिः"
 
 <details><summary>मूलम्</summary>
 
-।+++([^p014_m_5])+++
++++([^p014_m_5])+++
 
 [^p014_m_5]: न. सामतो ।
 </details>
@@ -1869,7 +1866,9 @@ title = "०१ नाट्योत्पत्तिः"
 सर्वशास्त्रार्थसंपन्नं  
 सर्वशिल्पसमन्वितम् ।  
 नाट्याख्यं पञ्चमं  
-वेदम् इतिहासम् अचिन्तयत् ।
+वेदम् इतिहासम् अचिन्तयत् ।।[^p015_m_1]
+
+[^p015_m_1]: Only in N. instead of 12a.
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -1897,15 +1896,10 @@ title = "०१ नाट्योत्पत्तिः"
 
 <details><summary>मूलम्</summary>
 
-।[^p015_m_1]  
-  
-  
 [^p015_m_2]वेदोपवेदैः सम्बद्धो  
 **नाट्यवेदो** महात्मना[^p015_m_3] ।  
 एवं भगवता सृष्टो  
 [^p015_m_4]ब्रह्यणा सर्ववेदिना ।। १८ ।।
-
-[^p015_m_1]: Only in N. instead of 12a.
 
 [^p015_m_2]: म. वेदोपवेदसम्बन्धो । ठ. वेदोपवेदः ।
 
@@ -2030,7 +2024,7 @@ title = "०१ नाट्योत्पत्तिः"
 कुशला ये विदग्धाश् च  
 प्रगल्भाश्च [^p016_m_1]जितश्रमाः ।  
 तेष्व् अयं नाट्यसंज्ञो[^p016_m_2] हि  
-वेदः संक्राम्यतां त्वया[^p016_m_3] ।। २० ।
+वेदः संक्राम्यतां त्वया[^p016_m_3] ।। २० ।।
 
 [^p016_m_1]: प. जितक्लमाः ।
 
@@ -2066,7 +2060,7 @@ title = "०१ नाट्योत्पत्तिः"
 
 <details><summary>मूलम्</summary>
 
-।+++([^p016_m_4])+++
++++([^p016_m_4])+++
 
 [^p016_m_4]: न. भगवान् शक्रो।
 </details>
@@ -2676,7 +2670,7 @@ title = "०१ नाट्योत्पत्तिः"
 <details><summary>मूलम्</summary>
 
 [^p020_m_4]श्यामायनं माठरं च लोहिताङ्गं तथैव च । [^p020_m_5]  
-संवर्तकं [^p020_m_6]पञ्चशिखं त्रिशिखं [^p020_m_7]शिखमेव च ।। ३७ ।
+संवर्तकं [^p020_m_6]पञ्चशिखं त्रिशिखं [^p020_m_7]शिखमेव च ।। ३७ ।।
 
 [^p020_m_4]: प. त्यामायनम् ।
 
@@ -2702,7 +2696,7 @@ title = "०१ नाट्योत्पत्तिः"
 
 <details><summary>मूलम्</summary>
 
-।*
+*
 </details>
 </details>
 
@@ -6542,13 +6536,15 @@ title = "०१ नाट्योत्पत्तिः"
 
 <details><summary>Manomohan Ghosh</summary>
 
-122-123. Then Brahmā said to all the gods, “Perform duly in the playhouse a ceremony (*yajana*) with offerings, Homa,[^mg01_60_61] Mantras[^mg01_61_62], (sacred) plants, Japa[^62]: and the offerings in it should consist of eatables hard as well as soft (*bhojya* and *bhakṣya*)[^mg01_63_63].
+122-123. Then Brahmā said to all the gods, “Perform duly in the playhouse a ceremony (*yajana*) with offerings, Homa,[^mg01_60_61] Mantras[^mg01_61_62], (sacred) plants, Japa[^mg01_62_63]: and the offerings in it should consist of eatables hard as well as soft (*bhojya* and *bhakṣya*)[^mg01_63_64].
 
 [^mg01_60_61]: homa—offering oblations to gods by throwing ghee into the consecrated fire.
 
 [^mg01_61_62]: mantra—formula sacred to any deity.
 
-[^mg01_63_63]: See Ag.
+[^mg01_62_63]: japa—repeating a mantra or muttering it many times,
+
+[^mg01_63_64]: See Ag.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6593,11 +6589,11 @@ title = "०१ नाट्योत्पत्तिः"
 
 <details><summary>Manomohan Ghosh</summary>
 
-124\. Thus you all will have a happy adoration among the mortals. A dramatic spectacle (*prekṣā*)[^mg01_64_64] should not be held without offering Pūjā[^mg01_65_65] to the stage.
+124\. Thus you all will have a happy adoration among the mortals. A dramatic spectacle (*prekṣā*)[^mg01_64_65] should not be held without offering Pūjā[^mg01_65_66] to the stage.
 
-[^mg01_64_64]: Prekṣā (Pali pekkhā) occurring in Sikkhāpadas (c. 600 B.c.).
+[^mg01_64_65]: Prekṣā (Pali pekkhā) occurring in Sikkhāpadas (c. 600 B.c.).
 
-[^mg01_65_65]: pūjā—worshipping a deity with flowers, sweet scent, incense, music and offering of eatables.
+[^mg01_65_66]: pūjā—worshipping a deity with flowers, sweet scent, incense, music and offering of eatables.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6673,9 +6669,9 @@ title = "०१ नाट्योत्पत्तिः"
 
 <details><summary>Manomohan Ghosh</summary>
 
-126\. Hence [producers of a play] should first of all offer by all means, Pūjā to the [presiding] deity of the stage,[^mg01_66_66] which is similar to the [Vedic] sacrifice.
+126\. Hence [producers of a play] should first of all offer by all means, Pūjā to the [presiding] deity of the stage,[^mg01_66_67] which is similar to the [Vedic] sacrifice.
 
-[^mg01_66_66]: See XXXVI.12
+[^mg01_66_67]: See XXXVI.12
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6788,7 +6784,7 @@ title = "०१ नाट्योत्पत्तिः"
 
 <details><summary>मूलम्</summary>
 
-इति भारतीये नाट्यशास्त्रे नाट्योत्पत्ति[^p046_m_2]र्नाम प्रथमोऽध्यायः।
+इति भारतीये नाट्यशास्त्रे नाट्योत्पत्ति[^p046_m_2]र्नाम प्रथमोऽध्यायः।।
 
 [^p046_m_2]: न.म. नाट्यशास्त्रोत्पत्तिः । क्ष. शास्त्रोपत्तिः ।
 </details>

@@ -740,7 +740,9 @@ I shall now explain the formal aspects (lit. rule) of the instrumental music (*�
 
 <details><summary>Manomohan Ghosh</summary>
 
-11\. The Gāndharva is of three kinds[^17]: that of the notes (*svara*), that of the Tāla and that of the verbal theme (*pada*). I shall describe the characteristics and the function of the three.
+11\. The Gāndharva is of three kinds[^mg28_17_17]: that of the notes (*svara*), that of the Tāla and that of the verbal theme (*pada*). I shall describe the characteristics and the function of the three.
+
+[^mg28_17_17]: The three kinds of gāndharva seem to be three kinds of musical performance in which individual notes, beating time, or songs respectively play their principal or only part.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -867,19 +869,19 @@ I shall now explain the formal aspects (lit. rule) of the instrumental music (*�
 
 <details><summary>Manomohan Ghosh</summary>
 
-13-14. Notes (*svara*)[^mg28_18_17], Grāmas, Mūrchanās[^mg28_19_18], Tānas[^mg28_20_19], voice-registers (*sthāna*), Vṛttis[^mg28_21_20], Overlapping (*sādhāraṇa*) notes. Varṇas, Alaṃkāras, Dhātus[^mg28_22_21], Śrutis[^mg28_23_22] and Jātis which are constituted by the regular notes (*vidhisvara*), are available (lit. united) in the wooden Vīṇā.
+13-14. Notes (*svara*)[^mg28_18_18], Grāmas, Mūrchanās[^mg28_19_19], Tānas[^mg28_20_20], voice-registers (*sthāna*), Vṛttis[^mg28_21_21], Overlapping (*sādhāraṇa*) notes. Varṇas, Alaṃkāras, Dhātus[^mg28_22_22], Śrutis[^mg28_23_23] and Jātis which are constituted by the regular notes (*vidhisvara*), are available (lit. united) in the wooden Vīṇā.
 
-[^mg28_18_17]: This and the succeeding terms have been defined below.
+[^mg28_18_18]: This and the succeeding terms have been defined below.
 
-[^mg28_19_18]: It seems that Mūrchanās, Tānas, Vṛttis, Dhātu and Śruti related practically to the Vīṇā or the stringed instruments of its class.
+[^mg28_19_19]: It seems that Mūrchanās, Tānas, Vṛttis, Dhātu and Śruti related practically to the Vīṇā or the stringed instruments of its class.
 
-[^mg28_20_19]: See note 2 above.
+[^mg28_20_20]: See note 2 above.
 
-[^mg28_21_20]: Ibid.
+[^mg28_21_21]: Ibid.
 
-[^mg28_22_21]: Ibid.
+[^mg28_22_22]: Ibid.
 
-[^mg28_23_22]: Ibid.
+[^mg28_23_23]: Ibid.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -976,9 +978,9 @@ I shall now explain the formal aspects (lit. rule) of the instrumental music (*�
 
 <details><summary>Manomohan Ghosh</summary>
 
-16-17. Consonants[^mg28_24_23], vowels, euphonic combinations (*sandhi*), case-endings (*vibhakti*), nouns (*nāma*), verbs (*ākhyāta*), prefixes (*upasarga*), particles (*nipāta*), secondary suffixes (*taddhita*), and syllabic and moric metres always relate to the verbal themes of music (*pada*). These are of two kinds: composed (*nibaddha*) and improvised (*anibaddha*, lit. not composed).
+16-17. Consonants[^mg28_24_24], vowels, euphonic combinations (*sandhi*), case-endings (*vibhakti*), nouns (*nāma*), verbs (*ākhyāta*), prefixes (*upasarga*), particles (*nipāta*), secondary suffixes (*taddhita*), and syllabic and moric metres always relate to the verbal themes of music (*pada*). These are of two kinds: composed (*nibaddha*) and improvised (*anibaddha*, lit. not composed).
 
-[^mg28_24_23]: This and the following terms have been defined in XV. 9, 33, 39ff. The ākhar of the Bengali kīrtan, is probably an example of the anibaddha pada.
+[^mg28_24_24]: This and the following terms have been defined in XV. 9, 33, 39ff. The ākhar of the Bengali kīrtan, is probably an example of the anibaddha pada.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1054,13 +1056,13 @@ I shall now explain the formal aspects (lit. rule) of the instrumental music (*�
 
 <details><summary>Manomohan Ghosh</summary>
 
-18-20. Now I shall speak of the Tāla[^mg28_25_24]. Āvāpa[^mg28_26_25] Niṣkrama, Vikṣepa, Praveśaka, Śamyā, Tāla, Sannipāta, Parivarta, Vastu, Mātrā, Vidārī, Aṅga, tempo (*laya*), Yati, Prakaraṇa, Gīti, Avayava, Mārga, Pādabhāga, and Pāṇi are the twenty[^mg28_27_26] formal aspects of the Tāla. These [are] in brief about the Gāndharva. Listen next in details about the same.
+18-20. Now I shall speak of the Tāla[^mg28_25_25]. Āvāpa[^mg28_26_26] Niṣkrama, Vikṣepa, Praveśaka, Śamyā, Tāla, Sannipāta, Parivarta, Vastu, Mātrā, Vidārī, Aṅga, tempo (*laya*), Yati, Prakaraṇa, Gīti, Avayava, Mārga, Pādabhāga, and Pāṇi are the twenty[^mg28_27_27] formal aspects of the Tāla. These [are] in brief about the Gāndharva. Listen next in details about the same.
 
-[^mg28_25_24]: Here tālagatasyāpi should be read as tālagataṃś cāpi.
+[^mg28_25_25]: Here tālagatasyāpi should be read as tālagataṃś cāpi.
 
-[^mg28_26_25]: This and the following terms have been defined later on.
+[^mg28_26_26]: This and the following terms have been defined later on.
 
-[^mg28_27_26]: The text ity ekaviṃśako should be read as ity evaṃ viṃśako.
+[^mg28_27_27]: The text ity ekaviṃśako should be read as ity evaṃ viṃśako.
 
 **On the Notes (*svara*):**
 </details>
@@ -1509,21 +1511,21 @@ I shall now explain the formal aspects (lit. rule) of the instrumental music (*�
 
 <details><summary>Manomohan Ghosh</summary>
 
-22\. [According] as they relate to an interval of [more or less] Śrutis, they are of four classes, such as Sonant[^mg28_28_27] (*vādin*), Consonant (*saṃvādin*)[^mg28_29_28] Assonant (*anuvādin*[^mg28_30_29], and Dissonant (*vivādin*)[^mg28_31_30].
+22\. [According] as they relate to an interval of [more or less] Śrutis, they are of four classes, such as Sonant[^mg28_28_28] (*vādin*), Consonant (*saṃvādin*)[^mg28_29_29] Assonant (*anuvādin*[^mg28_30_30], and Dissonant (*vivādin*)[^mg28_31_31].
 
-[^mg28_28_27]: For an explanation of this and succeeding terms see below and GS. I. pp. 462, 463, 467, 468; GS. II. pp. 117-123, MM. p. 9. MH. p. 108.cf. MI. pp. 27-28.
+[^mg28_28_28]: For an explanation of this and succeeding terms see below and GS. I. pp. 462, 463, 467, 468; GS. II. pp. 117-123, MM. p. 9. MH. p. 108.cf. MI. pp. 27-28.
 
-[^mg28_29_28]: See SR. I. 3. 47ff. Kn. says:
+[^mg28_29_29]: See SR. I. 3. 47ff. Kn. says:
 
-[^mg28_30_29]: See below note 2 on 23.
+[^mg28_30_30]: See below note 2 on 23.
 
-[^mg28_31_30]: See below note 1 on 23.
+[^mg28_31_31]: See below note 1 on 23.
 
 According to Dr. A. A. Bake (MM. p. 9.) “the sonant note is the melodic centre of the melody.” See below note 1 of 76-78.
 
-That which is an Aṃśa[^mg28_32_31] [note] anywhere, will in this connexion, be called there Sonant (*vādin*). Those two notes which are at an interval, of nine or thirteen Śrutis from each other are mutually Consonant (*saṃvādin*) e.g. Ṣaḍja and Madhyama, Ṣaḍja and Pañcama, Ṛṣabha and Dhaivata, Gāndhāra and Niṣada in the Ṣaḍja Grāma. Such is the case in the Madhyama Grāma, except that Ṣaḍja and Pañcama are not Consonant while Pañcama and Ṛṣabha are so. [On these there] is a [traditional] Śloka:
+That which is an Aṃśa[^mg28_32_32] [note] anywhere, will in this connexion, be called there Sonant (*vādin*). Those two notes which are at an interval, of nine or thirteen Śrutis from each other are mutually Consonant (*saṃvādin*) e.g. Ṣaḍja and Madhyama, Ṣaḍja and Pañcama, Ṛṣabha and Dhaivata, Gāndhāra and Niṣada in the Ṣaḍja Grāma. Such is the case in the Madhyama Grāma, except that Ṣaḍja and Pañcama are not Consonant while Pañcama and Ṛṣabha are so. [On these there] is a [traditional] Śloka:
 
-[^mg28_32_31]: From its several variants it appears that the term aṃśa is nothing but aṃga misread from some very early ms. For more about this see the Introduction.
+[^mg28_32_32]: From its several variants it appears that the term aṃśa is nothing but aṃga misread from some very early ms. For more about this see the Introduction.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1717,17 +1719,19 @@ That which is an Aṃśa[^mg28_32_31] [note] anywhere, will in this connexion, b
 
 23\. In the Madhyama Grāma, Pañcama, and Ṛṣabha are Consonant while Ṣaḍja and Pañcama are so in the Ṣaḍja Grāma [only].
 
-The notes being at an interval of [two or] twenty Śrutis are Dissonant[^mg28_33_32] e.g. Ṛṣabha and Gāndhāra, Dhaivata and Niṣāda.
+The notes being at an interval of [two or] twenty Śrutis are Dissonant[^mg28_33_33] e.g. Ṛṣabha and Gāndhāra, Dhaivata and Niṣāda.
 
-[^mg28_33_32]: Mataṅga (p. 15. 11 11-12) says : “hantaratvād vivāditvam uktam” and Dattila (19) too says: “hantarau tu vivādinau”;
+[^mg28_33_33]: Mataṅga (p. 15. 11 11-12) says : “hantaratvād vivāditvam uktam” and Dattila (19) too says: “hantarau tu vivādinau”;
 
 Kn. says
 
-Now Sonant, Consonant and Dissonant notes having been determined (lit. established) the remaining ones are to be called Assonant[^mg28_34_33], e.g. Ṛṣabha, Gāndhāra, Dhaivata and Niṣāda to Ṣaḍja; Madhyama, Pañcama and Niṣāda to Ṛṣabbā; and Madhyama, Pañcama and Dhaivata to Gāndhāra; Dhaivata, Pañcama and Niṣāda to Madhyama; Dhaivata and Niṣāda to Pañcama; Ṛṣabha, Pañcama and Madhyama to Dhaivata. [All these are ] in the Ṣaḍja Grāma. In the Madhyama Grāmā too, Pañcama, Dhaivata and Niṣāda [are Assonant] to Madhyama; Ṛṣabha Ṣaḍja, and Gāndhāra to Pañcama; Ṣaḍjā, Ṛṣabha and Gāndhāra to Dhaivata; the same (Ṣāḍja, Ṛṣabha and Gāndhāra) to Niṣāda. As a note [prominently] sounds it is called Sonant; as it sounds in cosonance [with another] it is Consonant; as it sounds discordantly [to another] it is Dissonant, and as it follows [another note] it is called Assonant. These notes become low or high according to the adjustment of the strings, and the varying condition (lit. diversity) of the beam of the Vīṇā and of the sense-organs. So much about the aspects of four classes of notes.
+Now Sonant, Consonant and Dissonant notes having been determined (lit. established) the remaining ones are to be called Assonant[^mg28_34_34], e.g. Ṛṣabha, Gāndhāra, Dhaivata and Niṣāda to Ṣaḍja; Madhyama, Pañcama and Niṣāda to Ṛṣabbā; and Madhyama, Pañcama and Dhaivata to Gāndhāra; Dhaivata, Pañcama and Niṣāda to Madhyama; Dhaivata and Niṣāda to Pañcama; Ṛṣabha, Pañcama and Madhyama to Dhaivata. [All these are ] in the Ṣaḍja Grāma. In the Madhyama Grāmā too, Pañcama, Dhaivata and Niṣāda [are Assonant] to Madhyama; Ṛṣabha Ṣaḍja, and Gāndhāra to Pañcama; Ṣaḍjā, Ṛṣabha and Gāndhāra to Dhaivata; the same (Ṣāḍja, Ṛṣabha and Gāndhāra) to Niṣāda. As a note [prominently] sounds it is called Sonant; as it sounds in cosonance [with another] it is Consonant; as it sounds discordantly [to another] it is Dissonant, and as it follows [another note] it is called Assonant. These notes become low or high according to the adjustment of the strings, and the varying condition (lit. diversity) of the beam of the Vīṇā and of the sense-organs. So much about the aspects of four classes of notes.
 
-[^mg28_34_33]: Mataṅga (p. 144ff.) says that the mutually anuvādī pairs of notes are: sa and ri, pa and dha, sa and dha, pa and ri in the Ṣaḍja-grāma. Sbh. adds one more pair (ma and ri) to these (on SR. I. 3. 50).
+[^mg28_34_34]: Mataṅga (p. 144ff.) says that the mutually anuvādī pairs of notes are: sa and ri, pa and dha, sa and dha, pa and ri in the Ṣaḍja-grāma. Sbh. adds one more pair (ma and ri) to these (on SR. I. 3. 50).
 
-Now, there are two Grāmas[^35]: Ṣaḍja and Madhyama. Each of these two (lit. there) include twenty-two Śrutis in the following manner:
+Now, there are two Grāmas[^mg28_35_35]: Ṣaḍja and Madhyama. Each of these two (lit. there) include twenty-two Śrutis in the following manner:
+
+[^mg28_35_35]: The Grāma may be translated as ‘scale’. Strangway’s theory about its meaning does not appear to be sound (see MH. p. 106). Weber thinks that the Greek word gamma in its musical sense, is nothing but a derivation from the Sanskrit word grāma. Indische Streifen, 1.3. (Ref.MM. p. 10). According to Nārada there is one more Grāma named Gāndhāra (NāŚ. I. 2. 8). SR (I. 4. 5) too mentions this. For more about Grāma see MH. pp. 108-112.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1756,19 +1760,19 @@ Now, there are two Grāmas[^35]: Ṣaḍja and Madhyama. Each of these two (lit.
 
 <details><summary>Manomohan Ghosh</summary>
 
-24\. Śrutis in the Ṣaḍja Grāma are shown as follows:—three [in Ṛṣabha],[^mg28_36_34] two [in Gāndhāra], four [in Madhyama], four [in Pañcama], three [in Dhaivata], two [in Niṣāda] and four [in Ṣaḍja].
+24\. Śrutis in the Ṣaḍja Grāma are shown as follows:—three [in Ṛṣabha],[^mg28_36_36] two [in Gāndhāra], four [in Madhyama], four [in Pañcama], three [in Dhaivata], two [in Niṣāda] and four [in Ṣaḍja].
 
-[^mg28_36_34]: Probably due to the exigency of metre, the NŚ. in describing here the Śrutis of each note, begins from Ṛṣabha.
+[^mg28_36_36]: Probably due to the exigency of metre, the NŚ. in describing here the Śrutis of each note, begins from Ṛṣabha.
 
-In the Madhyama Grāma Pañcama should be made difficient in one Śruti. The difference which occurs in Pañcama when it is raised[^mg28_37_35] or lowered by a Śruti and when consequential slackness[^mg28_38_36] or tenseness [of strings] occurs, will indicate a typical (*pramāṇa*) Śruti.[^mg28_39_37] We shall explain the system of these [Śrutis], The two Vīṇās with beams (*daṇḍa*) and strings of similar measure,[^mg28_40_38] and with similar adjustment of the latter in the Ṣaḍja Grāma should be made [ready]. [Then] one of these should be tuned in the Madhyama Grāma by lowering Pañcama [by one of Śruti]. The same (Vīṇā) by adding one Śruti (lit. due to adding of one Śruti) to Pañcama will be tuned in the Ṣaḍja Grāma. This is the meaning of decreasing a Śruti (lit. thus a Śruti is decreased). Again due to the decrease of a Śruti in another [Vīṇā] Gāndhāra and Niṣāda will merge with Dhaivata and Ṛṣbha respectively, when there is an interval of two Śrutis between them.
+In the Madhyama Grāma Pañcama should be made difficient in one Śruti. The difference which occurs in Pañcama when it is raised[^mg28_37_37] or lowered by a Śruti and when consequential slackness[^mg28_38_38] or tenseness [of strings] occurs, will indicate a typical (*pramāṇa*) Śruti.[^mg28_39_39] We shall explain the system of these [Śrutis], The two Vīṇās with beams (*daṇḍa*) and strings of similar measure,[^mg28_40_40] and with similar adjustment of the latter in the Ṣaḍja Grāma should be made [ready]. [Then] one of these should be tuned in the Madhyama Grāma by lowering Pañcama [by one of Śruti]. The same (Vīṇā) by adding one Śruti (lit. due to adding of one Śruti) to Pañcama will be tuned in the Ṣaḍja Grāma. This is the meaning of decreasing a Śruti (lit. thus a Śruti is decreased). Again due to the decrease of a Śruti in another [Vīṇā] Gāndhāra and Niṣāda will merge with Dhaivata and Ṛṣbha respectively, when there is an interval of two Śrutis between them.
 
-[^mg28_37_35]: Utkarsas (increase) tīvratā, apakarṣo (decrease) mandatā, Ag.
+[^mg28_37_37]: Utkarsas (increase) tīvratā, apakarṣo (decrease) mandatā, Ag.
 
-[^mg28_38_36]: Mārdavam (slackness) tantryāḥ śithilīkaraṇam, viparītatvam āyatatvam (tenseness) Ag.
+[^mg28_38_38]: Mārdavam (slackness) tantryāḥ śithilīkaraṇam, viparītatvam āyatatvam (tenseness) Ag.
 
-[^mg28_39_37]: Śruti may be translated as ‘interval’. Early authorities differed from one another as to the nature and number of Śrutis. Viśvāvasu thought they were two, some authority considered that their number was three, some twenty-two, some sixty-six and some infinite. Views of the anonymous authorities are known from the following couplet of Kohala:
+[^mg28_39_39]: Śruti may be translated as ‘interval’. Early authorities differed from one another as to the nature and number of Śrutis. Viśvāvasu thought they were two, some authority considered that their number was three, some twenty-two, some sixty-six and some infinite. Views of the anonymous authorities are known from the following couplet of Kohala:
 
-[^mg28_40_38]: Ag. explains this ‘measure’ (prāmaṇa) as length and thickness, others include the number of strings also in this (pramāṇam ānāhapariṇāhau; tantrīṇāṃ tulyatvaṃ saṃkhyayā sthaulyādinā ceti kecit)
+[^mg28_40_40]: Ag. explains this ‘measure’ (prāmaṇa) as length and thickness, others include the number of strings also in this (pramāṇam ānāhapariṇāhau; tantrīṇāṃ tulyatvaṃ saṃkhyayā sthaulyādinā ceti kecit)
 
 Again due to the decrease of a Śruti in another (Vīṇā) Ṛṣbha and Dhaivata will merge with Ṣaḍja and Pañcama respectively when there is an interval of [three] Śrutis. Similarly the same [one] Śruti being again decreased Pañcama, Madhyama and Ṣaḍja will merge with Madhyama, Gāndhāra and Niṣāda respectively when there is an in interval of four Śrutis between them. Thus according this system of Śrutis, [each of] the two Grāmas should be taken as consisting of twentytwo Śrutis. [The following] are the Ślokas to this effect: Śrutis in the Ṣaḍja Grāma
 </details>
@@ -2346,15 +2350,15 @@ Again due to the decrease of a Śruti in another (Vīṇā) Ṛṣbha and Dhaiva
 
 <details><summary>Manomohan Ghosh</summary>
 
-27-28. [In the Madhyama Grāma] Madhyama consists of four Śrutis. Pañcama three, Dhaivata four, Niṣāda two, Ṣaḍja four, Ṛṣabha three and Gāndhāra two Śrutis[^mg28_41_39]. [Thus] the system of [mutual] intervals (*antara*) has been explained.
+27-28. [In the Madhyama Grāma] Madhyama consists of four Śrutis. Pañcama three, Dhaivata four, Niṣāda two, Ṣaḍja four, Ṛṣabha three and Gāndhāra two Śrutis[^mg28_41_41]. [Thus] the system of [mutual] intervals (*antara*) has been explained.
 
-[^mg28_41_39]: (27-28) 1 The Gāndhāra Grāma became obsolete at the time of the NŚ., which ignores it. For its Śrutis see SR. I. 4. 4-5 and MM. p. 10.
+[^mg28_41_41]: (27-28) 1 The Gāndhāra Grāma became obsolete at the time of the NŚ., which ignores it. For its Śrutis see SR. I. 4. 4-5 and MM. p. 10.
 
-Now about the Mūrchanās[^mg28_42_40]. They are of fourteen kinds in the two Grāmas[^mg28_43_41].
+Now about the Mūrchanās[^mg28_42_42]. They are of fourteen kinds in the two Grāmas[^mg28_43_43].
 
-[^mg28_42_40]: The ‘Mūrchanā’ has often been translated as ‘mode’ of the Western music (See GS. I. p. 284; MH. p. 106; MM. pp. 10-11). But we are not sure about the accuracy of this. For further details about the term see GS. I. pp. 285ff; GS. II. pp. 14, 83ff. Mataṅga explains the term as follows:
+[^mg28_42_42]: The ‘Mūrchanā’ has often been translated as ‘mode’ of the Western music (See GS. I. p. 284; MH. p. 106; MM. pp. 10-11). But we are not sure about the accuracy of this. For further details about the term see GS. I. pp. 285ff; GS. II. pp. 14, 83ff. Mataṅga explains the term as follows:
 
-[^mg28_43_41]: For the Mūrchanās of the Gāndhāra Grāma see NāS. I. 2. 9 and SR. I. 4. 25-26.
+[^mg28_43_43]: For the Mūrchanās of the Gāndhāra Grāma see NāS. I. 2. 9 and SR. I. 4. 25-26.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2479,9 +2483,9 @@ In the Madhyama Grāma [occur the following Mūrchanās].
 
 31-32. Based on the Madhyama Grāma there are seven Mūrchanās: the first Sauvīrī the second Hariṇāśvā, the third Kalopanatā, the fourth Śuddhamadhyā, the fifth Mārgavī, the sixth Pauravī and the seventh Hṛṣyakā.
 
-[The first] notes[^mg28_44_42] of these are respectively Madhyama, Gāndhāra, Ṛṣabha, Ṣaḍja, Niṣāda, Dhaivata and Pañcama.
+[The first] notes[^mg28_44_44] of these are respectively Madhyama, Gāndhāra, Ṛṣabha, Ṣaḍja, Niṣāda, Dhaivata and Pañcama.
 
-[^mg28_44_42]: Though NŚ. is silent on the point, the SR. gives the differing pitch of notes as they appear in the Mūrchanās. (Seel. 12-14 and Sbh. thereon).
+[^mg28_44_44]: Though NŚ. is silent on the point, the SR. gives the differing pitch of notes as they appear in the Mūrchanās. (Seel. 12-14 and Sbh. thereon).
 
 [Thus] the first notes of these serially are: in the Ṣaḍja Grāma—Uttaramandrā [is to begin] with Ṣaḍja, Rajanī with Niṣāda, Uttarāyatā with Dhaivata, Śuddhaṣaḍjā with Pañcama, Matsarīkṛtā with Madhyama, Aśvakrāntā with Gāndhāra, and Abhirudgatā with Ṛṣabha.
 
@@ -2656,13 +2660,13 @@ Thus combined in [different] orders, the notes constitute fourteen Mūrchanās o
 
 <details><summary>Manomohan Ghosh</summary>
 
-33-34. The seven notes combined in [different] orders (lit. having an order) are called [full or heptatonic] Mūrchanās. Tānas[^mg28_45_43] consisting of six and five notes are [respectively] called hexatone (*ṣāḍava*)[^mg28_46_44] and pentatone (*auḍavita*).[^mg28_47_45] Besides these, there is another kind of Mūrchanā which includes the Overlapping notes or is combined with the Kākalī notes or the intermediate notes (*antarasvara*), and this belongs to both the Grāmas (Ṣaḍja and Madhyama).
+33-34. The seven notes combined in [different] orders (lit. having an order) are called [full or heptatonic] Mūrchanās. Tānas[^mg28_45_45] consisting of six and five notes are [respectively] called hexatone (*ṣāḍava*)[^mg28_46_46] and pentatone (*auḍavita*).[^mg28_47_47] Besides these, there is another kind of Mūrchanā which includes the Overlapping notes or is combined with the Kākalī notes or the intermediate notes (*antarasvara*), and this belongs to both the Grāmas (Ṣaḍja and Madhyama).
 
-[^mg28_45_43]: Tānas or pure Tānas are included into the Mūrchanās. Difference between them seems to be that the latter includes all the seven notes, while in the former, one or two notes except Madhyama in all Grāmas, and Dhaivata in the Ṣaḍja Grāma, and Pañcama in the Madhyama Grāma are so very weakly ‘worked’ that they are considered as dropped. For the two ways of working such Tānas see below. NŚ. does not seem to be quite clear about the function of Mūrchanās, and Tānas which they include. But Ag. says “tānāśca kutapa upayujyante”. It is doubtful whether the modern use of the term Tāna, is very old. The Mūrchanā in its original sense seems to have disappeared from the later Indian music (see MH. p. 106).
+[^mg28_45_45]: Tānas or pure Tānas are included into the Mūrchanās. Difference between them seems to be that the latter includes all the seven notes, while in the former, one or two notes except Madhyama in all Grāmas, and Dhaivata in the Ṣaḍja Grāma, and Pañcama in the Madhyama Grāma are so very weakly ‘worked’ that they are considered as dropped. For the two ways of working such Tānas see below. NŚ. does not seem to be quite clear about the function of Mūrchanās, and Tānas which they include. But Ag. says “tānāśca kutapa upayujyante”. It is doubtful whether the modern use of the term Tāna, is very old. The Mūrchanā in its original sense seems to have disappeared from the later Indian music (see MH. p. 106).
 
-[^mg28_46_44]: The term auḍavita and auḍava have often been read respectively as auḍuvita and auḍuva with a notion about their connection with uḍu (= star). Oḍava or auḍava which lies at the basis of these terms, appears to be a non-Aryan word meaning probably ‘five’, and ṣāḍava too may likewise be of the same origin, and may mean ‘six’, and its another form might have been ṣoḍava connected with ṣoḍa in ṣoḍaśa. This hypothesis may better explain in case of ṣaṭ, the appearance of a cerebral sound in place of I-E k.
+[^mg28_46_46]: The term auḍavita and auḍava have often been read respectively as auḍuvita and auḍuva with a notion about their connection with uḍu (= star). Oḍava or auḍava which lies at the basis of these terms, appears to be a non-Aryan word meaning probably ‘five’, and ṣāḍava too may likewise be of the same origin, and may mean ‘six’, and its another form might have been ṣoḍava connected with ṣoḍa in ṣoḍaśa. This hypothesis may better explain in case of ṣaṭ, the appearance of a cerebral sound in place of I-E k.
 
-[^mg28_47_45]: See note 2 above.
+[^mg28_47_47]: See note 2 above.
 
 About the function of the Mūrchanā and Tāna, Sbh. says:
 
@@ -2676,13 +2680,13 @@ The hexatonic ones have seven varieties, e.g. four Tānas devoid of Ṣaḍja, �
 
 The pentatonic ones have five varieties e.g. three Tānas devoid of Ṣaḍja and Pañcama, of Ṛṣabha and Pañcama, and of Gāndhāra and Niṣāda in the Ṣaḍja Grāma, two Tānas devoid of Ṛṣabha and Dhaivata, and of Gāndhāra and Niṣāda in the Madhyama Grāma. Thus these being worked in all, the pentatonic Mūrchanās [in the two Grāmas] will give rise to thirty-five Tānas, twenty-one in the Ṣaḍja Grāma and fourteen in the Madhyama Grāma.
 
-There are two ways of working the Tāna in the string (*tantrī*): Entrance (*praveśa*) and Arrest (*nigraha*). The Entrance is made by sharpening (lit. emphasizing) the preceding (*adhara*) note and by sortening (*mārdava*) the succeeding (*uttara*) note. And the Arrest is non-touching, i.e., not touching the Madhyama note. The Mūrchanā is indicated by the Madhyama note of the Vīṇā, because it is constant (*anāśī*. lit. not perishable). Hence the Entrance and the Arrest [do not] relate to the Madhyama note. The variety of the Tānas and the Mūrchanās thus [arising], provides enjoyment to the hearer as well as to the musician (*prayoktṛ*, lit. producer). The Mūrchanā [and Tāna] are also of use [because their practice helps] the attainment of the voice-registers (*sthāna-prāpti*).[^mg28_48_46]
+There are two ways of working the Tāna in the string (*tantrī*): Entrance (*praveśa*) and Arrest (*nigraha*). The Entrance is made by sharpening (lit. emphasizing) the preceding (*adhara*) note and by sortening (*mārdava*) the succeeding (*uttara*) note. And the Arrest is non-touching, i.e., not touching the Madhyama note. The Mūrchanā is indicated by the Madhyama note of the Vīṇā, because it is constant (*anāśī*. lit. not perishable). Hence the Entrance and the Arrest [do not] relate to the Madhyama note. The variety of the Tānas and the Mūrchanās thus [arising], provides enjoyment to the hearer as well as to the musician (*prayoktṛ*, lit. producer). The Mūrchanā [and Tāna] are also of use [because their practice helps] the attainment of the voice-registers (*sthāna-prāpti*).[^mg28_48_48]
 
-[^mg28_48_46]: It appears from this that by imitating the Mūrchanās and Tānas produced in the Viṇā, singers attained the facility of producing notes from, any voice-register they liked. See above note 2 on 13-14.
+[^mg28_48_48]: It appears from this that by imitating the Mūrchanās and Tānas produced in the Viṇā, singers attained the facility of producing notes from, any voice-register they liked. See above note 2 on 13-14.
 
-There are three voice-registers. Their description has been given in the rules regarding the Intonation (*kākū*).[^mg28_49_47]
+There are three voice-registers. Their description has been given in the rules regarding the Intonation (*kākū*).[^mg28_49_49]
 
-[^mg28_49_47]: See XIX. 37ff before.
+[^mg28_49_49]: See XIX. 37ff before.
 
 I shall now relate the rules regarding the Overlapping of notes (*sādhāraṇa-vidhi*). The Overlapping (*sādhāraṇa*) means the quality of a noce rising between two [consecutive] notes [in a Grāma]. Why? The thing which exists between the two [similar things, partly merging into each other] is overlapping (*sādhāraṇa*), e.g., the transition of a season.
 </details>
@@ -3857,13 +3861,13 @@ There are two kinds of Overlapping: Overlapping in notes (*savarasādhāraṇa*)
 
 The Kākalī and the transitional note (*antarasvara*) are the Overlapping notes (*svarasādhāraṇa*). Now if two Śrutis are added to Niṣāda, it is called Kākalī Niṣāda and not Ṣaḍja; as it is a note rising between the two (pure Niṣāda and Ṣaḍja), it become Overlapping. Similarly [the two Śrutis being added to it] Gāndhāra becomes transitional Gāndhāra and not Madhyama, because it is a transitional note (*antarasvara*) between the two (Madhyama and Gāndhāra). Thus the Overlapping notes [occur].
 
-Why is Niṣāda called Kākalī? Because it is an indistinct second, or it is produced with [slight] pulling (*akṛṣṭatva*[^mg28_50_48]) or due to its very fineness (*saukṣmya*[^mg28_51_49]) or because it behaves like the crow’s eye (*kākākṣi*)[^mg28_52_50] and relates to the two [notes, Niṣāda and Ṣaḍja], it is called (*kākalī*). Just as salt among the six [kinds of] taste (*rasa*), is called Kṣāra (corrosive), so Niṣāda is called Kākalī, and the Overlapping note is called the transitional note.
+Why is Niṣāda called Kākalī? Because it is an indistinct second, or it is produced with [slight] pulling (*akṛṣṭatva*[^mg28_50_50]) or due to its very fineness (*saukṣmya*[^mg28_51_51]) or because it behaves like the crow’s eye (*kākākṣi*)[^mg28_52_52] and relates to the two [notes, Niṣāda and Ṣaḍja], it is called (*kākalī*). Just as salt among the six [kinds of] taste (*rasa*), is called Kṣāra (corrosive), so Niṣāda is called Kākalī, and the Overlapping note is called the transitional note.
 
-[^mg28_50_48]: “cakṛṣṭa=īṣatkṛṣṭa (tadalpārthe naña) |”
+[^mg28_50_50]: “cakṛṣṭa=īṣatkṛṣṭa (tadalpārthe naña) |”
 
-[^mg28_51_49]: “saukṣmaṃ vaivitraṃ nipuṇasādhyatā ca ||” Ag.
+[^mg28_51_51]: “saukṣmaṃ vaivitraṃ nipuṇasādhyatā ca ||” Ag.
 
-[^mg28_52_50]: Cf. “kākākṣigolakanyāya”
+[^mg28_52_52]: Cf. “kākākṣigolakanyāya”
 
 The Overlapping Jāti (*jātisādhārana*) [arises] from observing in another Grāma the notes which belong to the minor limbs of two or more Jātis which are in the same Grāma and have common Aṃśas. The Overlapping note (*svarasàdhāraṇa*) belonging to the two Grāmas (Ṣaḍja and Madhyama) is of two kinds. Why? For, occurring in the Ṣaḍja Grāma it is the Overlapping Ṣaḍja, and in the Madhyama Grāma it is Overlapping Madhyama. The Overlapping here is a special nature of the note. This is so in the Ṣaḍja Grāma, and the same [also] is the case in the Madhyama Grāma. Due to the delicacy of its production (*proyoga-saukṣmya*) it is fitly called Kaiśika (capillary). This is the Overlapping note which is used in Jātis where Niṣāda and Gāndhāra are weak (*alpa*). On these points there are the two Ślokas:
 </details>
@@ -4009,9 +4013,9 @@ We shall now explain the Jātis.
 
 <details><summary>Manomohan Ghosh</summary>
 
-38-39. The Jātis[^mg28_53_51] relating to the Overlapping notes are three in number: Madhyama, Pañcamī and Ṣaḍjamadhyā. Their constituent parts are Ṣaḍja, Madhyama and Pañcama of which the Pañcamī will be distinct, but weaker than the rest in its own note (i.e. Pañcama).
+38-39. The Jātis[^mg28_53_53] relating to the Overlapping notes are three in number: Madhyama, Pañcamī and Ṣaḍjamadhyā. Their constituent parts are Ṣaḍja, Madhyama and Pañcama of which the Pañcamī will be distinct, but weaker than the rest in its own note (i.e. Pañcama).
 
-[^mg28_53_51]: On the meaning of Jāti, Kn. says “grāmahayāccāyanta iti jātyaḥ” and Sbh. “sakalasya rāgāderjanmahetutvājjātyaḥ” (on SR. I. 7. 3). See also Bd. pp. 55-56. But Jātis are the primitive melody-types from which Rāgas of later Hindu music developed. Jāti meaning ‘birth’ probably stands here for recognized melody-types of the day, which were considered to be of (pure) birth as opposed to other types which were hybrids. For the characteristics of the Jātis see 73-74 below.
+[^mg28_53_53]: On the meaning of Jāti, Kn. says “grāmahayāccāyanta iti jātyaḥ” and Sbh. “sakalasya rāgāderjanmahetutvājjātyaḥ” (on SR. I. 7. 3). See also Bd. pp. 55-56. But Jātis are the primitive melody-types from which Rāgas of later Hindu music developed. Jāti meaning ‘birth’ probably stands here for recognized melody-types of the day, which were considered to be of (pure) birth as opposed to other types which were hybrids. For the characteristics of the Jātis see 73-74 below.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4065,9 +4069,9 @@ We shall now explain the Jātis.
 
 <details><summary>Manomohan Ghosh</summary>
 
-40-41. The seven Jātis[^mg28_54_52] in the Ṣaḍja Grāma are; Ṣāḍji, Ārṣabhī, Dhaivati, Naiṣādi, Ṣaḍjodīcyavatī, Ṣaḍjakaiśikī and Ṣaḍjamadhyamā.
+40-41. The seven Jātis[^mg28_54_54] in the Ṣaḍja Grāma are; Ṣāḍji, Ārṣabhī, Dhaivati, Naiṣādi, Ṣaḍjodīcyavatī, Ṣaḍjakaiśikī and Ṣaḍjamadhyamā.
 
-[^mg28_54_52]: See SR I. 7. 17.
+[^mg28_54_54]: See SR I. 7. 17.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4110,9 +4114,9 @@ We shall now explain the Jātis.
 
 <details><summary>Manomohan Ghosh</summary>
 
-42-13. The eleven Jātis[^mg28_55_53] in the Madhyama Grāma are; Gāndhārī, Raktagāndhārī, Gāndhārodīcyavā, Madhyamodīcyavā, Madhyama, Pāñcamī, Gāndhārapañcamī, Āndhrī, Nandayantī, Karmāravī and Kaiśikī.
+42-13. The eleven Jātis[^mg28_55_55] in the Madhyama Grāma are; Gāndhārī, Raktagāndhārī, Gāndhārodīcyavā, Madhyamodīcyavā, Madhyama, Pāñcamī, Gāndhārapañcamī, Āndhrī, Nandayantī, Karmāravī and Kaiśikī.
 
-[^mg28_55_53]: See SR. I. 7. 18. SR. (I. 7. 18-20.) classifies them also into (i), Purṇā (heptatonic), (ii) Pūrṇa-ṣāḍavā (heptatonic and hexatonic) and (iii) Pūrṇā-sādavauḍavitā (heptatonic, hexatonic as well as pentatonic).
+[^mg28_55_55]: See SR. I. 7. 18. SR. (I. 7. 18-20.) classifies them also into (i), Purṇā (heptatonic), (ii) Pūrṇa-ṣāḍavā (heptatonic and hexatonic) and (iii) Pūrṇā-sādavauḍavitā (heptatonic, hexatonic as well as pentatonic).
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4157,11 +4161,11 @@ We shall now explain the Jātis.
 
 44\. There are the eighteen Jātis of which I spoke before. I shall now describe the Nyāsa (terminal note) and Apanyāsa (semi-terminal note) which they include.
 
-Of these eighteen, seven owe their names to the seven notes. They are of two kinds pure (*śuddha*) and modified (*vikṛta*). In the Ṣaḍja Grāma the pure (Jātis) are Ṣāḍjī, Ārṣabhi, Dhaivatī and Niṣādavatī (= Naiṣādī) and in the Madhyama Grāma they are Gāndhāri, Madhyama and Pañcāmī. ‘Pure’ (*śuddha*) in this connexion means having Svarāṃśa[^mg28_56_54] (= Aṃśa), Graha[^mg28_57_55] and Nyāsa[^mg28_57_55] consisting of all the [seven] notes (lit. not difficient in notes). When some of these [Jātis] lack two or more of the [prescribed] characteristics except the Nyāsa, they are called ‘modified’ (*vikṛtā*). Hence (lit. due to this) those indeed are pure Jātis, and these indeed are modified ones (i.e. Jātis). In the observation of the Nyāsa in the [pure], Jātis the note should be regularly Mandra; but in case the modified Jātis, there is no rule [about it]. The modified [Jātis] are eleven in number and they grow from combination. [These] eleven are formed from their mutual combination, as follows:
+Of these eighteen, seven owe their names to the seven notes. They are of two kinds pure (*śuddha*) and modified (*vikṛta*). In the Ṣaḍja Grāma the pure (Jātis) are Ṣāḍjī, Ārṣabhi, Dhaivatī and Niṣādavatī (= Naiṣādī) and in the Madhyama Grāma they are Gāndhāri, Madhyama and Pañcāmī. ‘Pure’ (*śuddha*) in this connexion means having Svarāṃśa[^mg28_56_56] (= Aṃśa), Graha[^mg28_57_57] and Nyāsa[^mg28_57_57] consisting of all the [seven] notes (lit. not difficient in notes). When some of these [Jātis] lack two or more of the [prescribed] characteristics except the Nyāsa, they are called ‘modified’ (*vikṛtā*). Hence (lit. due to this) those indeed are pure Jātis, and these indeed are modified ones (i.e. Jātis). In the observation of the Nyāsa in the [pure], Jātis the note should be regularly Mandra; but in case the modified Jātis, there is no rule [about it]. The modified [Jātis] are eleven in number and they grow from combination. [These] eleven are formed from their mutual combination, as follows:
 
-[^mg28_56_54]: See above note I of (40-41) and 41-42).
+[^mg28_56_56]: See above note I of (40-41) and 41-42).
 
-[^mg28_57_55]: For a definition of these term see below 74ff.
+[^mg28_57_57]: For a definition of these term see below 74ff.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4425,11 +4429,11 @@ Of these eighteen, seven owe their names to the seven notes. They are of two kin
 
 <details><summary>Manomohan Ghosh</summary>
 
-47\. The Ṣaḍja-madhyama[^mg28_58_56] is formed by the Ṣāḍji, the Madhyama. The Ṣaḍjakaiśiki[^mg28_59_57] Jāti is formed by the Ṣāḍji and the Gāndhārī.
+47\. The Ṣaḍja-madhyama[^mg28_58_58] is formed by the Ṣāḍji, the Madhyama. The Ṣaḍjakaiśiki[^mg28_59_59] Jāti is formed by the Ṣāḍji and the Gāndhārī.
 
-[^mg28_58_56]: The constitution of modified Jātis, has been given in Bd. in a slightly different language (pp. 54-55). The passage appears there as a quotation from Bharata, though actually it has been re-written. See also SR. I. 7. 10-16.
+[^mg28_58_58]: The constitution of modified Jātis, has been given in Bd. in a slightly different language (pp. 54-55). The passage appears there as a quotation from Bharata, though actually it has been re-written. See also SR. I. 7. 10-16.
 
-[^mg28_59_57]: See note 1 above.
+[^mg28_59_59]: See note 1 above.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4774,9 +4778,9 @@ Of these eighteen, seven owe their names to the seven notes. They are of two kin
 
 <details><summary>Manomohan Ghosh</summary>
 
-52\. The Āndhrī is formed by the Gāndhāri, and the Ārsabhī[^mg28_60_58]. The Nandayantī is formed by the Gāndhāri, the Pañcamī and the Ārṣabhī.
+52\. The Āndhrī is formed by the Gāndhāri, and the Ārsabhī[^mg28_60_60]. The Nandayantī is formed by the Gāndhāri, the Pañcamī and the Ārṣabhī.
 
-[^mg28_60_58]: C. reads Ṣāḍjī instead of Ārṣabhī. But Bd. read (p. 54 “ārṣabhyāstu bhavedāndhī(?) gāndhāryāścaiva saṅgarāt”) See also SR. I. 7. 12.
+[^mg28_60_60]: C. reads Ṣāḍjī instead of Ārṣabhī. But Bd. read (p. 54 “ārṣabhyāstu bhavedāndhī(?) gāndhāryāścaiva saṅgarāt”) See also SR. I. 7. 12.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4920,9 +4924,9 @@ The Kaiśikī is formed by the Sāḍjī, the Gāndhārī, the Madhyama, the Pa�
 
 <details><summary>Manomohan Ghosh</summary>
 
-56\. Of these the four heptatonic (*saptasvarā*) and the ten pentatonic (*pañcasvarā*) and the four hexatonic (*ṣaṭsvarā*)[^mg28_61_59].
+56\. Of these the four heptatonic (*saptasvarā*) and the ten pentatonic (*pañcasvarā*) and the four hexatonic (*ṣaṭsvarā*)[^mg28_61_61].
 
-[^mg28_61_59]: See Bd. 188 (p. 55); SR. I. 7. 18.
+[^mg28_61_61]: See Bd. 188 (p. 55); SR. I. 7. 18.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4962,9 +4966,9 @@ The Kaiśikī is formed by the Sāḍjī, the Gāndhārī, the Madhyama, the Pa�
 
 <details><summary>Manomohan Ghosh</summary>
 
-57\. [Of these] the Madhyamodīcavā, the Ṣaḍjakaiśikī, the Karmāravī and the Gāndhārapañcamī are heptatonic (lit. full) Jātis[^mg28_62_60].
+57\. [Of these] the Madhyamodīcavā, the Ṣaḍjakaiśikī, the Karmāravī and the Gāndhārapañcamī are heptatonic (lit. full) Jātis[^mg28_62_62].
 
-[^mg28_62_60]: See Bd. 189 (p. 55).
+[^mg28_62_62]: See Bd. 189 (p. 55).
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4984,9 +4988,9 @@ The Kaiśikī is formed by the Sāḍjī, the Gāndhārī, the Madhyama, the Pa�
 
 <details><summary>Manomohan Ghosh</summary>
 
-58-60. The Gāndhārī, the Raktagāndhārī, the Madhyama, the Pañcamī, the Kaiśikī, the five [Jātis] in the Madhyama [Grāma], the Ārṣabhī, the Dhaivatī, the Naiṣādi, the Ṣaḍjamadhyamā and the Ṣaḍjodīcyavatī, [the five Jātis] in the Ṣaḍja Grāma, are the ten pentatonic Jātis[^mg28_63_61].
+58-60. The Gāndhārī, the Raktagāndhārī, the Madhyama, the Pañcamī, the Kaiśikī, the five [Jātis] in the Madhyama [Grāma], the Ārṣabhī, the Dhaivatī, the Naiṣādi, the Ṣaḍjamadhyamā and the Ṣaḍjodīcyavatī, [the five Jātis] in the Ṣaḍja Grāma, are the ten pentatonic Jātis[^mg28_63_63].
 
-[^mg28_63_61]: See Bd. 192, 191, 190 (p. 55).
+[^mg28_63_63]: See Bd. 192, 191, 190 (p. 55).
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5118,9 +5122,9 @@ The Kaiśikī is formed by the Sāḍjī, the Gāndhārī, the Madhyama, the Pa�
 
 <details><summary>Manomohan Ghosh</summary>
 
-62\. The Jātis (lit. those) which have been described as pentatonic and hexatonic. may on rare occasions be changed respectively into hexatonic (*ṣāḍavībhūtā*) and pentatonic (*auḍavīkṛtā*)[^mg28_64_62].
+62\. The Jātis (lit. those) which have been described as pentatonic and hexatonic. may on rare occasions be changed respectively into hexatonic (*ṣāḍavībhūtā*) and pentatonic (*auḍavīkṛtā*)[^mg28_64_64].
 
-[^mg28_64_62]: See Bd. 194, 195 (p. 55).
+[^mg28_64_64]: See Bd. 194, 195 (p. 55).
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6183,9 +6187,9 @@ The Ṣaḍjamadhyamā should have no hexatonic treatment including Niṣāda (l
 
 <details><summary>Manomohan Ghosh</summary>
 
-74.[^mg28_65_63] Ten characteristics of the Jātis are: Graha, Aṃśa, Tāra, Mandra, Nyāsa, Apanyāsa, Reduction, (*alpatva*), Amplification (*bahutva*), hexatonic treatment (*ṣāḍava*), and pentatonic treatment (*auḍavita*).
+74.[^mg28_65_65] Ten characteristics of the Jātis are: Graha, Aṃśa, Tāra, Mandra, Nyāsa, Apanyāsa, Reduction, (*alpatva*), Amplification (*bahutva*), hexatonic treatment (*ṣāḍava*), and pentatonic treatment (*auḍavita*).
 
-[^mg28_65_63]: This and the following nine terms have been defined below (75ff). A later writer adds the Antaramārga, Saṃnyāsa and Vinyāsa to these, and make the number thirteen (MM. pp. 36-37).
+[^mg28_65_65]: This and the following nine terms have been defined below (75ff). A later writer adds the Antaramārga, Saṃnyāsa and Vinyāsa to these, and make the number thirteen (MM. pp. 36-37).
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6243,11 +6247,11 @@ The Ṣaḍjamadhyamā should have no hexatonic treatment including Niṣāda (l
 
 <details><summary>Manomohan Ghosh</summary>
 
-75.[^mg28_66_64] Grahas have been like the Aṃśa of all the Jātis. That note which is taken up in the beginning [of a song] is the Graha, and is an alternative[^mg28_67_65] term for the Aṃśa.
+75.[^mg28_66_66] Grahas have been like the Aṃśa of all the Jātis. That note which is taken up in the beginning [of a song] is the Graha, and is an alternative[^mg28_67_67] term for the Aṃśa.
 
-[^mg28_66_64]: The Graha is the note in which the song begins. Mataṅga says
+[^mg28_66_66]: The Graha is the note in which the song begins. Mataṅga says
 
-[^mg28_67_65]: See below note 1 on 76-78.
+[^mg28_67_67]: See below note 1 on 76-78.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6358,15 +6362,15 @@ The Ṣaḍjamadhyamā should have no hexatonic treatment including Niṣāda (l
 
 <details><summary>Manomohan Ghosh</summary>
 
-76-78. The ten characteristics of the Aṃśa[^mg28_68_66] are [as follows]:—
+76-78. The ten characteristics of the Aṃśa[^mg28_68_68] are [as follows]:—
 
-[^mg28_68_66]: This Aṃśa has been rightly compared to the Governing note or the Key-note of the Western music. It is also called Vādīn (Sonant) note and is the basis of the melodic structure of a song (gīta). For more about the term see GS. II. pp. 21, 29, 113, 117. See also above note 1 to 75. Though the Graha and the Aṃśa are synonymous, there is a distinction between the two. On this Kn. says,
+[^mg28_68_68]: This Aṃśa has been rightly compared to the Governing note or the Key-note of the Western music. It is also called Vādīn (Sonant) note and is the basis of the melodic structure of a song (gīta). For more about the term see GS. II. pp. 21, 29, 113, 117. See also above note 1 to 75. Though the Graha and the Aṃśa are synonymous, there is a distinction between the two. On this Kn. says,
 
-The Aṃśa [is that note in the song] on which its charm (*rāga*) depends, and from which the charm proceeds; it is the basis of the variation into low (*mandra*) and high (*tāra*) pitches depending on the [first] five notes (*pañcasvarapara*), and in the combination of many notes it is perceived prominently (*atyartham*), and moreover other strong notes may be to it in relation of Consonance and Assonance, and it is related to the Graha, Apanyāsa, Vinyāsa[^mg28_69_67], Saṃnyāsa[^mg28_70_68] and Nyāsa [notes], and it lies scattered throughout the song.
+The Aṃśa [is that note in the song] on which its charm (*rāga*) depends, and from which the charm proceeds; it is the basis of the variation into low (*mandra*) and high (*tāra*) pitches depending on the [first] five notes (*pañcasvarapara*), and in the combination of many notes it is perceived prominently (*atyartham*), and moreover other strong notes may be to it in relation of Consonance and Assonance, and it is related to the Graha, Apanyāsa, Vinyāsa[^mg28_69_69], Saṃnyāsa[^mg28_70_70] and Nyāsa [notes], and it lies scattered throughout the song.
 
-[^mg28_69_67]: See below note 1 of 101-105.
+[^mg28_69_69]: See below note 1 of 101-105.
 
-[^mg28_70_68]: See below note 1 of 101-105.
+[^mg28_70_70]: See below note 1 of 101-105.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6979,9 +6983,9 @@ The High pitch movement (*tāragati*) depending on the [first] five notes, e.g.
 
 <details><summary>Manomohan Ghosh</summary>
 
-94\. The raising of the pitch from the any of the Aṃśa [notes] should be up to the note fourth from it, or it may be to the fifth note even, but not to any beyond it.[^mg28_71_69]
+94\. The raising of the pitch from the any of the Aṃśa [notes] should be up to the note fourth from it, or it may be to the fifth note even, but not to any beyond it.[^mg28_71_71]
 
-[^mg28_71_69]: Kn. gives the method of raising the pitch as follows.
+[^mg28_71_71]: Kn. gives the method of raising the pitch as follows.
 
 Three kinds of the low pitch movement: that depending on the Aṃśa, on the Nyāsa, and on the Apanyāsa.
 </details>
@@ -7048,21 +7052,21 @@ Three kinds of the low pitch movement: that depending on the Aṃśa, on the Ny�
 
 <details><summary>Manomohan Ghosh</summary>
 
-95\. There is no pitch lower than that of the Aṃśa [notes]; in the Nyāsa such a pitch will be separated by two notes, and when the Gāndhāra is the Graha and the Nyāsa,. Ṛṣabha and Dhaivata are seen [to bear a low pitch].[^mg28_72_70]
+95\. There is no pitch lower than that of the Aṃśa [notes]; in the Nyāsa such a pitch will be separated by two notes, and when the Gāndhāra is the Graha and the Nyāsa,. Ṛṣabha and Dhaivata are seen [to bear a low pitch].[^mg28_72_72]
 
-[^mg28_72_70]: The translation is tentative. For the method of lowering pitch given in SR I. 7. 34-37 see Sbh.’s comment thereon (GS. II. pp. 113-124).
+[^mg28_72_72]: The translation is tentative. For the method of lowering pitch given in SR I. 7. 34-37 see Sbh.’s comment thereon (GS. II. pp. 113-124).
 
-Reduction (*alpatva*)[^mg28_73_71] is of two kinds: that due to skipping over (*laṃghana*) a note, and that due to non repetition of the same. Among these two (lit. there) the Reduction [of notes] due to skipping over, [leads to] the hexatonic and the pentatonic treatment of the Aṃśas of songs, when they reach the Antaramārga[^mg28_74_72]; and the Reduction of notes due to their non-repetition, consists of enunciating them once according to the Jātis [in which a particular songs is to be sung].
+Reduction (*alpatva*)[^mg28_73_73] is of two kinds: that due to skipping over (*laṃghana*) a note, and that due to non repetition of the same. Among these two (lit. there) the Reduction [of notes] due to skipping over, [leads to] the hexatonic and the pentatonic treatment of the Aṃśas of songs, when they reach the Antaramārga[^mg28_74_74]; and the Reduction of notes due to their non-repetition, consists of enunciating them once according to the Jātis [in which a particular songs is to be sung].
 
-[^mg28_73_71]: Alpatva (Reduction) of a note is qualitative as well as quantitative. The former is skipping over or very lightly touching the note, and the latter is its non-repetition (See GS. II. p. 79).
+[^mg28_73_73]: Alpatva (Reduction) of a note is qualitative as well as quantitative. The former is skipping over or very lightly touching the note, and the latter is its non-repetition (See GS. II. p. 79).
 
-[^mg28_74_72]: The Antaramārga has been taken as an additional characteristic of the Aṃśa. But this is no addition to the definition of the term given in NŚ., but an amplification of the same. See SR. I. 7. 30, and Kn.’s comment thereon.
+[^mg28_74_74]: The Antaramārga has been taken as an additional characteristic of the Aṃśa. But this is no addition to the definition of the term given in NŚ., but an amplification of the same. See SR. I. 7. 30, and Kn.’s comment thereon.
 
-The Amplification (*bahutva*)[^mg28_75_73] is the opposite of the Reduction. Likewise the Movement[^mg28_76_74] (*saṃcāra*) of the other notes which are strong, is of two kinds.
+The Amplification (*bahutva*)[^mg28_75_75] is the opposite of the Reduction. Likewise the Movement[^mg28_76_76] (*saṃcāra*) of the other notes which are strong, is of two kinds.
 
-[^mg28_75_73]: Bahutva (Amplification) is also of two kinds: (a) qualitative i.e., the note being perfectly (i.e., most audibly) produced and (b) quantitative i.e. the note being repeated in many ways (See GS. II. p. 79).
+[^mg28_75_75]: Bahutva (Amplification) is also of two kinds: (a) qualitative i.e., the note being perfectly (i.e., most audibly) produced and (b) quantitative i.e. the note being repeated in many ways (See GS. II. p. 79).
 
-[^mg28_76_74]: The translation is tentative.
+[^mg28_76_76]: The translation is tentative.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7225,13 +7229,13 @@ The Amplification (*bahutva*)[^mg28_75_73] is the opposite of the Reduction. Lik
 
 <details><summary>Manomohan Ghosh</summary>
 
-97.[^mg28_77_75]The Movement (*saṃcāra*) of notes relates to the strong Aṃśa notes, and the Reduction to the weak notes. [These are] the two treatment of the Antaramārgas which gives character to the Jātis.
+97.[^mg28_77_77]The Movement (*saṃcāra*) of notes relates to the strong Aṃśa notes, and the Reduction to the weak notes. [These are] the two treatment of the Antaramārgas which gives character to the Jātis.
 
-[^mg28_77_75]: That is, anuvāin and saṃvādin notes to it.
+[^mg28_77_77]: That is, anuvāin and saṃvādin notes to it.
 
-Hexatonic treatment (*ṣāḍavita*) relates to six notes [in a Grāma]. They are of fourteen kinds and have forty-seven subdivisions. These have been described before in their Jātis and Aṃśas.[^mg28_78_76]
+Hexatonic treatment (*ṣāḍavita*) relates to six notes [in a Grāma]. They are of fourteen kinds and have forty-seven subdivisions. These have been described before in their Jātis and Aṃśas.[^mg28_78_78]
 
-[^mg28_78_76]: See 5860-61 before.
+[^mg28_78_78]: See 5860-61 before.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7283,9 +7287,9 @@ Hexatonic treatment (*ṣāḍavita*) relates to six notes [in a Grāma]. They a
 
 <details><summary>Manomohan Ghosh</summary>
 
-98.[^mg28_79_77] The pentatonic treatment relates to five notes [in a Grāma] and is to be known as being of ten kinds. Its subdivisions are thirty and have been mentioned before.
+98.[^mg28_79_79] The pentatonic treatment relates to five notes [in a Grāma] and is to be known as being of ten kinds. Its subdivisions are thirty and have been mentioned before.
 
-[^mg28_79_77]: See 58 before.
+[^mg28_79_79]: See 58 before.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7310,11 +7314,11 @@ Hexatonic treatment (*ṣāḍavita*) relates to six notes [in a Grāma]. They a
 
 99\. [Groups of] six notes as well as of five notes have their application. Similarly [groups of] four notes also have their uses in the Avakṛṣṭā Dhruvās.
 
-Now about the Nyāsa[^mg28_80_78]. It occurs at the conclusion of the song (lit. limb) and is of twenty-one kinds. The Apanyāsa similarly occurs within the song (lit. limb)[^mg28_81_79] and is of fifty-six kinds.
+Now about the Nyāsa[^mg28_80_80]. It occurs at the conclusion of the song (lit. limb) and is of twenty-one kinds. The Apanyāsa similarly occurs within the song (lit. limb)[^mg28_81_81] and is of fifty-six kinds.
 
-[^mg28_80_78]: The Nyāsa has been compared to Cadence of the Western music. See GS. II. pp. 35, 118. Some later writer connects the Nyāsa with Rāgas:
+[^mg28_80_80]: The Nyāsa has been compared to Cadence of the Western music. See GS. II. pp. 35, 118. Some later writer connects the Nyāsa with Rāgas:
 
-[^mg28_81_79]: The Apanyāsa note occurs at the conclusion of each division (vidārī) of the song. Mataṅga says on this point :
+[^mg28_81_81]: The Apanyāsa note occurs at the conclusion of each division (vidārī) of the song. Mataṅga says on this point :
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7344,9 +7348,9 @@ Now about the Nyāsa[^mg28_80_78]. It occurs at the conclusion of the song (lit.
 
 <details><summary>Manomohan Ghosh</summary>
 
-100\. The Nyāsa at the conclusion on the song (lit. limb)[^mg28_82_80] should be made of twenty-one kinds, and the Apanyāsa occurring within the song is of fifty-six kinds.
+100\. The Nyāsa at the conclusion on the song (lit. limb)[^mg28_82_82] should be made of twenty-one kinds, and the Apanyāsa occurring within the song is of fifty-six kinds.
 
-[^mg28_82_80]: The emendation of the text, should be cancelled.
+[^mg28_82_82]: The emendation of the text, should be cancelled.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7373,9 +7377,9 @@ Now about the Nyāsa[^mg28_80_78]. It occurs at the conclusion of the song (lit.
 
 <details><summary>Manomohan Ghosh</summary>
 
-101-102. I have thus spoken properly of the charateristics of the Jātis[^mg28_83_81]. I shall now speak of their Nyāsa and Apanyāsa.
+101-102. I have thus spoken properly of the charateristics of the Jātis[^mg28_83_83]. I shall now speak of their Nyāsa and Apanyāsa.
 
-[^mg28_83_81]: But the Vinyāsa and the Saṃnyāsa mentioned in 76-78 above, have not been defined or explained. It is possible that the passages treating these items, have been lost. The Saṃnyāsa is the closing note of the first division of a song, and is not vivādin to the Arnśa.
+[^mg28_83_83]: But the Vinyāsa and the Saṃnyāsa mentioned in 76-78 above, have not been defined or explained. It is possible that the passages treating these items, have been lost. The Saṃnyāsa is the closing note of the first division of a song, and is not vivādin to the Arnśa.
 
 According to Mataṅga,
 </details>

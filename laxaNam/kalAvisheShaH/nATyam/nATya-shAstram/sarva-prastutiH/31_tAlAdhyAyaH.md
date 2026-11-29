@@ -19208,7 +19208,9 @@ This is the application [of Tālas] in the Aparāntaka of four Kalās. This is t
 
 <details><summary>Manomohan Ghosh</summary>
 
-366-367. The songs of Seven Types are [again] of three kinds[^180]: Niryukta, Pada-niryukta and Aniryukta.
+366-367. The songs of Seven Types are [again] of three kinds[^mg31_180_180]: Niryukta, Pada-niryukta and Aniryukta.
+
+[^mg31_180_180]: See SR. V. 61.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -19237,13 +19239,13 @@ This is the application [of Tālas] in the Aparāntaka of four Kalās. This is t
 
 <details><summary>Manomohan Ghosh</summary>
 
-367-368. The Niryukta[^mg31_181_180] is that which has Śākhā from outside the body of the song. The Padaniryukta[^mg31_182_181] is that which is partially free from such elements outside the song, and the Aniryukta[^mg31_183_182] is quite free from such elements.
+367-368. The Niryukta[^mg31_181_181] is that which has Śākhā from outside the body of the song. The Padaniryukta[^mg31_182_182] is that which is partially free from such elements outside the song, and the Aniryukta[^mg31_183_183] is quite free from such elements.
 
-[^mg31_181_180]: Śd. seems to define this differently. Cf. SR. V. 62.
+[^mg31_181_181]: Śd. seems to define this differently. Cf. SR. V. 62.
 
-[^mg31_182_181]: See note 2 above.
+[^mg31_182_182]: See note 2 above.
 
-[^mg31_183_182]: See note 2 above and also cf. SR. V. 63.
+[^mg31_183_183]: See note 2 above and also cf. SR. V. 63.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -19310,9 +19312,9 @@ This is the application [of Tālas] in the Aparāntaka of four Kalās. This is t
 
 <details><summary>Manomohan Ghosh</summary>
 
-369\. These are the two classes of songs of Seven Types. These Seven Types of songs uttered by Brahman, have come out of the Sāmaveda.[^mg31_184_183]
+369\. These are the two classes of songs of Seven Types. These Seven Types of songs uttered by Brahman, have come out of the Sāmaveda.[^mg31_184_184]
 
-[^mg31_184_183]: See I. 17-18.
+[^mg31_184_184]: See I. 17-18.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -19558,9 +19560,9 @@ This is the application [of Tālas] in the Aparāntaka of four Kalās. This is t
 
 <details><summary>Manomohan Ghosh</summary>
 
-372-374. The group (*gaṇa*) mentioned before[^mg31_185_184], should have one Kalā at its beginning. And this Kalā should consist of four Mātrās. The Madraka (*mādrikī*), the Pāṇikā and the Catuṣpādā songs connected with the praise [of a deity], should be made up of eight or of six limbs, in Tālas of Caturasra or Tryasra forms. Such songs with one, two, or three limbs are to be made up of four Pādas.
+372-374. The group (*gaṇa*) mentioned before[^mg31_185_185], should have one Kalā at its beginning. And this Kalā should consist of four Mātrās. The Madraka (*mādrikī*), the Pāṇikā and the Catuṣpādā songs connected with the praise [of a deity], should be made up of eight or of six limbs, in Tālas of Caturasra or Tryasra forms. Such songs with one, two, or three limbs are to be made up of four Pādas.
 
-[^mg31_185_184]: It is not clear where this has been mentioned.
+[^mg31_185_185]: It is not clear where this has been mentioned.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -19746,11 +19748,11 @@ This is the application [of Tālas] in the Aparāntaka of four Kalās. This is t
 
 <details><summary>Manomohan Ghosh</summary>
 
-377\. [Of these] the Aḍḍitā[^mg31_186_185] and Utthitā[^mg31_187_186] are Caturasra in form consisting of four Sannipātās in the Cañcatpuṭaḥ.
+377\. [Of these] the Aḍḍitā[^mg31_186_186] and Utthitā[^mg31_187_187] are Caturasra in form consisting of four Sannipātās in the Cañcatpuṭaḥ.
 
-[^mg31_186_185]: Not defined anywhere.
+[^mg31_186_186]: Not defined anywhere.
 
-[^mg31_187_186]: Not defined anywhere.
+[^mg31_187_187]: Not defined anywhere.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -19794,11 +19796,11 @@ This is the application [of Tālas] in the Aparāntaka of four Kalās. This is t
 
 <details><summary>Manomohan Ghosh</summary>
 
-378-379. At the end of the Supratiṣṭhā[^mg31_188_187], there should be Sannipāta. Apakṛṣṭa should be in Tryasra [Tāla] depending on Cāpapuṭah. It is combined with four Sannipātas at the end of the Pāda. The *ākāśagraha* of all these will be the Cañcatpuṭaḥ.[^mg31_189_188]
+378-379. At the end of the Supratiṣṭhā[^mg31_188_188], there should be Sannipāta. Apakṛṣṭa should be in Tryasra [Tāla] depending on Cāpapuṭah. It is combined with four Sannipātas at the end of the Pāda. The *ākāśagraha* of all these will be the Cañcatpuṭaḥ.[^mg31_189_189]
 
-[^mg31_188_187]: See below XXXII. 55.
+[^mg31_188_188]: See below XXXII. 55.
 
-[^mg31_189_188]: The trans. is tentative.
+[^mg31_189_189]: The trans. is tentative.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -19920,9 +19922,9 @@ This is the application [of Tālas] in the Aparāntaka of four Kalās. This is t
 
 <details><summary>Manomohan Ghosh</summary>
 
-381\. The two Pādas known as the pair, at the end of the Pādas (?) in the Sannipāta, are to be regularly connected with the Cañcatpuṭaḥ of two Kalās. Śīrṣakas are to be applied with the Pañcapāṇiḥ (i.e. Caturasra) Tāla in two different manners.[^mg31_190_189]
+381\. The two Pādas known as the pair, at the end of the Pādas (?) in the Sannipāta, are to be regularly connected with the Cañcatpuṭaḥ of two Kalās. Śīrṣakas are to be applied with the Pañcapāṇiḥ (i.e. Caturasra) Tāla in two different manners.[^mg31_190_190]
 
-[^mg31_190_189]: This passage seems to be corrupt, and the trans. is tentative.
+[^mg31_190_190]: This passage seems to be corrupt, and the trans. is tentative.
 </details>
 
 <details><summary>मूलम्</summary>

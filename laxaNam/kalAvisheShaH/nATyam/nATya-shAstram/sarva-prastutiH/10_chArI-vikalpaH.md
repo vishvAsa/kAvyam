@@ -137,7 +137,9 @@ title = "१० चारी-विकल्पः"
 
 3\. Cārī: The movement [mainly] with a single foot, is called the Cārī.
 
-Karaṇa[^mg1]: The two feet moving [together] is called the Karaṇa.
+Karaṇa[^mg11_1_1]: The two feet moving [together] is called the Karaṇa.
+
+[^mg11_1_1]: This karaṇa should be distinguished from that mentioned in IV. 30, 34-75, 63ff.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -355,13 +357,13 @@ Maṇḍala: Three or four Khaṇḍas combine to make up the Maṇḍala.
 
 <details><summary>Manomohan Ghosh</summary>
 
-8-10. The following sixteen are the earthly (*bhaumī*) Cārīs: Samapādā, Sthitāvartā, Śakaṭāsyā, Adhyardhikā, Cāṣagati, Vicyavā, Eḍakākrīḍitā, Baddhā, Ūrūdvṛttā, Aḍḍitā, Utsyanditā,[^mg11_2_1] Janitā, Syanditā[^mg11_3_2], Apasyanditā,[^mg11_4_3] Samotsaritamatalli and Matalli.
+8-10. The following sixteen are the earthly (*bhaumī*) Cārīs: Samapādā, Sthitāvartā, Śakaṭāsyā, Adhyardhikā, Cāṣagati, Vicyavā, Eḍakākrīḍitā, Baddhā, Ūrūdvṛttā, Aḍḍitā, Utsyanditā,[^mg11_2_2] Janitā, Syanditā[^mg11_3_3], Apasyanditā,[^mg11_4_4] Samotsaritamatalli and Matalli.
 
-[^mg11_2_1]: G. reads these names as Utspandītā, Apaspanditā and Spanditā and B. as Utspanditā, Syanditā, and Apasyanditā. I have taken the root syand as the basis of all these names. Mss. erratically give -syand and -spand-.
+[^mg11_2_2]: G. reads these names as Utspandītā, Apaspanditā and Spanditā and B. as Utspanditā, Syanditā, and Apasyanditā. I have taken the root syand as the basis of all these names. Mss. erratically give -syand and -spand-.
 
-[^mg11_3_2]: See note 1 above.
+[^mg11_3_3]: See note 1 above.
 
-[^mg11_4_3]: ibid.
+[^mg11_4_4]: ibid.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -524,9 +526,9 @@ Maṇḍala: Three or four Khaṇḍas combine to make up the Maṇḍala.
 
 <details><summary>Manomohan Ghosh</summary>
 
-14\. Samapādā—the two feet close together, the nails [of the toes] meeting, and standing on the spot.[^mg11_5_4]
+14\. Samapādā—the two feet close together, the nails [of the toes] meeting, and standing on the spot.[^mg11_5_5]
 
-[^mg11_5_4]: On the appropriateness of this name see Ag.
+[^mg11_5_5]: On the appropriateness of this name see Ag.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -628,9 +630,9 @@ Maṇḍala: Three or four Khaṇḍas combine to make up the Maṇḍala.
 
 <details><summary>Manomohan Ghosh</summary>
 
-17\. Adhyardhikā—the left foot on the back (i.e. heel) of the right one, the latter to be drawn away [a Tāla and half a part].[^mg11_6_5]
+17\. Adhyardhikā—the left foot on the back (i.e. heel) of the right one, the latter to be drawn away [a Tāla and half a part].[^mg11_6_6]
 
-[^mg11_6_5]: The exact measure (1½ tāla) is given by Ag.
+[^mg11_6_6]: The exact measure (1½ tāla) is given by Ag.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2143,11 +2145,11 @@ Apasyanditā—the reverse of the Syanditā Cārī (*i.e*. another foot being pu
 
 <details><summary>Manomohan Ghosh</summary>
 
-61-63. (Uses): It should be assumed in accepting blessings from the Brahmins[^mg11_7_6], and in mimicking birds. The bridegroom at the marriage ceremony, persons in the sky, chariot and aerial car (*vimāna*), person[^mg11_8_7] of marked sects (*liṅgasthā*) and persons practising vows are also to assume this.
+61-63. (Uses): It should be assumed in accepting blessings from the Brahmins[^mg11_7_7], and in mimicking birds. The bridegroom at the marriage ceremony, persons in the sky, chariot and aerial car (*vimāna*), person[^mg11_8_8] of marked sects (*liṅgasthā*) and persons practising vows are also to assume this.
 
-[^mg11_7_6]: vipramaṅgala—vipraiḥ yan maṅgalāśīrvacanādi etc. (Ag.).
+[^mg11_7_7]: vipramaṅgala—vipraiḥ yan maṅgalāśīrvacanādi etc. (Ag.).
 
-[^mg11_8_7]: liṅgasthān—śaivādyāḥ vratasthā ūrdhvakāyādī prajñaṅgāḥ (?) (Ag.).
+[^mg11_8_8]: liṅgasthān—śaivādyāḥ vratasthā ūrdhvakāyādī prajñaṅgāḥ (?) (Ag.).
 </details>
 
 <details><summary>मूलम्</summary>
