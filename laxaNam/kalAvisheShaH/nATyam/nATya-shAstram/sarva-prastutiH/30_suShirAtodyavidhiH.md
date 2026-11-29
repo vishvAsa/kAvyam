@@ -3,6 +3,11 @@ title = "३० सुषिरातोद्यविधिः"
 
 +++
 
+**॥ श्रीः ॥**
+
+
+**अथ त्रिंशोऽध्यायः[^p139_m_1]**
+
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>अभिनवगुप्तः - अवतारिका</summary>
@@ -19,18 +24,15 @@ title = "३० सुषिरातोद्यविधिः"
 
 एवं प्राक्तनेनाध्यायेन प्रस्तुतनाट्यविषयगान्धर्वोपयोगप्रतिपादनपरतया जातिविनियोगो  
 वर्णालङ्कारादिलक्षणं ततातोद्यस्वरूपं प्रसङ्गतः शुष्कस्वरूपं प्रतिपादितम् ।
-
-तत्र ततादनन्तरं यद्यप्यवनद्धस्यैवोद्देशो  
-युक्तस्ततावनद्धयोर्गेयमानकक्षयोद्वहनहेतुत्वात्तथापि विनियोगे वैणानां स्वराणां वंश्यस्वभावमार्ग उपयोगं  
-गच्छतीति ततानन्तरं सुषिरस्यैव लक्षणं युक्तमित्याह ।
 </details>
 </details>
 
 <pb n="139"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १ आतोद्यं सुषिरम्</summary>
 
-**॥
+आतोद्यं सुषिरं नाम ज्ञेयं वंश-गतं बुधैः ।  
+वैण एव विधिस्तत्र स्वर-ग्राम-समाश्रयः ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -41,48 +43,6 @@ title = "३० सुषिरातोद्यविधिः"
 
 [^mg30_1_1]: As the first Indian flute was made from vaṃśa or bamboo, it was called Vaṃśa. Śd. mentions also horns besides flutes made of wood (khadira and sandal), ivory and different metals (iron, kāṃsya, silver, and gold), which came into use in later times (see SR. VI. 424ff). The conchshell (śaṅkha) is also another hollow (suṣira) instrument, but it is scarcely used as a musical appliance.
 </details>
-
-<details><summary>मूलम्</summary>
-
-**॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-श्रीः ॥**
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-श्रीः ॥**
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-**अथ त्रिंशो ऽध्यायः**
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-**अथ त्रिंशोऽध्यायः[^p139_m_1]**
-
-[^p139_m_1]: **य**. एकत्रिंशोऽध्यायः । **र**. एकोनत्रिंशत्तमः । **भ**. सप्तविंशः । N: एकोनत्रिंशोऽध्यायः
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १ आतोद्यं सुषिरम्</summary>
-
-आतोद्यं सुषिरं नाम ज्ञेयं वंश-गतं बुधैः ।  
-वैण एव विधिस्तत्र स्वर-ग्राम-समाश्रयः ॥ १ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -97,6 +57,10 @@ title = "३० सुषिरातोद्यविधिः"
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
+
+तत्र ततादनन्तरं यद्यप्यवनद्धस्यैवोद्देशो  
+युक्तस्ततावनद्धयोर्गेयमानकक्षयोद्वहनहेतुत्वात्तथापि विनियोगे वैणानां स्वराणां वंश्यस्वभावमार्ग उपयोगं  
+गच्छतीति ततानन्तरं सुषिरस्यैव लक्षणं युक्तमित्याह ।
 
 **आतोद्यं सुषिरं नामेति** ।
 
@@ -1193,7 +1157,7 @@ The very notes which the singer will attain, should be sung in accompaniment of 
 
 <details><summary>मूलम्</summary>
 
-इति भारतीये नाट्यशास्त्रे सुषिरातोद्यलक्षणं[^p148_m_7] नामाध्ययस्त्रिंशः ।
+इति भारतीये नाट्यशास्त्रे सुषिरातोद्यलक्षणं[^p148_m_7] नामाध्ययस्त्रिंशः ।।
 
 [^p148_m_7]: **र**. आतोद्यविधानो नामैकोनत्रिंशत्तमोऽध्यायः । **ड**. विधानो । **न**. विधानं । **भ**. वीणासुषिरातोद्यलक्षणं नामाध्यायः सप्तविंशः । **य**. एकत्रिंशः भमातृकायां वीणाध्याय (२९) भाग अव वंशाध्यायः (३०) । तस्यां मातृकायामयं सप्तविंशत्वेन पठितः । 7a. N:. इति भारतीये सषिरातोद्यविधानो नाम एकोनत्रिंशत् ।।
 </details>
@@ -1213,7 +1177,7 @@ The very notes which the singer will attain, should be sung in accompaniment of 
 
 <details><summary>मूलम्</summary>
 
-।7a
+7a
 </details>
 </details>
 
@@ -1251,6 +1215,6 @@ This passage seems to have been paraphrased by Śd. in his SR. (VI. 652-653), bu
 <details><summary>मूलम्</summary>
 
 **इति महामाहेश्वराभिनवगुप्ताचार्यविरचितायां भारतीयनाट्यवेदविवृतावभिनवभारत्यां  
-सुषिरातोद्यविधिर् अध्यायस् त्रिंशः** ।
+सुषिरातोद्यविधिर् अध्यायस् त्रिंशः** ।।
 </details>
 </details>
