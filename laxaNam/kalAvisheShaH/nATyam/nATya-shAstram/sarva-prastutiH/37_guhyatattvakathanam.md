@@ -187,8 +187,10 @@ title = "३७ गुह्यतत्त्वकथनम्"
 
 <details><summary>मूलम्</summary>
 
-हितं पथ्यं च वक्तव्यो भवान् स्वर्गाधिपो (हि यत्) ।  
+[^p516_m_1b]हितं पथ्यं च वक्तव्यो भवान् स्वर्गाधिपो (हि यत्) ।  
 आचार्यास्तत्र गच्छन्तु गत्वा कुर्वन्तु ते प्रियम् ॥ ६ ॥
+
+[^p516_m_1b]: N: हितं च पथ्यं च वाच्यो भवान् स्वर्ग जपेच्छया (V 210 ab:N)
 </details>
 </details>
 
@@ -229,8 +231,10 @@ title = "३७ गुह्यतत्त्वकथनम्"
 
 <details><summary>मूलम्</summary>
 
-पूर्वमाचार्यकं चैव भवताऽभिहिंत (हि प्रति)श्रुतम् ।  
+[^p516_m_3]पूर्वमाचार्यकं चैव भवताऽभिहिंत (हि प्रति)श्रुतम् ।  
 व्यक्तभावात्त्विदं लब्धं[^p516_m_4] त्वत्सकाशाद् द्विजोत्तम ॥ ८ ॥
+
+[^p516_m_3]: **ड**. पूर्वमाकलितं चैव द्रव्ये हि किल वः श्रुतम्
 
 [^p516_m_4]: **ड**. भावाश्रयं लब्ध्वा । N. वाक्यभावोह्ययं सर्वः
 </details>
@@ -356,8 +360,10 @@ title = "३७ गुह्यतत्त्वकथनम्"
 
 <details><summary>मूलम्</summary>
 
-तस्मिन् (स्मान्) मम गृहे बद्धं नानाप्रकृतिसंश्रयम् ।  
+[^p517_m_1]तस्मिन् (स्मान्) मम गृहे बद्धं नानाप्रकृतिसंश्रयम् ।  
 स्त्रीणां ललितविन्यासैर्यतो नः प्रथयिष्यति ॥ १२ ॥
+
+[^p517_m_1]: **ड**. तस्मात्
 </details>
 </details>
 
@@ -463,8 +469,10 @@ title = "३७ गुह्यतत्त्वकथनम्"
 
 <details><summary>मूलम्</summary>
 
-अस्माकं चैव [^p517_m_7]सर्वेषां नहुषस्य महात्मनः ।  
+[^p517_m_6]अस्माकं चैव [^p517_m_7]सर्वेषां नहुषस्य महात्मनः ।  
 [^p517_m_8]आत्मो(प्तो)पदेशसिद्धं हि नाट्यं प्रोक्तं स्वयंभुवा ॥ १७ ॥
+
+[^p517_m_6]: **ड**. युष्माकं
 
 [^p517_m_7]: **ड**. संक्षेपात्
 
@@ -482,8 +490,10 @@ title = "३७ गुह्यतत्त्वकथनम्"
 
 <details><summary>मूलम्</summary>
 
-शेषमुत्तरतन्त्रेण9a कोहलस्तु करिष्यति[^p517_m_10] ।  
+[^p517_m_9]शेषमुत्तरतन्त्रेण9a कोहलस्तु करिष्यति[^p517_m_10] ।  
 [^p517_m_11]प्रयोगः(गान्)कारिकाश्चैव निरुक्तानि तथैव च ॥ १८ ॥
+
+[^p517_m_9]: **च**. प्रस्तार 9a N. योऽयमुत्तरतन्त्रेण
 
 [^p517_m_10]: **च**. कथयिष्यति
 
@@ -579,8 +589,10 @@ title = "३७ गुह्यतत्त्वकथनम्"
 
 <details><summary>मूलम्</summary>
 
-अत्रोपभोगतस्ते तु मानुषीपु ममात्मजाः[^p518_m_2] ।  
+[^p518_m_1]अत्रोपभोगतस्ते तु मानुषीपु ममात्मजाः[^p518_m_2] ।  
 बद्धवन्तोऽधिकस्नेहं तासु तंद् द्विजसत्तमाः (तेषु तेषु द्विजोत्तमाः) ॥ २१ ॥
+
+[^p518_m_1]: **र**. N: अत्रोत्पाद्य सुतांस्ते तु ।
 
 [^p518_m_2]: N: **र**. सुता मम
 </details>
@@ -740,7 +752,7 @@ title = "३७ गुह्यतत्त्वकथनम्"
 <details><summary>मूलम्</summary>
 
 य इदं शृणुयान् नित्यं प्रोक्तं चेदं स्वयम्भुवा ।  
-कुर्यात् प्रयोगं यश्चैवमथवाऽधीतवान् नरः ।। २६ ।
+कुर्यात् प्रयोगं यश्चैवमथवाऽधीतवान् नरः ।। २६ ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -760,7 +772,7 @@ title = "३७ गुह्यतत्त्वकथनम्"
 <details><summary>मूलम्</summary>
 
 या गतिर्वेदविदुषां या गतिर्यज्ञकारिणाम् ।[^p518_m_6]  
-या गतिर्दानशीलानां तां गतिं प्राप्नुयाद्धि सः ।। २७ ।
+या गतिर्दानशीलानां तां गतिं प्राप्नुयाद्धि सः ।। २७ ।।
 
 [^p518_m_6]: N: यज्ञयाजिनाम्
 </details>
@@ -779,7 +791,7 @@ title = "३७ गुह्यतत्त्वकथनम्"
 <details><summary>मूलम्</summary>
 
 दानधर्मेषु सर्वेषु कीर्त्यते तु महत् फलम् ।  
-प्रेक्षणीयप्रदानं हि सर्वदानेषु शस्यते ।। २८ ।
+प्रेक्षणीयप्रदानं हि सर्वदानेषु शस्यते ।। २८ ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -811,7 +823,7 @@ title = "३७ गुह्यतत्त्वकथनम्"
 <details><summary>मूलम्</summary>
 
 न तथा गन्धमाल्येन देवास्तुष्यन्ति पूजिताः ।  
-यथा नाट्यप्रयोगस्थैर्नित्यं तुष्यन्ति मङ्गलैः ।। २९ ।
+यथा नाट्यप्रयोगस्थैर्नित्यं तुष्यन्ति मङ्गलैः ।। २९ ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -838,7 +850,7 @@ title = "३७ गुह्यतत्त्वकथनम्"
 <details><summary>मूलम्</summary>
 
 गान्धर्वं चेह नाट्यं च यः सम्यक् परि(म्यगनु) पालयेत् ।  
-स ईश्वरगणेशानां लभते सद्गतिं पराम् ।। ३० ।
+स ईश्वरगणेशानां लभते सद्गतिं पराम् ।। ३० ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -863,6 +875,11 @@ title = "३७ गुह्यतत्त्वकथनम्"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+82\. The man who properly attends the performance of music (*gāndharva*) and dramas will [after his death] attain the happy and meritorious path in the company of Brahminic sages.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -890,13 +907,23 @@ title = "३७ गुह्यतत्त्वकथनम्"
 
 <details><summary>Manomohan Ghosh</summary>
 
-82\. The man who properly attends the performance of music (*gāndharva*) and dramas will [after his death] attain the happy and meritorious path in the company of Brahminic sages.
+83\. Thus many practices sanctioned by Śāstras have been described in connection with the performance of dramas. Whatever remains unmentioned should be included into practice by experts from an observation (lit. imitative) of people (i.e. their usage).[^mg36_19_19]
+
+[^mg36_19_19]: This shows that the author of the Śāstra did not like to see drama eternally tied to his prescriptions.
+
+What more should I say? Let the earth be full of grains, and be free from diseases for all time. Let there be peace for cows and Brahmins, and let the king protect thus the entire earth.[^mg36_20_20]
+
+[^mg36_20_20]: This is the typical pattern of Bharata-vākyas met with in available plays. The term ‘Bharata-vākya’ however does not occur in the Nāṭyaśāstra.
+
+Here ends the Chapter XXXVI of the Nāṭyaśāstra, which treats of the Descent of Drama on the Earth
 </details>
 
 <details><summary>मूलम्</summary>
 
 किं चान्यत् सम्प्रपूर्णा भवतु वसुमती नष्टदुर्भिक्षरोगा  
-शान्तिर्गोब्राह्मणानां भवतु नरपतिः पातु पृथ्वीं समग्राम् ।। ३१ ।
+शान्तिर्गोब्राह्मणानां भवतु नरपतिः पातु पृथ्वीं समग्राम् ।। ३१ ।।[^p519_m_star]
+
+[^p519_m_star]: (N) reads one more verse(V. 233) : महापुण्यं प्रशस्त च लोकानां नयनोत्सवं । नाट्यशास्त्रं समाप्तोऽयं भवतामायुषोवहम् ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -982,22 +1009,9 @@ title = "३७ गुह्यतत्त्वकथनम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Manomohan Ghosh</summary>
-
-83\. Thus many practices sanctioned by Śāstras have been described in connection with the performance of dramas. Whatever remains unmentioned should be included into practice by experts from an observation (lit. imitative) of people (i.e. their usage).[^mg36_19_19]
-
-[^mg36_19_19]: This shows that the author of the Śāstra did not like to see drama eternally tied to his prescriptions.
-
-What more should I say? Let the earth be full of grains, and be free from diseases for all time. Let there be peace for cows and Brahmins, and let the king protect thus the entire earth.[^mg36_20_20]
-
-[^mg36_20_20]: This is the typical pattern of Bharata-vākyas met with in available plays. The term ‘Bharata-vākya’ however does not occur in the Nāṭyaśāstra.
-
-Here ends the Chapter XXXVI of the Nāṭyaśāstra, which treats of the Descent of Drama on the Earth
-</details>
-
 <details><summary>मूलम्</summary>
 
-**नाट्यशास्त्रं संपूर्णम्** ।
+**नाट्यशास्त्रं संपूर्णम्** ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>

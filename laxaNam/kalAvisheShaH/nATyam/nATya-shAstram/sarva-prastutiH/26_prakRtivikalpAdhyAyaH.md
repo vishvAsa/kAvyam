@@ -11,6 +11,9 @@ title = "२६ प्रकृतिविकल्पाध्यायः"
 
 षड्विंशोऽध्यायः
 
+
+(प्रकृतिविकल्पः)
+
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>अभिनवगुप्तः - अवतारिका</summary>
@@ -38,9 +41,10 @@ title = "२६ प्रकृतिविकल्पाध्यायः"
 
 <pb n="292"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १ अनुरूपा विरूपा</summary>
 
-(प्रकृति-विकल्पः)
+अनुरूपा विरूपा च तथा रूपानुरूपिणी ।  
+त्रि-प्रकारेह पात्राणां प्रकृतिश् च विभाविता ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -51,20 +55,6 @@ title = "२६ प्रकृतिविकल्पाध्यायः"
 
 [^mg35_3_3]: Details regarding this are given in XXIII.
 </details>
-
-<details><summary>मूलम्</summary>
-
-(प्रकृतिविकल्पः)
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १ अनुरूपा विरूपा</summary>
-
-अनुरूपा विरूपा च तथा रूपानुरूपिणी ।  
-त्रि-प्रकारेह पात्राणां प्रकृतिश् च विभाविता ॥ १ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -1073,7 +1063,7 @@ Production of plays of this kind, should be made by [an impersonation of] gods, 
 <details><summary>मूलम्</summary>
 
 गीतं नृत्तं तथा वाद्यं प्रस्तारगमनक्रिया ।  
-शिष्यनिष्पादनं चैव षडाचार्यगुणाः स्मृताः ।। ३५ ।
+शिष्यनिष्पादनं चैव षडाचार्यगुणाः स्मृताः ।। ३५ ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -1105,7 +1095,7 @@ Production of plays of this kind, should be made by [an impersonation of] gods, 
 <details><summary>मूलम्</summary>
 
 एतानि पञ्च यो वेत्ति स आचार्यः प्रकीर्तितः ।  
-ऊहापोहौ मतिश्चैव स्मृतिर्मेधा तथैव च ।। ३६ ।
+ऊहापोहौ मतिश्चैव स्मृतिर्मेधा तथैव च ।। ३६ ।।
 </details>
 </details>
 
@@ -1120,7 +1110,7 @@ Production of plays of this kind, should be made by [an impersonation of] gods, 
 <details><summary>मूलम्</summary>
 
 मेधा स्मृतिर्गुणश्लाघा रागः संघर्ष एव च ।  
-उत्साहश्च षडेवैतान् शिष्यस्यापि गुणान् विदुः ।। ३७ ।
+उत्साहश्च षडेवैतान् शिष्यस्यापि गुणान् विदुः ।। ३७ ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -1159,7 +1149,7 @@ Production of plays of this kind, should be made by [an impersonation of] gods, 
 <details><summary>मूलम्</summary>
 
 एवं कार्यं प्रयोगज्ञैर्नानाभूमिविकल्पनम् ।  
-अत ऊर्ध्वं प्रवक्ष्यामि सिद्धीनामपि लक्षणम् ।। ३८ ।
+अत ऊर्ध्वं प्रवक्ष्यामि सिद्धीनामपि लक्षणम् ।। ३८ ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -1180,7 +1170,7 @@ Production of plays of this kind, should be made by [an impersonation of] gods, 
 <details><summary>मूलम्</summary>
 
 इति भारतीये नाट्यशास्त्रे प्रकृतिविकल्पो  
-नाम षड्विंशोऽध्यायः ।
+नाम षड्विंशोऽध्यायः ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>

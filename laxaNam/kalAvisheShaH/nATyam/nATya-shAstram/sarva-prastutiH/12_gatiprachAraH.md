@@ -3302,7 +3302,7 @@ Gait of a person moving in a river will be according to the depth (lit. measure)
 
 <details><summary>मूलम्</summary>
 
-प्रासादारोहणे यत्तु तदेवाद्रिषु कारयेत् ।
+प्रासादारोहणे यत्तु तदेवाद्रिषु कारयेत् ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -3320,7 +3320,6 @@ Gait of a person moving in a river will be according to the depth (lit. measure)
 
 <details><summary>मूलम्</summary>
 
-।  
 केवलमूर्ध्व[^p153_m_6]निक्षेप[^p153_m_7]मद्रिष्वङ्गे भवेदथ ।। १०४
 
 [^p153_m_6]: **ड**--तूर्ध्व

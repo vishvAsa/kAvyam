@@ -3,6 +3,11 @@ title = "०२ मण्डपाध्यायः"
 
 +++
 
+श्रीः ।
+
+
+अथ द्वितीयोऽध्यायः ।
+
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>अभिनवगुप्तः - अवतारिका</summary>
@@ -26,9 +31,10 @@ title = "०२ मण्डपाध्यायः"
 
 <pb n="047"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १ भरतस्य वचः</summary>
 
-श्रीः ।
+भरतस्य वचः श्रुत्वा पप्रच्छुर्मुनयस् ततः ।  
+भगवन् श्रोतुमिच्छामो यजनं रङ्ग-संश्रयम् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -39,33 +45,6 @@ title = "०२ मण्डपाध्यायः"
 
 [^mg02_1_1]: raṅga here means ‘the stage.’ It may also mean the auditorium as well as the spectators sitting there. See Kālidāsa; Śak. I. 4. 2.
 </details>
-
-<details><summary>मूलम्</summary>
-
-श्रीः ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अथ द्वितीयो ऽध्यायः ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-अथ द्वितीयोऽध्यायः ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १ भरतस्य वचः</summary>
-
-भरतस्य वचः श्रुत्वा पप्रच्छुर्मुनयस् ततः ।  
-भगवन् श्रोतुमिच्छामो यजनं रङ्ग-संश्रयम् ॥ १ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -1206,7 +1185,7 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 <details><summary>मूलम्</summary>
 
 [^p054_m_4]तस्माद्देवकृतैर्भावैर्न विस्पर्धेत मानुषः ।  
-[^p054_m_5]मानुषस्य तु गेहस्य सम्प्रवक्ष्यामि लक्षणम् ॥ २३ ।
+[^p054_m_5]मानुषस्य तु गेहस्य सम्प्रवक्ष्यामि लक्षणम् ॥ २३ ।।
 
 [^p054_m_4]: N. अ. इदमर्ध नास्ति ।
 
@@ -1240,11 +1219,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p054_m_6]भूमेर्विभागं [^p054_m_7]पूर्वं तु परीक्षेत [^p054_m_8]प्रयोजकः ।  
-ततो [^p054_m_9]वास्तु प्रमाणेन प्रारभेत [^p054_m_10]शुभेच्छया ।। २४ ।
+ततो [^p054_m_9]वास्तु प्रमाणेन प्रारभेत [^p054_m_10]शुभेच्छया ।। २४ ।।
 
 [^p054_m_6]: प. भूमिभागं परीक्षेत प्रथमं नाट्यवेश्मनः ।
 
@@ -1289,10 +1265,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
 समा स्थिरा [^p055_m_1]तु कठिना कृष्णा गौरी च या भवेत् ।  
-भूमिस्तत्रैव[^p055_m_2] कर्तव्यः कर्तृभिर्नाट्यमण्डपः ।। २५ ।
+भूमिस्तत्रैव[^p055_m_2] कर्तव्यः कर्तृभिर्नाट्यमण्डपः ।। २५ ।।
 
 [^p055_m_1]: म. प्रक । त. ह्यक । अ.छ. सुक । N. च ।
 
@@ -1342,11 +1316,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 प्रथमं शोधनं कृत्वा लाङ्गलेन [^p055_m_3]समुत्कृषेत् ।  
-अस्थिकीलकपालानि[^p055_m_4] तृणगुल्मांश्च शोधयेत् ।। २६ ।
+अस्थिकीलकपालानि[^p055_m_4] तृणगुल्मांश्च शोधयेत् ।। २६ ।।
 
 [^p055_m_3]: प. समुत्क्षिपेत् । त. समुत्तुषेत् ।
 
@@ -1376,11 +1347,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 शोधयित्वा वसुमतीं प्रमाणं निर्दिशेत्ततः ।  
-(त्री[^p055_m_5]ण्युत्तराणि सौम्यं च विशाखापि च रेवती ।
+(त्री[^p055_m_5]ण्युत्तराणि सौम्यं च विशाखापि च रेवती ।।
 
 [^p055_m_5]: इदं पद्यं 'क्ष. म त' पुस्तकेष्वेव दृश्यते । N.omits d.
 </details>
@@ -1407,11 +1375,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 हस्ततिष्यानुराधाश्च प्रशस्ता नाट्यकर्मणि ।)  
-पुष्यनक्षत्रयोगेन[^p055_m_6] शुक्लं सूत्रं [^p055_m_7]प्रसारयेत् ।। २७ ।
+पुष्यनक्षत्रयोगेन[^p055_m_6] शुक्लं सूत्रं [^p055_m_7]प्रसारयेत् ।। २७ ।।
 
 [^p055_m_6]: ठ.म. योगे तु ।
 
@@ -1446,11 +1411,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 कार्यासं [^p055_m_8]बाल्बजं वापि मौञ्जं वाल्कलमेव च ।  
-सूत्रं [^p055_m_9]बुधैस्तु कर्तव्यं [^p055_m_10]यस्य च्छेदो न विद्यते ।। २८ ।
+सूत्रं [^p055_m_9]बुधैस्तु कर्तव्यं [^p055_m_10]यस्य च्छेदो न विद्यते ।। २८ ।।
 
 [^p055_m_8]: क्ष. ठ.म. बादरं वापि वाल्कलं मौञ्जमेव वा । न. वाल्कलं चापि बाल्वजं मौञ्जमेव च । अ छ. शाणजं वापि वाल्कलं मौञ्जमेव च ।
 
@@ -1481,10 +1443,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
 अर्धच्छिन्ने भवेत्सूत्रे स्वामिनो मरणं ध्रुवम् ।  
-[^p056_m_1]त्रिभागच्छिन्नया रज्ज्वा [^p056_m_2]राष्ट्रकोपो विधीयते ।। २९ ।
+[^p056_m_1]त्रिभागच्छिन्नया रज्ज्वा [^p056_m_2]राष्ट्रकोपो विधीयते ।। २९ ।।
 
 [^p056_m_1]: ड. त्रिभागे ।
 
@@ -1507,11 +1467,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 छिन्नायां तु चतुर्भागे प्रयोक्तुर्नाश उच्यते ।  
-[^p056_m_3]हस्तात्प्रभ्रष्टया वापि [^p056_m_4]कश्चित्त्वपचयो भवेत् ।। ३० ।
+[^p056_m_3]हस्तात्प्रभ्रष्टया वापि [^p056_m_4]कश्चित्त्वपचयो भवेत् ।। ३० ।।
 
 [^p056_m_3]: क्ष.ठ.म.त. हस्तप्र । ज. हस्तप्रकृष्टया चापि ।
 
@@ -1534,11 +1491,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p056_m_5]तस्मान्नित्यं प्रयत्नेन [^p056_m_6]रज्जुग्रहणमिष्यते ।  
-कार्यं चैव [^p056_m_7]प्रयत्नेन मानं नाट्यगृहस्य तु ।। ३१ ।
+कार्यं चैव [^p056_m_7]प्रयत्नेन मानं नाट्यगृहस्य तु ।। ३१ ।।
 
 [^p056_m_5]: छ. हस्ता ।
 
@@ -1586,11 +1540,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 मुहूर्तेनानुकूलेन तिथ्या[^p056_m_8] [^p056_m_9]सुकरणेन च ।  
-ब्राह्मणांस्तर्पयित्वा तु10 पुण्याहं वाचयेत्ततः[^p056_m_11] ।। ३२ ।
+ब्राह्मणांस्तर्पयित्वा तु10 पुण्याहं वाचयेत्ततः[^p056_m_11] ।। ३२ ।।
 
 [^p056_m_8]: न. तथा ।
 
@@ -1620,11 +1571,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p056_m_12]शान्तितोयं ततो दत्त्वा ततः सूत्रं प्रसारयेत् ।  
-चतुष्पष्टिकरान्कृत्वा [^p056_m_13]द्विधा कुर्यात्पुनश्च तान् ।। ३३ ।
+चतुष्पष्टिकरान्कृत्वा [^p056_m_13]द्विधा कुर्यात्पुनश्च तान् ।। ३३ ।।
 
 [^p056_m_12]: N. omits this line.
 
@@ -1674,11 +1622,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 पृष्ठतो यो भवेद्भागो [^p056_m_14]द्विधाभूतस्य तस्य तु ।  
-[^p056_m_15]सममर्धविभागेन रङ्गशीर्ष [^p056_m_16]प्रकल्पयेत् ।। ३४ ।
+[^p056_m_15]सममर्धविभागेन रङ्गशीर्ष [^p056_m_16]प्रकल्पयेत् ।। ३४ ।।
 
 [^p056_m_14]: क्ष.त.ठ.म. द्विधा भूतो भवेच्च सः ।
 
@@ -1700,10 +1645,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
 [^p057_m_1]पश्चिमे च विभागेऽथ नेपथ्यगृहमादिशेत् ।  
-[^p057_m_2]विभज्य भागान्विधिवद्यथावदनुपूर्वशः ।। ३५ ।
+[^p057_m_2]विभज्य भागान्विधिवद्यथावदनुपूर्वशः ।। ३५ ।।
 
 [^p057_m_1]: N. अ.म. पश्चिमे तु पुनर्भागे ।
 
@@ -1773,11 +1716,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 शुभे नक्षत्रयोगे च मण्डपस्य निवेशनम् ।  
-[^p057_m_3]शङ्खदुन्दुभिनिर्घोषैर्मृदङ्गपणवादिभिः ।। ३६ ।
+[^p057_m_3]शङ्खदुन्दुभिनिर्घोषैर्मृदङ्गपणवादिभिः ।। ३६ ।।
 
 [^p057_m_3]: ड.अ. सार्ध दुन्दुभिनिर्घोषैर्मृदङ्गपटहादिभिः ।
 </details>
@@ -1802,11 +1742,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p057_m_4]सर्वातोद्यैः प्रणुदितैः स्थापनं कार्यमेव तु[^p057_m_5] ।  
-उत्सार्याणि त्वनिष्टानि [^p057_m_6]पाषण्ड्याश्रमिणस्तथा ।। ३७ ।
+उत्सार्याणि त्वनिष्टानि [^p057_m_6]पाषण्ड्याश्रमिणस्तथा ।। ३७ ।।
 
 [^p057_m_4]: क्ष.ठ.म. सर्वतूर्यनिनादैश्च । न. सर्वातोद्यनिनादैश्च । छ. भेरीतूर्यनिनादैश्च गायनीगायनैर्बहु । ज. सर्वातोद्यैर्निनादैस्तु ।
 
@@ -1837,11 +1774,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 काषायवसनाश्चैव विकलाश्चैव ये नराः ।  
-निशायां च बलिः कार्यो नानाभोजनसंयुतः7 ।। ३८ ।
+निशायां च बलिः कार्यो नानाभोजनसंयुतः7 ।। ३८ ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -1872,11 +1806,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 गन्धपुष्पफलोपेतो दिशो दश समाश्रितः ।  
-पूर्वेण शुक्लान्नयुतो [^p057_m_8]नीलान्नो दक्षिणेन च ।। ३९ ।
+पूर्वेण शुक्लान्नयुतो [^p057_m_8]नीलान्नो दक्षिणेन च ।। ३९ ।।
 
 [^p057_m_8]: च.त.ब. नीलश्चैव तु दक्षिणः । क्ष. ठ.म. निधानो दक्षिणेन च । छ. अ. नीलो याम्येन चैव हि । N. नीलः सव्येन चैव हि ।
 </details>
@@ -1897,11 +1828,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 पश्चिमेन बलिः पीतो रक्तश्चैवोत्तरेण तु ।  
-[^p057_m_9]यादृशं दिशि यस्यां तु दैवतं परिकल्पितम् ।। ४० ।
+[^p057_m_9]यादृशं दिशि यस्यां तु दैवतं परिकल्पितम् ।। ४० ।।
 
 [^p057_m_9]: N. क्ष.ठ.म. यस्यां यच्चाधिदैवं तु दिशि सम्परिकीर्तितम् । अ.छ. यस्या यथाधिदेवस्तु दिगीशः परिकीर्तितः ।
 </details>
@@ -1917,11 +1845,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 तादृशस्तत्र दातव्यो बलिर्मन्त्रपुरस्कृतः ।  
-स्थापने ब्राह्मणेभ्यश्च दातव्यं घृतपायसम् ।। ४१ ।
+स्थापने ब्राह्मणेभ्यश्च दातव्यं घृतपायसम् ।। ४१ ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -1975,10 +1900,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
 मधुपर्कस्तथा राज्ञे कर्तृभ्यश्च गुडौदनम् ।  
-नक्षत्रेण तु कर्तव्यं मूलेन स्थापनं बुधैः ।। ४२ ।
+नक्षत्रेण तु कर्तव्यं मूलेन स्थापनं बुधैः ।। ४२ ।।
 </details>
 </details>
 
@@ -1997,11 +1920,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 मुहुर्तेनानुकूलेन [^p058_m_1]तिथ्या सुकरणेन च ।  
-एवं तु स्थापनं कृत्वा भित्तिकर्म प्रयोजयेत् ।। ४३ ।
+एवं तु स्थापनं कृत्वा भित्तिकर्म प्रयोजयेत् ।। ४३ ।।
 
 [^p058_m_1]: क्ष. म. तिथ्यानुकरणेन च । ड.म. तिष्यानुकरणेन च ।
 </details>
@@ -2024,11 +1944,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 भित्तिकर्मणि निर्वृत्ते स्तम्भानां स्थापनं ततः ।  
-तिथिनक्षत्रयोगेन शुभेन करणेन च ।। ४४ ।
+तिथिनक्षत्रयोगेन शुभेन करणेन च ।। ४४ ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -2051,11 +1968,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p058_m_2]स्तम्भानां स्थापनं कार्य रोहिण्या श्रवणेन वा ।  
-आचार्येण सुयुक्तेन त्रिरात्रोपोषितेन च ।। ४५ ।
+आचार्येण सुयुक्तेन त्रिरात्रोपोषितेन च ।। ४५ ।।
 
 [^p058_m_2]: ब. एतत्पद्यस्थाने 'आचार्येण सुयुक्तेन कार्य सूर्योदये शुभे ।' इति पठ्यते ।
 </details>
@@ -2076,11 +1990,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 स्तम्भानां स्थापनं [^p058_m_3]कार्य प्राप्ते सूर्योदये शुभे ।  
-प्रथमे ब्राह्मणस्तम्भे सर्पिस्सर्षपसंस्कृतः[^p058_m_4] ।। ४६ ।
+प्रथमे ब्राह्मणस्तम्भे सर्पिस्सर्षपसंस्कृतः[^p058_m_4] ।। ४६ ।।
 
 [^p058_m_3]: न. चैव कार्य सूर्योदये बुधैः । ख. चैव कार्य सूर्योदये शुभे । चन्दनं च भवेद्ब्राह्मं क्षात्रं खादिरमेव च । धावाख्यं वेश्यवर्ण स्याच्छत्रं सर्वद्रुमैः स्मृतम् ।
 
@@ -2118,11 +2029,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 सर्वशुक्लो विधिः कार्यो दद्यात्पायसमेव च ।  
-ततश्च क्षत्रियस्तम्भे वस्त्रमाल्यानुलेपनम् ।। ४७ ।
+ततश्च क्षत्रियस्तम्भे वस्त्रमाल्यानुलेपनम् ।। ४७ ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -2146,11 +2054,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 सर्व रक्तं प्रदातव्यं द्विजेभ्यश्च गुडौदनम् ।  
-वैश्यस्तम्भे विधिः कार्यो दिग्भागे पश्चिमोत्तरे ।। ४८ ।
+वैश्यस्तम्भे विधिः कार्यो दिग्भागे पश्चिमोत्तरे ।। ४८ ।।
 </details>
 </details>
 
@@ -2164,11 +2069,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p058_m_5]सर्व पीतं प्रदातव्यं द्विजेभ्यश्च [^p058_m_6]घृतौदनम् ।  
-शूद्रस्तम्भे विधिः कार्यः सम्यक्पूर्वोत्तराश्रये ।। ४९ ।
+शूद्रस्तम्भे विधिः कार्यः सम्यक्पूर्वोत्तराश्रये ।। ४९ ।।
 
 [^p058_m_5]: N. पीतं सर्वम् ।
 
@@ -2204,10 +2106,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
 नीलप्रायं [^p059_m_1]प्रयत्नेन [^p059_m_2]कृसरं च द्विजाशनम् ।  
-[^p059_m_3]पूर्वोक्तब्राह्मणस्तम्भे शुक्लमाल्यानुलेपने[^p059_m_4] ।। ५० ।
+[^p059_m_3]पूर्वोक्तब्राह्मणस्तम्भे शुक्लमाल्यानुलेपने[^p059_m_4] ।। ५० ।।
 
 [^p059_m_1]: क्ष. ठ.म.त. प्रदातव्यम् ।
 
@@ -2234,11 +2134,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p059_m_5]निक्षिपेत्कनकं मूले [^p059_m_6]कर्णाभरणसंश्रयम् ।  
-ताम्रं 7चाधः प्रदातव्यं स्तम्भे क्षत्रियसंज्ञके ।। ५१ ।
+ताम्रं 7चाधः प्रदातव्यं स्तम्भे क्षत्रियसंज्ञके ।। ५१ ।।
 
 [^p059_m_5]: N. omits this.
 
@@ -2256,11 +2153,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p059_m_8]वैश्यस्तम्भस्य मूले तु रजतं सम्प्रदाफ्येत् ।  
-[^p059_m_9]शूद्रस्तम्भस्य मूले तु दद्यादायसमेव च[^p059_m_10] ।। ५२ ।
+[^p059_m_9]शूद्रस्तम्भस्य मूले तु दद्यादायसमेव च[^p059_m_10] ।। ५२ ।।
 
 [^p059_m_8]: च. ब. वैश्यस्य स्तम्भमूले ।
 
@@ -2285,11 +2179,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p059_m_11]सर्वेष्वेव तु निक्षेप्यं [^p059_m_12]स्तम्भमूलेषु काञ्चनम् ।  
-स्वस्तिपुण्याहघोषेण जयशब्देन चैव हि ।। ५३ ।
+स्वस्तिपुण्याहघोषेण जयशब्देन चैव हि ।। ५३ ।।
 
 [^p059_m_11]: न. ब. शेषेष्वेव तु निक्षेप्यम् । न. शेषेष्वपि तु । N. शेषेष्वेव तु दातव्यं ।
 
@@ -2318,11 +2209,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 स्तम्भानां [^p059_m_13]स्थापनं कार्य [^p059_m_14]पुष्पमालापुरस्कृतम् ।  
-[^p059_m_15]रत्नदानैः सगोदानैर्वस्त्रदानैरनल्पकैः[^p059_m_16] ।। ५४ ।
+[^p059_m_15]रत्नदानैः सगोदानैर्वस्त्रदानैरनल्पकैः[^p059_m_16] ।। ५४ ।।
 
 [^p059_m_13]: ड. स्थापनं कुर्यात् ।
 
@@ -2344,11 +2232,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 ब्राह्मणांस्तर्पयित्वा[^p059_m_17] तु स्तम्भानुत्थापयेत्ततः ।  
-अचलं [^p059_m_18]चाप्यकम्पञ्च तथैवाव[^p059_m_19]लितं पुनः ।। ५५ ।
+अचलं [^p059_m_18]चाप्यकम्पञ्च तथैवाव[^p059_m_19]लितं पुनः ।। ५५ ।।
 
 [^p059_m_17]: क्ष. स्थापयित्वा ।
 
@@ -2368,11 +2253,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p059_m_20]स्तम्भस्योत्थापने सम्यग्दोषा ह्येते प्रकीर्तिताः ।  
-[^p059_m_21]अवृष्टिरुक्ता चलने वलने [^p059_m_22]मृत्युतो भयम् ।। ५६ ।
+[^p059_m_21]अवृष्टिरुक्ता चलने वलने [^p059_m_22]मृत्युतो भयम् ।। ५६ ।।
 
 [^p059_m_20]: N. छ.ब. स्तम्भानुत्थापयेत् । ड.त. स्तम्भमुत्थापयेत् ।
 
@@ -2414,10 +2296,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
 कम्पने परचक्रात्तु[^p060_m_1] भयं [^p060_m_2]भवति दारुणम् ।  
-दोषैरेतैर्विहीनं तु स्तम्भमुत्थापयेच्छिवम्[^p060_m_3] ।। ५७ ।
+दोषैरेतैर्विहीनं तु स्तम्भमुत्थापयेच्छिवम्[^p060_m_3] ।। ५७ ।।
 
 [^p060_m_1]: त. परचक्रेभ्यः । N. न कम्पिते परराष्ट्रेभ्यः ।
 
@@ -2437,11 +2317,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p060_m_4]पवित्रे ब्राह्मणस्तम्भे दातव्या दक्षिणा च गौः ।  
-शेषाणां [^p060_m_5]भोजनं कार्य स्थापने[^p060_m_6] कर्तृसंश्रयम् ।। ५८ ।
+शेषाणां [^p060_m_5]भोजनं कार्य स्थापने[^p060_m_6] कर्तृसंश्रयम् ।। ५८ ।।
 
 [^p060_m_4]: N. त.ब.म. पवित्रम् ।
 
@@ -2473,11 +2350,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 7मन्त्रपूतं च तद्देयं नाट्याचार्येण धीमता ।  
-पुरोहितं नृपं चैव भोजयेन्मधुपायसैः[^p060_m_8] ।। ५९ ।
+पुरोहितं नृपं चैव भोजयेन्मधुपायसैः[^p060_m_8] ।। ५९ ।।
 
 [^p060_m_8]: क्ष.ठ.त. पायसम् । म. दथ पायसम् ।
 </details>
@@ -2498,11 +2372,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 कर्तॄनपि तथा सर्वान्कृसरां लवणोत्तराम्[^p060_m_9] ।  
-सर्वमेवं विधिं कृत्वा सर्वातोद्यैः प्रवादितैः ।। ६० ।
+सर्वमेवं विधिं कृत्वा सर्वातोद्यैः प्रवादितैः ।। ६० ।।
 
 [^p060_m_9]: च.म. त्तरम् । त. कृसरान् लवणोत्तरान् ।
 </details>
@@ -2518,11 +2389,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 अभिमन्त्र्य यथान्यायं [^p060_m_10]स्तम्भानुत्थापयेच्छुचिः ।  
-'यथाऽचलो गिरिर्मेरुर्हिमवांश्च [^p060_m_11]महाबलः ।। ६१ ।
+'यथाऽचलो गिरिर्मेरुर्हिमवांश्च [^p060_m_11]महाबलः ।। ६१ ।।
 
 [^p060_m_10]: च.म. स्तम्भमुत्थापयेत् ।
 
@@ -2551,11 +2419,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 जयावहो नरेन्द्रस्य 12तथा त्वमचलो भव ।'  
-स्तम्भद्वारं च भित्तिं च नेपथ्यगृहमेव च ।। ६२ ।
+स्तम्भद्वारं च भित्तिं च नेपथ्यगृहमेव च ।। ६२ ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -2590,11 +2455,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 एवमुत्थापयेत्तज्ज्ञो[^p060_m_13] विधिदृष्टेन कर्मणा ।  
-रङ्गपीठस्य [^p060_m_14]पार्श्वे तु कर्तव्या मत्तवारणी ।। ६३ ।
+रङ्गपीठस्य [^p060_m_14]पार्श्वे तु कर्तव्या मत्तवारणी ।। ६३ ।।
 
 [^p060_m_13]: ब. त्प्राज्ञो ।
 
@@ -2668,10 +2530,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
 चतुःस्तम्भसमायुक्ता रङ्गपीठप्रमाणतः ।  
-अध्यर्धहस्तोत्सेधेन[^p061_m_1] कर्तव्या मत्तवारणी ।। ६४ ।
+अध्यर्धहस्तोत्सेधेन[^p061_m_1] कर्तव्या मत्तवारणी ।। ६४ ।।
 
 [^p061_m_1]: न. हस्ता चोत्सेधा ।
 </details>
@@ -2687,11 +2547,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 ऊत्सेधेन [^p061_m_2]तयोस्तुल्यं कर्तव्यं रङ्गमण्डपम् ।  
-तस्यां माल्यं च धूपं च गन्धं वस्त्रं तथैव च ।। ६५ ।
+तस्यां माल्यं च धूपं च गन्धं वस्त्रं तथैव च ।। ६५ ।।
 
 [^p061_m_2]: च.ब.भ. तया तुल्यम् ।
 </details>
@@ -2722,11 +2579,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p061_m_3]नानावर्णानि देयानि तथा भूतप्रियो बलिः ।  
-[^p061_m_4]आयसं तत्र दातव्यं स्तम्भानां कुशलैरधः ।। ६६ ।
+[^p061_m_4]आयसं तत्र दातव्यं स्तम्भानां कुशलैरधः ।। ६६ ।।
 
 [^p061_m_3]: N. नानावर्णं प्रधातव्यं ।
 
@@ -2744,11 +2598,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p061_m_5]भोजने कृसराश्वैव [^p061_m_6]दातव्यं ब्राह्मणाशनम्[^p061_m_7] ।  
-एवं [^p061_m_8]विधिपुरस्कारैः कर्तव्या मत्तवारणी ।। ६७ ।
+एवं [^p061_m_8]विधिपुरस्कारैः कर्तव्या मत्तवारणी ।। ६७ ।।
 
 [^p061_m_5]: च. भोजनं कृशरा ।
 
@@ -2784,11 +2635,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 रङ्गपीठं ततः कार्यं विधिदृष्टेन कर्मणा ।  
-रङ्गशीर्षन्तु कर्तव्यं षड्दारुकसमन्वितम्[^p061_m_9] ।। ६८ ।
+रङ्गशीर्षन्तु कर्तव्यं षड्दारुकसमन्वितम्[^p061_m_9] ।। ६८ ।।
 
 [^p061_m_9]: न. मसंवृतम् ।
 </details>
@@ -2831,10 +2679,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
 कार्यं द्वारद्वयं चात्र नेपथ्यगृहकस्य [^p062_m_1]तु ।  
-पूरणे मृत्तिका चात्र कृष्णा देया प्रयत्नतः ।। ६९ ।
+पूरणे मृत्तिका चात्र कृष्णा देया प्रयत्नतः ।। ६९ ।।
 
 [^p062_m_1]: ज. नेपथ्यस्य गृहस्य च ।
 </details>
@@ -2892,11 +2738,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p062_m_2]लाङ्गलेन समुत्कृष्य निर्लोष्टतृणशर्करम्[^p062_m_3] ।  
-लाङ्गले शुद्धवर्णो[^p062_m_4] तु धुर्यौ योज्यौ प्रयत्नतः ।। ७० ।
+लाङ्गले शुद्धवर्णो[^p062_m_4] तु धुर्यौ योज्यौ प्रयत्नतः ।। ७० ।।
 
 [^p062_m_2]: प. लाङ्गले च ।
 
@@ -2925,11 +2768,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 कर्तारः पुरुषाश्चात्र[^p062_m_5] र्ये[^p062_m_6] ऽङ्गदोषविवर्जिताः ।  
-[^p062_m_7]अहीनाङै्गश्च वोढव्या मृत्तिका पिटकैर्नवेः[^p062_m_8] ।। ७१ ।
+[^p062_m_7]अहीनाङै्गश्च वोढव्या मृत्तिका पिटकैर्नवेः[^p062_m_8] ।। ७१ ।।
 
 [^p062_m_5]: N. न. पुरुषाश्चैव । ठ.म. पुरुषास्तस्त्र ।
 
@@ -2960,11 +2800,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p062_m_9]एवंविधैः प्रकर्तव्यं रङ्गशीर्षं प्रयत्नतः ।  
-कूर्मपृष्ठं न कर्तव्यं मत्स्यपृष्ठं तथैव च ।। ७२ ।
+कूर्मपृष्ठं न कर्तव्यं मत्स्यपृष्ठं तथैव च ।। ७२ ।।
 
 [^p062_m_9]: N. ठ.म.त. एवंविधैश्च कर्तव्यम् ।
 </details>
@@ -2997,9 +2834,6 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 शुद्धादर्शतलाकारं[^p062_m_10] रङ्गशीर्ष[^p062_m_11] प्रशस्यते ।
 
 [^p062_m_10]: N. च.त. तलप्रख्यम् ।
@@ -3036,7 +2870,7 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-/ विचक्षणैः ।। ७३ ।
+/ विचक्षणैः ।। ७३ ।।
 </details>
 </details>
 
@@ -3050,11 +2884,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 वैडूर्यं दक्षिणे [^p062_m_12]पार्श्वे स्फटिकं पश्चिमे तथा ।  
-प्रवालमुत्तरे चैव [^p062_m_13]मध्ये तु कनकं भवेत्44 ।। ७४ ।
+प्रवालमुत्तरे चैव [^p062_m_13]मध्ये तु कनकं भवेत्44 ।। ७४ ।।
 
 [^p062_m_12]: ठ.म. चैव ।
 
@@ -3091,10 +2922,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
 एवं रङ्गशिरः कृत्वा दारुकर्म प्रयोजयेत्[^p063_m_1] ।  
-ऊहप्रत्यूहसंयुक्तं नानाशिल्पप्रयोजितम्[^p063_m_2] ।। ७५ ।
+ऊहप्रत्यूहसंयुक्तं नानाशिल्पप्रयोजितम्[^p063_m_2] ।। ७५ ।।
 
 [^p063_m_1]: ठ.म. प्रवर्तयेत् ।
 
@@ -3135,11 +2964,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 नानासञ्जवनोपेतं बहुव्यालोपशोभितम् ।  
-[^p063_m_3]ससालभञ्जिकाभिश्च समन्तात्समलङ्गकृतम् ।। ७६ ।
+[^p063_m_3]ससालभञ्जिकाभिश्च समन्तात्समलङ्गकृतम् ।। ७६ ।।
 
 [^p063_m_3]: ब. 'भवेयुश्चात्र विन्यस्ता विविधाः सालभञ्जिकाः ।' इत्यधिकं दृश्यते । ब. अट्टालभञ्जि । क्ष. म. इतः पञ्च पङ्क्तयो न सन्ति । तत्सालमञ्जिकाः स्त्रीभिः ।
 </details>
@@ -3160,11 +2986,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 निर्व्यूहकुहरोपेतं नानाग्रथितवेदिकम् ।  
-[^p063_m_4]नानाविन्याससंयुक्तं [^p063_m_5]चित्रजालगवाक्षकम् ।। ७७ ।
+[^p063_m_4]नानाविन्याससंयुक्तं [^p063_m_5]चित्रजालगवाक्षकम् ।। ७७ ।।
 
 [^p063_m_4]: N. नानारचितविन्यासं ।
 
@@ -3182,11 +3005,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 सुपीठधारिणीयुक्तं कपोतालीसमाकुलम् ।  
-नानाकुट्टिमविन्यस्तैः स्तम्भैश्चाप्युपशोभितम् ।। ७८ ।
+नानाकुट्टिमविन्यस्तैः स्तम्भैश्चाप्युपशोभितम् ।। ७८ ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -3219,11 +3039,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 एवं काष्ठविधिं कृत्वा भित्तिकर्म प्रयोजयेत् ।  
-स्तम्भं वा नागदन्तं वा वातायनमथापि वा ।। ७९ ।
+स्तम्भं वा नागदन्तं वा वातायनमथापि वा ।। ७९ ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -3258,10 +3075,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
 [^p064_m_1]कोणं वा सप्रतिद्वारं [^p064_m_2]द्वारविद्धं न [^p064_m_3]कारयेत् ।  
-[^p064_m_4]कार्यं शैलगुहाकारो द्विभूमिर्नाट्यमण्डपः ।। ८० ।
+[^p064_m_4]कार्यं शैलगुहाकारो द्विभूमिर्नाट्यमण्डपः ।। ८० ।।
 
 [^p064_m_1]: कार्ष्णायसं प्रति ।
 
@@ -3313,11 +3128,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 मन्दवातायनापेतो [^p064_m_5]निर्वातो धीरशब्दवान्[^p064_m_6] ।  
-तस्मान्निवातः कर्तव्यः कर्तृभिर्नाट्यमण्डपः ।। ८१ ।
+तस्मान्निवातः कर्तव्यः कर्तृभिर्नाट्यमण्डपः ।। ८१ ।।
 
 [^p064_m_5]: क्ष.ठ.म.त. निवातो ।
 
@@ -3335,11 +3147,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 7गम्भीरस्वरता येन[^p064_m_8] [^p064_m_9]कुतपस्य [^p064_m_10]भविष्यति ।  
-भित्तिकर्मविधिं कृत्वा भित्तिलेपं प्रदापयेत् ।। ८२ ।
+भित्तिकर्मविधिं कृत्वा भित्तिलेपं प्रदापयेत् ।। ८२ ।।
 
 [^p064_m_8]: क्ष.ज.म. गाम्भीर्यं सुस्वरत्वं च । न. सगाम्भीर्यादवैस्वर्यम् ।
 
@@ -3383,11 +3192,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 सुधाकर्म [^p064_m_11]बहिस्तस्य विधातन्यं प्रयत्नतः ।  
-भित्तिष्वथ विलिप्तासु[^p064_m_12] [^p064_m_13]परिमृष्टासु सर्वतः[^p064_m_14] ।। ८३ ।
+भित्तिष्वथ विलिप्तासु[^p064_m_12] [^p064_m_13]परिमृष्टासु सर्वतः[^p064_m_14] ।। ८३ ।।
 
 [^p064_m_11]: ठ. विधिस्तस्य । क्ष.ठ.म. तथैवास्य कुर्याद्वाह्यम् ।
 
@@ -3409,11 +3215,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 समासु जातशोभासु चित्रकर्म [^p064_m_15]प्रयोजयेत् ।  
-चित्रकर्मणि[^p064_m_16] चालेख्याः पुरुषाः स्त्रीजनास्तथा ।। ८४ ।
+चित्रकर्मणि[^p064_m_16] चालेख्याः पुरुषाः स्त्रीजनास्तथा ।। ८४ ।।
 
 [^p064_m_15]: N.प्रवर्तयेत् ।
 
@@ -3431,11 +3234,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 लताबन्धाश्च[^p064_m_17] कर्तव्याश्चरितं चात्मभोगजम् ।  
-एवं विकृष्टं कर्तव्यं नाट्यवेश्म प्रयोक्तृभिः ।। ८५ ।
+एवं विकृष्टं कर्तव्यं नाट्यवेश्म प्रयोक्तृभिः ।। ८५ ।।
 
 [^p064_m_17]: त. बद्धाश्च ।
 </details>
@@ -3478,10 +3278,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
 पुनरेव[^p065_m_1] हि वक्ष्यामि चतुरश्रस्य लक्षणम् ।  
-[^p065_m_2]समन्ततश्च कर्तव्या हस्ता द्वात्रिंशदेव तु ।। ८६ ।
+[^p065_m_2]समन्ततश्च कर्तव्या हस्ता द्वात्रिंशदेव तु ।। ८६ ।।
 
 [^p065_m_1]: ठ.म.त. अतः परम् ।
 
@@ -3522,11 +3320,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 शुभभूमिविभागस्थो नाट्यज्ञैर्नाट्यमण्डपः ।  
-यो विधिः पूर्वमुक्तस्तु लक्षणं [^p065_m_3]मङ्गलानि च ।। ८७ ।
+यो विधिः पूर्वमुक्तस्तु लक्षणं [^p065_m_3]मङ्गलानि च ।। ८७ ।।
 
 [^p065_m_3]: क्ष. ठ.मण्डलानि च । म. मण्टपानि च ।
 </details>
@@ -3542,11 +3337,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p065_m_4]विकृष्टे तान्यशेषाणि चतुरश्रेऽपि कारयेत् ।  
-चतुरश्रं समं कृत्वा सूत्रेण प्रविभज्य च ।। ८८ ।
+चतुरश्रं समं कृत्वा सूत्रेण प्रविभज्य च ।। ८८ ।।
 
 [^p065_m_4]: क्ष. ठ.म.ब. चतुरश्रस्य तान्येव कारयेन्नाट्यवेश्मनः ।
 </details>
@@ -3569,11 +3361,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 बाह्यतः सर्वतः कार्या भित्तिः [^p065_m_5]श्लिष्टेष्टका दृढा ।  
-[^p065_m_6]तत्राभ्यन्तरतः कार्या रङ्गपीठोपरि स्थिताः ।। ८९ ।
+[^p065_m_6]तत्राभ्यन्तरतः कार्या रङ्गपीठोपरि स्थिताः ।। ८९ ।।
 
 [^p065_m_5]: क. शिलष्टेष्टकादयः ।
 
@@ -3618,10 +3407,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
 दश प्रयोक्तृभिः स्तम्भाः[^p066_m_1] [^p066_m_2]शक्ता मण्डपधारणे ।  
-स्तम्भानां बाह्यतश्चा[^p066_m_3]पि सोपानाकृति[^p066_m_4] पीठकम् ।। ९० ।
+स्तम्भानां बाह्यतश्चा[^p066_m_3]पि सोपानाकृति[^p066_m_4] पीठकम् ।। ९० ।।
 
 [^p066_m_1]: N. शस्ता ।
 
@@ -3669,11 +3456,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 5इष्टकादारुभिः कार्यं प्रेक्षकाणां निवेशनम् ।  
-हस्तप्रमाणैरुत्सेधैर्भूमिभागसमुत्थितैः ।। ९१ ।
+हस्तप्रमाणैरुत्सेधैर्भूमिभागसमुत्थितैः ।। ९१ ।।
 </details>
 </details>
 
@@ -3694,11 +3478,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p066_m_6] रङ्गपीठावलोक्यं[^p066_m_7] तु [^p066_m_8]कुर्यादासनजं विधिम् ।  
-[^p066_m_9] षडन्यानन्तरे चैव पुनः स्तम्भान्यथादिशम्[^p066_m_10] ।। ९२ ।
+[^p066_m_9] षडन्यानन्तरे चैव पुनः स्तम्भान्यथादिशम्[^p066_m_10] ।। ९२ ।।
 
 [^p066_m_6]: क्ष.रङ्गपीठविलोक्यं ।
 
@@ -3743,10 +3524,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
 विधिना [^p067_m_1]स्थापयेत्तज्ज्ञो दृढान्मण्डपधारणे ।  
-अष्टौ स्तम्भान्पुनश्चैव तेषामुपरि [^p067_m_2]कल्पयेत् ।। ९३ ।
+अष्टौ स्तम्भान्पुनश्चैव तेषामुपरि [^p067_m_2]कल्पयेत् ।। ९३ ।।
 
 [^p067_m_1]: क. धारयेत्तज्ज्ञो । क्ष. स्थापयेत्प्राज्ञो । ठ.म. स्थापयेत्प्राज्ञो गूढा मण्टप ।
 
@@ -3781,11 +3560,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p067_m_3]स्थाप्यं चैव ततः पीठमष्टहस्तप्रमाणतः ।  
-विद्धास्यमष्टहस्तं च पीठं तेषु ततो न्यसेत्[^p067_m_4] ।। ९४ ।
+विद्धास्यमष्टहस्तं च पीठं तेषु ततो न्यसेत्[^p067_m_4] ।। ९४ ।।
 
 [^p067_m_3]: क्ष.ठ.म. संस्थाप्य च पुनः पीठमष्ठहस्तप्रमाणतः । ड. विद्धास्यं च पुनः पीठमष्टौ हस्तप्रमाणतः । N. विद्धास्यमष्टहस्तं च पीठं तेषु ततो न्यसेत् ।
 
@@ -3876,10 +3652,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
 तत्र स्तम्भाः प्रदातव्यास्तज्ज्ञैर्मण्डपधारणे ।  
-[^p068_m_1]धारणीधारणास्ते च शा[^p068_m_2]लस्त्रीभिरलङ्कृताः ।। ९५ ।
+[^p068_m_1]धारणीधारणास्ते च शा[^p068_m_2]लस्त्रीभिरलङ्कृताः ।। ९५ ।।
 
 [^p068_m_1]: क्ष. ठ. धरणीधारितास्ते । म. धारणीधारतास्ते च ।
 
@@ -3995,11 +3769,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 नेपथ्यगृहकं चैव ततः कार्यं [^p068_m_3]प्रयत्नतः ।  
-द्वारं चैकं भवेत्तत्र रङ्गपीठप्रवेशनम्[^p068_m_4] ।। ९६ ।
+द्वारं चैकं भवेत्तत्र रङ्गपीठप्रवेशनम्[^p068_m_4] ।। ९६ ।।
 
 [^p068_m_3]: N. क्ष. ठ.म. प्रयोक्तृभिः ।
 
@@ -4037,11 +3808,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 जनप्रवेशनं[^p068_m_5] चान्यदाभिमुख्येन कारयेत् ।  
-रङ्गस्याभिमुखं कार्यं द्वितीयं द्वारमेव तु ।। ९७ ।
+रङ्गस्याभिमुखं कार्यं द्वितीयं द्वारमेव तु ।। ९७ ।।
 
 [^p068_m_5]: N.चैकमा । क्ष.ठ.म. प्रवेशने चैवमादिमुख्येन ।
 </details>
@@ -4084,10 +3852,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
 अष्टहस्तं तु कर्तव्यं रङ्गपीठं प्रमाणतः ।  
-चतुरश्रं1 समतलं वेदिकासमलङ्कृतम् ।। ९८ ।
+चतुरश्रं1 समतलं वेदिकासमलङ्कृतम् ।। ९८ ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -4109,11 +3875,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 पूर्वप्रमाणनिर्दिष्टा कर्तव्या मत्तवारणी ।  
-चतुःस्तम्भसमायुक्ता वेदिकायास्तु पार्श्वतः ।। ९९ ।
+चतुःस्तम्भसमायुक्ता वेदिकायास्तु पार्श्वतः ।। ९९ ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -4134,11 +3897,8 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 समुन्नतं समं चैव [^p069_m_2]रङ्गशीर्षं तु[^p069_m_3] कारयेत् ।  
-विकृष्टे [^p069_m_4]तून्नतं कार्यं चतुरश्रे समं तथा ।। १०० ।
+विकृष्टे [^p069_m_4]तून्नतं कार्यं चतुरश्रे समं तथा ।। १०० ।।
 
 [^p069_m_2]: ठ.म. रङ्गपीठम् ।
 
@@ -4185,11 +3945,8 @@ Here ends Chapter II of Bharata’s Nāṭyaśāstra, which treats of the Charac
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 एवमेतेन विधिना चतुरश्रं गृहं भवेत् ।  
-अतः परं प्रवक्ष्यामि त्र्यश्रगेहस्य[^p069_m_5] लक्षणम् ।। १०१ ।
+अतः परं प्रवक्ष्यामि त्र्यश्रगेहस्य[^p069_m_5] लक्षणम् ।। १०१ ।।
 
 [^p069_m_5]: क्ष. त्र्यश्रस्य मण्डपस्यामि संप्रवक्ष्यामि ।
 </details>
@@ -4205,11 +3962,8 @@ Here ends Chapter II of Bharata’s Nāṭyaśāstra, which treats of the Charac
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 त्र्यश्रं त्रिकोणं कर्तव्यं नाट्यवेश्म प्रयोक्तृभिः ।  
-मध्ये त्रिकोणमे[^p069_m_6]वास्य रङ्गपीठं तु कारयेत् ।। १०२ ।
+मध्ये त्रिकोणमे[^p069_m_6]वास्य रङ्गपीठं तु कारयेत् ।। १०२ ।।
 
 [^p069_m_6]: N. कर्तव्यम् ।
 </details>
@@ -4242,11 +3996,8 @@ Here ends Chapter II of Bharata’s Nāṭyaśāstra, which treats of the Charac
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 द्वारं [^p069_m_7]तेनैव कोणेन कर्तव्यं [^p069_m_8]तस्य [^p069_m_9]वेश्मनः ।  
-द्वितीयं चैव कर्तव्यं रङ्गपीठस्य पृष्ठतः ।। १०३ ।
+द्वितीयं चैव कर्तव्यं रङ्गपीठस्य पृष्ठतः ।। १०३ ।।
 
 [^p069_m_7]: ड.ब.म.त. द्वारमेकेन ।
 
@@ -4282,10 +4033,8 @@ Here ends Chapter II of Bharata’s Nāṭyaśāstra, which treats of the Charac
 
 <details><summary>मूलम्</summary>
 
-।  
-  
 [^p070_m_1]विधिर्यश्चतुरश्रस्य भित्तिस्तम्भसमाश्रयः[^p070_m_2] ।  
-स तु सर्वः प्रयोक्तव्यस्त्र्यश्रस्यापि प्रयोक्तृभिः ।। १०४ ।
+स तु सर्वः प्रयोक्तव्यस्त्र्यश्रस्यापि प्रयोक्तृभिः ।। १०४ ।।
 
 [^p070_m_1]: क्ष.म.द्वितीय चतुरश्रस्य । क. विधेयश्च पुरस्तस्य ।
 
@@ -4303,11 +4052,8 @@ Here ends Chapter II of Bharata’s Nāṭyaśāstra, which treats of the Charac
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 एवमेतेन विधिना कार्या नाट्यगृहा[^p070_m_3] बुधैः ।  
-[^p070_m_4]पुनरेषां प्रवक्ष्यामि पूजामेवं[^p070_m_5] यथाविधि ।। १०५ ।
+[^p070_m_4]पुनरेषां प्रवक्ष्यामि पूजामेवं[^p070_m_5] यथाविधि ।। १०५ ।।
 
 [^p070_m_3]: क्ष. म. कार्यं नाट्यगृहं बुधैः ।
 
@@ -4354,10 +4100,7 @@ Here ends Chapter II of Bharata’s Nāṭyaśāstra, which treats of the Charac
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
-इति भारतीये नाट्यशास्त्रे मण्डपविधानो[^p070_m_6]नाम द्वितीयोऽध्यायः ।
+इति भारतीये नाट्यशास्त्रे मण्डपविधानो[^p070_m_6]नाम द्वितीयोऽध्यायः ।।
 
 [^p070_m_6]: N.ठ.म. प्रेक्षागृहलक्षणम् ।
 </details>

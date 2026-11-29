@@ -2330,7 +2330,7 @@ Madirā (intoxicated)—in intoxication.
 <details><summary>मूलम्</summary>
 
 1bश्रान्ता श्रमार्ते स्वेदे च लज्जायां लज्जिता[^p013_m_2] तथा ।  
-अपस्मारे तथा [^p013_m_3]व्याधौ ग्लान्यां ग्लाना[^p013_m_4] विधीयते ।
+अपस्मारे तथा [^p013_m_3]व्याधौ ग्लान्यां ग्लाना[^p013_m_4] विधीयते ।।
 
 [^p013_m_2]: Kavi- ललिता
 
@@ -2349,7 +2349,7 @@ Madirā (intoxicated)—in intoxication.
 
 <details><summary>मूलम्</summary>
 
-। ९०*
+९०*
 </details>
 </details>
 
@@ -2575,7 +2575,7 @@ Vivartana (turning sideways of the eyeball)—in the Erotic Sentiment.
 
 <details><summary>मूलम्</summary>
 
-वलनं गमनं त्र्यश्रं पातनं स्रस्तता तथा ।
+वलनं गमनं त्र्यश्रं पातनं स्रस्तता तथा ।।
 </details>
 </details>
 
@@ -2588,7 +2588,6 @@ Vivartana (turning sideways of the eyeball)—in the Erotic Sentiment.
 
 <details><summary>मूलम्</summary>
 
-।  
 चलनं कम्पनं [^p014_m_4]ज्ञेयः प्रवेशोऽन्तः प्रवेशनम् ।। १००
 
 [^p014_m_4]: **प**-ज्ञेयात्प्रवेशान्तः

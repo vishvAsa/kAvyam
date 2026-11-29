@@ -819,6 +819,12 @@ And as it is not possible to treat exhaustively (lit. to go to the end of) even 
 
 सङ्ग्रहो यो मया प्रोक्तः समासेन द्विजोत्तमाः ।  
 विस्तरं तस्य वक्ष्यामि सनिरुक्तं सकारिकम् ।। १४ ।।
+
+> **पाठान्तरम् (पु. 260, 1)**: न.त. साधितो ।
+
+> **पाठान्तरम् (पु. 260, 2)**: N. अ. सूत्रयोः ।
+
+> **पाठान्तरम् (पु. 260, 3)**: क्ष. N. तद् विदुर्बृधाः ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -1310,6 +1316,10 @@ And the Verbal (*bhāratī*), the Grand (*sāttvatī*), the Graceful (*kaiśikī
 [^p263_m0_3]: N.reads here line दैविकी etc.of 26 below.
 
 [^p263_m0_4]: ड.त. वृत्तिरारभटी
+
+> **पाठान्तरम् (पु. 263, 1)**: ड. लौकिकी नाट्यधर्मी च ।
+
+> **पाठान्तरम् (पु. 263, 15)**: ड.त. ह्येताः कैशिक्या सह कीर्तिताः। N. अ. विज्ञेया नाट्यसंश्रयाः।
 </details>
 </details>
 
@@ -1337,9 +1347,9 @@ The Success[^mg06_18_18] in the dramatic performance is of two kinds: divine (*d
 <details><summary>मूलम्</summary>
 
 चतस्रो वृत्तयो ह्येता यासु5 नाट्यं प्रतिष्ठितम् ।  
-आवन्ती दाक्षिणात्या च तथा चैवो[^p263_m4_6]ढ्रमागधी ।। २५ ।।
+आवन्ती दाक्षिणात्या च तथा चैवो[^p263_m0_6]ढ्रमागधी ।। २५ ।।
 
-[^p263_m4_6]: प.ब. चैवार्ध । चैवान्ध्र ।
+[^p263_m0_6]: प.ब. चैवार्ध । चैवान्ध्र ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -1360,18 +1370,18 @@ The Success[^mg06_18_18] in the dramatic performance is of two kinds: divine (*d
 
 <details><summary>मूलम्</summary>
 
-[^p263_m6_7]पाञ्चालमध्यमा [^p263_m6_8]चेति [^p263_m6_9]विज्ञेयास्तु प्रवृत्तयः ।  
-[^p263_m6_10]दैविकी मानुषी चैव [^p263_m6_11]सिद्धिः स्याद्द्विविधैव तु ।। २६ ।।
+[^p263_m0_7]पाञ्चालमध्यमा [^p263_m0_8]चेति [^p263_m0_9]विज्ञेयास्तु प्रवृत्तयः ।  
+[^p263_m0_10]दैविकी मानुषी चैव [^p263_m0_11]सिद्धिः स्याद्द्विविधैव तु ।। २६ ।।
 
-[^p263_m6_7]: प.म. पाञ्चालीमध्यमा।
+[^p263_m0_7]: प.म. पाञ्चालीमध्यमा।
 
-[^p263_m6_8]: क्ष.प. चैव ।
+[^p263_m0_8]: क्ष.प. चैव ।
 
-[^p263_m6_9]: N. क्ष. प. ज्ञेया नाट्यप्रवृत्तयः ।
+[^p263_m0_9]: N. क्ष. प. ज्ञेया नाट्यप्रवृत्तयः ।
 
-[^p263_m6_10]: म.ब. दैवीति। अ. पुस्तके इदमर्ध नास्ति ।
+[^p263_m0_10]: म.ब. दैवीति। अ. पुस्तके इदमर्ध नास्ति ।
 
-[^p263_m6_11]: ड. सिद्धिस्तु द्विविधैव च ।
+[^p263_m0_11]: ड. सिद्धिस्तु द्विविधैव च ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -1411,13 +1421,13 @@ The musical instruments are of four kinds: stringed (*tata*) covered (*avanaddha
 
 <details><summary>मूलम्</summary>
 
-[^p263_m11_12]शारीराश्चैव वैणाश्च सप्त षड्जादयः स्वराः ।  
-[^p263_m11_13](निषादर्षभगान्धारमध्यपञ्चमधैवताः।।)  
+[^p263_m0_12]शारीराश्चैव वैणाश्च सप्त षड्जादयः स्वराः ।  
+[^p263_m0_13](निषादर्षभगान्धारमध्यपञ्चमधैवताः।।)  
 ततं चैवावनद्धं च घनं सुषिरमेव च ।। २७ ।।
 
-[^p263_m11_12]: क्ष.न.म. शारीरा वैणवाश्चैव।
+[^p263_m0_12]: क्ष.न.म. शारीरा वैणवाश्चैव।
 
-[^p263_m11_13]: इदमर्ध त. पुस्तक एव दृश्यते ।क्ष. पुस्तके नास्ति ।
+[^p263_m0_13]: इदमर्ध त. पुस्तक एव दृश्यते ।क्ष. पुस्तके नास्ति ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -3202,6 +3212,12 @@ For in this connexion there are two traditional couplets:
 [^p282_m0_7]: अ. हर्षञ्चाधि।
 
 [^p282_m0_8]: त. तथा भावा ।
+
+> **पाठान्तरम् (पु. 282, 1)**: क्ष.म. एवं नाना ।
+
+> **पाठान्तरम् (पु. 282, 2)**: क्ष. म. न. पहिता ।
+
+> **पाठान्तरम् (पु. 282, 3)**: क्ष.अ.म. वन्ति ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -3380,6 +3396,10 @@ For in this connexion there are two traditional couplets:
 [^p284_m0_3]अत्रानुवंश्यौ श्लोकौ भवतः-
 
 [^p284_m0_3]: म. संयुक्तान् स्थायिभावांस्ततो ।
+
+> **पाठान्तरम् (पु. 283, 1)**: क्ष.अ.म.त.ब. प्रेक्षकास्तस्मान्नाट्यरसा इति व्याख्याताः।
+
+> **पाठान्तरम् (पु. 283, 2)**: अ. रसा रस इत्य । 3. N. अ.ब. अपि चात्रा ।
 </details>
 </details>
 
@@ -3409,10 +3429,12 @@ For [on this point] there are [traditional] couplets such as:
 
 <details><summary>मूलम्</summary>
 
-यथा बहुद्रव्ययुतै[^p284_m3_4]र्व्यञ्जनैर्बहुभिर्युतम् ।  
-आस्वादयन्ति भुञ्जना भक्तं2 भक्तविदो जनाः ।। ३२ ।।
+यथा बहुद्रव्ययुतै[^p284_m0_1]र्व्यञ्जनैर्बहुभिर्युतम् ।  
+आस्वादयन्ति भुञ्जना भक्तं[^p284_m0_2] भक्तविदो जनाः ।। ३२ ।।
 
-[^p284_m3_4]: अ. नाट्ये रसाः ।
+[^p284_m0_1]: म. युक्तैः। त. गुणैः।
+
+[^p284_m0_2]: क्ष.म. भुक्तं भुक्तं । अ. भक्तं भुक्तं ।
 </details>
 </details>
 
@@ -3429,7 +3451,9 @@ For [on this point] there are [traditional] couplets such as:
 <details><summary>मूलम्</summary>
 
 भावाभिनयसंबद्धा3न्स्थायिभावांस्तथा बुधाः ।  
-आस्वादयन्ति मनसा तस्मान्नाट्य4रसाः स्मृताः ।। ३३ ।।
+आस्वादयन्ति मनसा तस्मान्नाट्य[^p284_m3_4]रसाः स्मृताः ।। ३३ ।।
+
+[^p284_m3_4]: अ. नाट्ये रसाः ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -3567,6 +3591,8 @@ For [on this point] there are [traditional] couplets such as:
 [^p286_m0_2]: त. एतन्न। क्ष.म. तत्कस्मात् । ब. तन्न। दृश्यते ।
 
 [^p286_m0_3]: त. ब.अ. न रसेभ्यो भावानामिति ।
+
+> **पाठान्तरम् (पु. 286, 4)**: त. भवन्ति वंश्ये श्लोकाः। क्ष.म. तत्र श्लोकाः। N. अ.ब. भवतश्चात्र श्लोकौ ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -3748,8 +3774,10 @@ For [on this point] there are [traditional] couplets such as:
 
 <details><summary>मूलम्</summary>
 
-नानाभिनयसम्बद्धा1न्भावयन्ति रसानिमान् ।  
+नानाभिनयसम्बद्धा[^p287_m0_1]न्भावयन्ति रसानिमान् ।  
 यस्मात्तस्मादमी भावा विज्ञेया नाट्ययोक्तृभिः ।। ३४ ।।
+
+[^p287_m0_1]: त. सम्बन्धा । म. सम्बन्धान् । अ. सम्बद्धा ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -3812,10 +3840,12 @@ For [on this point] there are [traditional] couplets such as:
 
 <details><summary>मूलम्</summary>
 
-न भावहीनोऽस्ति रसो 2न भावो रसवर्जितः ।  
-परस्परकृता सिद्धिस्तयोरभि[^p287_m4_5]नये भवेत् ।। ३६ ।।
+न भावहीनोऽस्ति रसो [^p287_m1_2]न भावो रसवर्जितः ।  
+परस्परकृता सिद्धिस्तयोरभि[^p287_m1_3]नये भवेत् ।। ३६ ।।
 
-[^p287_m4_5]: N. has a lacuna here up to V. 52 below.
+[^p287_m1_2]: त. भावो वा रसवर्जितः। म. न रसो भाववर्जितः।
+
+[^p287_m1_3]: त.अ. नयो।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -3858,7 +3888,9 @@ For [on this point] there are [traditional] couplets such as:
 <details><summary>मूलम्</summary>
 
 व्यञ्जनौषधिसंयोगो यथाऽन्नं 4स्वादुतां नयेत् ।  
-एवं भावा रसाश्चैव भावयन्ति परस्परम्5 ।। ३७ ।।
+एवं भावा रसाश्चैव भावयन्ति परस्परम्[^p287_m4_5] ।। ३७ ।।
+
+[^p287_m4_5]: N. has a lacuna here up to V. 52 below.
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -4523,7 +4555,9 @@ the Heroic (Sentiment) yellowish (*gaura*), the Terrible (Sentiment) black, the 
 
 <details><summary>मूलम्</summary>
 
-4अथ दैवतानि
+[^p293_m2_4]अथ दैवतानि
+
+[^p293_m2_4]: प.ब.त. अथाधिदैवतानि ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -6016,6 +6050,8 @@ There are besides two Āryās related to the preceding Sūtra:
 अपि चात्र सूत्रार्थानुविद्धे[^p305_m0_1] आर्ये भवतः ।
 
 [^p305_m0_1]: न.त. सूत्रानुबन्धे । क्ष.ब. सूत्रानुविद्धे । द.अ. चात्रानुविधे । ज. अनुवंश्ये ।
+
+> **पाठान्तरम् (पु. 305, 2)**: ड. ऋतुमाला ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -6086,8 +6122,6 @@ There are two traditional Āryās here:
 
 ------------  
 **अथ हास्यरसप्रकरणम् ।।**
-
-> **पाठान्तरम् (व्या, पु. 295, 1)**: TV.
 </details>
 </details>
 
@@ -6210,6 +6244,8 @@ There are two traditional Āryās here:
 
 **व्याकोशनं** विकासो निमीलनं च ।
 
+> **पाठान्तरम् (व्या, पु. 295, 1)**: TV.
+
 > **पाठान्तरम् (व्या, पु. 299, 8)**: तत्- Kan.
 </details>
 </details>
@@ -6298,11 +6334,6 @@ There are two traditional Āryās here:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Manomohan Ghosh</summary>
-
-49\. As one laughs with an exhibition of oddly placed ornaments, uncouth behaviour, words and dress and strange movements of limbs, it is called the Comic Sentiment.
-</details>
-
 <details><summary>मूलम्</summary>
 
 [^p307_m4_5]यदा स्वयं हसति तदाऽऽत्मस्थः ।  
@@ -6363,11 +6394,6 @@ There are two traditional Āryās here:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Manomohan Ghosh</summary>
-
-50\. As this makes [other] persons laugh by means of his uncouth behaviour, words, movement of the limbs and strange dress, it is known as the Comic Sentiment.
-</details>
-
 <details><summary>मूलम्</summary>
 
 [^p308_m0_1]अत्रानुवंश्ये आर्ये भवतः ।
@@ -6388,7 +6414,7 @@ There are two traditional Āryās here:
 
 <details><summary>Manomohan Ghosh</summary>
 
-51\. This Sentiment is mostly to be seen in women and men of the inferior type, and it has six varieties of which I shall speak presently.
+49\. As one laughs with an exhibition of oddly placed ornaments, uncouth behaviour, words and dress and strange movements of limbs, it is called the Comic Sentiment.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6403,9 +6429,7 @@ There are two traditional Āryās here:
 
 <details><summary>अभिनवगुप्तः</summary>
 
-यथाऽम्लदाडिमादिरसास्वादः सङ्क्रमणस्वाभावो<pb n="309"/>
-
-ऽन्यत्रापि दन्तोदकविकारानु[^p309_a_1]रूपसङ्क्रमदर्शनादेव [^p309_a_2]सङ्क्रामति एवं हासः स्वभावतः  
+यथाऽम्लदाडिमादिरसास्वादः सङ्क्रमणस्वाभावोऽन्यत्रापि दन्तोदकविकारानु[^p309_a_1]रूपसङ्क्रमदर्शनादेव [^p309_a_2]सङ्क्रामति एवं हासः स्वभावतः  
 सङ्क्रमशील इति[^p309_a_3] काष्ठकाऽस्य[^p309_a_4] भूयिष्ठता ।
 
 [^p309_a_1]: म.भ. राननुरु ।
@@ -6430,7 +6454,7 @@ There are two traditional Āryās here:
 
 <details><summary>Manomohan Ghosh</summary>
 
-52\. They are: Slight Smile (*smita*), Smile (*hasita*), Gentle Laughter (*vihasita*), Laughter of Ridicule (*upahasita*), Vulgar Laughter (*apahasita*) and Excessive Laughter (*atihasita*). Two by two they belong respectively to the superior, the middling and the inferior types [of persons].
+50\. As this makes [other] persons laugh by means of his uncouth behaviour, words, movement of the limbs and strange dress, it is known as the Comic Sentiment.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6456,9 +6480,7 @@ There are two traditional Āryās here:
 
 <details><summary>Manomohan Ghosh</summary>
 
-53\. To persons of the superior type belong the Slight Smile and the Smile, to those of the middling type the Gentle Laughter and the Laughter of Ridicule, and to those of the inferior type the Vulgar Laughter and the Excessive Laughter.
-
-There are Ślokas on this subjects:
+51\. This Sentiment is mostly to be seen in women and men of the inferior type, and it has six varieties of which I shall speak presently.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6487,7 +6509,7 @@ There are Ślokas on this subjects:
 
 <details><summary>Manomohan Ghosh</summary>
 
-54\. The Slight Smile (*smita*) of the people of the superior type should be characterized by slightly blown cheeks and elegant glances, and in it teeth are not be made visible.
+52\. They are: Slight Smile (*smita*), Smile (*hasita*), Gentle Laughter (*vihasita*), Laughter of Ridicule (*upahasita*), Vulgar Laughter (*apahasita*) and Excessive Laughter (*atihasita*). Two by two they belong respectively to the superior, the middling and the inferior types [of persons].
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6522,6 +6544,89 @@ There are Ślokas on this subjects:
 अन्यदपहसितमतिशयेन[^p309_a_6] चेत्युपसर्गभेदादर्थभेदः।
 
 [^p309_a_6]: अतिशयेनातिहसितम् । -Kan
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्र
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+[^p308_m7_8]तत्र
+
+[^p308_m7_8]: त.ब. अत्र श्लोकाः। म. नास्ति ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ५३ स्मितहसिते</summary>
+
+स्मितहसिते ज्येष्ठानां मध्यानां विहसितोपहसिते च ।  
+अधमानाम् अपहसितं ह्यतिहसितं चापि विज्ञेयम् ॥ ५३ ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+53\. To persons of the superior type belong the Slight Smile and the Smile, to those of the middling type the Gentle Laughter and the Laughter of Ridicule, and to those of the inferior type the Vulgar Laughter and the Excessive Laughter.
+
+There are Ślokas on this subjects:
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्मितहसिते ज्येष्ठानां[^p308_m7_9] मध्यानां विहसितोपहसिते च ।  
+अधमानामपहसितं ह्यतिहसितं चापि[^p308_m7_10] विज्ञेयम् ।। ५३ ।।
+
+[^p308_m7_9]: प.ब. श्रेष्ठानाम् । द.अ. स्मितहसितं ज्येष्ठानाम् । भ.त. स्मितहसितमुत्तमानाम् ।
+
+[^p308_m7_10]: ड.त. तथातिहसितं च ।
+</details>
+</details>
+
+<pb n="309"/>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत्र श्लोकाः-
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अत्र श्लोकाः-
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ५४ ईषद्विकसितैर्</summary>
+
+ईषद्-विक-सितैर् गण्डैः कटाक्षैः सौष्ठवान्वितैः।  
+अलक्षितद्-विजं धीरम् उत्तमानां स्मितं भवेत् ॥ ५४ ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+54\. The Slight Smile (*smita*) of the people of the superior type should be characterized by slightly blown cheeks and elegant glances, and in it teeth are not be made visible.
+</details>
+
+<details><summary>मूलम्</summary>
+
+[^p309_m_1]ईषद्विकसितैर्गण्डैः कटाक्षैः सौष्ठवान्वितैः।  
+अलक्षितद्विजं धीरमुत्तमानां स्मितं भवेत्[^p309_m_2] ।। ५४ ।।
+
+[^p309_m_1]: ज. ईषद्व्यववसितै । ड.ब. म. इषद्विहसितै ।
+
+[^p309_m_2]: Cited in SS.
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
 
 (५३)  
 **सौष्ठव**मनुल्बणता ।
@@ -6530,6 +6635,73 @@ There are Ślokas on this subjects:
 **विकासितैरिति** ।
 
 [^p309_a_7]: KLV.
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ५५ उत्फुल्लानननेत्रम्</summary>
+
+उत्फुल्लानन-नेत्रं तु गण्डैर् विक-सितैर् अथ ।  
+किञ्चिल्लक्षितद्-अन्तं च हसितं तद् विधीयते ॥ ५५ ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+55\. Their Smile (*hasita*) should be distinguished by blooming eyes, face and cheeks, and in it teeth should be slightly visible.
+</details>
+
+<details><summary>मूलम्</summary>
+
+उत्फुल्लानननेत्रं तु[^p309_m_3] गण्डैर्विकसितैरथ[^p309_m_4] ।  
+किञ्चिल्लक्षितदन्तं च हसितं तद्विधीयते[^p309_m_5] ।। ५५ ।।
+
+[^p309_m_3]: न. त. नेत्रं यत् । क्ष. म. नेत्रैस्तु ।
+
+[^p309_m_4]: न. म. विहसितैरथ ।
+
+[^p309_m_5]: म.त. गण्डञ्च हसितं तत्प्रकीर्तितम्।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अथ मध्यमानाम् :-
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अथ मध्यमानाम्[^p309_m_6] :-
+
+[^p309_m_6]: N. म. मध्यानाम् ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ५६ आकुञ्चिताक्षिगण्डम्</summary>
+
+आकुञ्चिताक्षि-गण्डं यत् सस्वनं मधुरं तथा ।  
+कालागतं सास्यरागं तद् वै विहसितं भवेत् ॥ ५६ ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+56\. The Gentle Laughter (*vihasita*) should have slight sound, and sweetness, and should be suitable to the occasion, and in it eyes and cheeks should be contracted and the face joyful.
+</details>
+
+<details><summary>मूलम्</summary>
+
+आकुञ्चिताक्षिगण्डं यत्सस्वनं मधुरं तथा[^p309_m_7] ।  
+[^p309_m_8]कालागतं सास्यरागं तद्वै विहसितं भवेत्[^p309_m_9] ।। ५६ ।।
+
+[^p309_m_7]: न. त. स्यात्सस्वरं मधुरं च यत् ।
+
+[^p309_m_8]: ज. द. कलागतम् ।
+
+[^p309_m_9]: cited in SS.
 </details>
 </details>
 
@@ -6545,13 +6717,13 @@ There are Ślokas on this subjects:
 
 <details><summary>Manomohan Ghosh</summary>
 
-56\. The Gentle Laughter (*vihasita*) should have slight sound, and sweetness, and should be suitable to the occasion, and in it eyes and cheeks should be contracted and the face joyful.
+57\. During the Laughter of Ridicule (*upahasita*) the nose should be expanded, eyes should be squinting, and the shoulder and the head should be bent.
 </details>
 
 <details><summary>मूलम्</summary>
 
 उत्फुल्लनासिकं यत्तु[^p310_m_1] जिह्मदृष्टिनिरीक्षितम्[^p310_m_2] ।  
-[^p310_m_3]निकुञ्चिताङ्गकशिरस्तच्चोपहसितं भवेत् ।। ५७ ।
+[^p310_m_3]निकुञ्चिताङ्गकशिरस्तच्चोपहसितं भवेत् ।। ५७ ।।
 
 [^p310_m_1]: ड.म. यच्च ।
 
@@ -6567,11 +6739,6 @@ There are Ślokas on this subjects:
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-57\. During the Laughter of Ridicule (*upahasita*) the nose should be expanded, eyes should be squinting, and the shoulder and the head should be bent.
-</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6613,7 +6780,7 @@ There are Ślokas on this subjects:
 <details><summary>मूलम्</summary>
 
 अस्थानहसितं यत्तु[^p310_m_5] साश्रुनेत्रं तथैव च ।  
-उत्कम्पितांसकशिरस्तच्चापहसितं भवेत्[^p310_m_6] ।। ५८ ।
+उत्कम्पितांसकशिरस्तच्चापहसितं भवेत्[^p310_m_6] ।। ५८ ।।
 
 [^p310_m_5]: क्ष.ड.म. यत्र । न. त. यच्च ।
 
@@ -6642,8 +6809,10 @@ There are Ślokas on this subjects:
 
 <details><summary>मूलम्</summary>
 
-संरब्धसाश्रुनेत्रं च विकृष्टस्वर[^p310_m_8]मुद्धतम् ।  
-करोपगूढपार्श्व [^p310_m_9]च तच्चातिहसितं भवेत् ।। ५९ ।
+[^p310_m_7]संरब्धसाश्रुनेत्रं च विकृष्टस्वर[^p310_m_8]मुद्धतम् ।  
+करोपगूढपार्श्व [^p310_m_9]च तच्चातिहसितं भवेत् ।। ५९ ।।
+
+[^p310_m_7]: ढ.त. संरब्धं सास्रनेत्रम् ।
 
 [^p310_m_8]: ड. विदुष्टस्वन । न.त. विकृष्टस्वन। KLV. विक्रुष्ट ।
 
@@ -6671,8 +6840,10 @@ There are Ślokas on this subjects:
 
 <details><summary>मूलम्</summary>
 
-हास्यस्थानानि यानि स्युः [^p310_m_11]कार्योत्पन्नानि नाटके ।  
-उत्तमाधममध्यानामेवं तानि प्रयोजयेत् ।। ६० ।
+[^p310_m_10]हास्यस्थानानि यानि स्युः [^p310_m_11]कार्योत्पन्नानि नाटके ।  
+उत्तमाधममध्यानामेवं तानि प्रयोजयेत् ।। ६० ।।
+
+[^p310_m_10]: ड.म. हास
 
 [^p310_m_11]: म.त. काव्योत्पन्नानि ।
 </details>
@@ -6704,8 +6875,10 @@ On this point there are two Āryās:
 
 <details><summary>मूलम्</summary>
 
-इत्येष स्वसमुत्थस्तथा परसमुत्थश्च विज्ञेयः।  
-द्विविधस्त्रिप्रकृतिगतस्त्र्यवस्थभावो रसो हास्यः ।। ६१ ।
+[^p310_m_12]इत्येष स्वसमुत्थस्तथा परसमुत्थश्च विज्ञेयः।  
+द्विविधस्त्रिप्रकृतिगतस्त्र्यवस्थभावो रसो हास्यः ।। ६१ ।।
+
+[^p310_m_12]: क्ष.ड.म. एवमात्मसमुत्थश्च तथा परसमुत्थितः । द्विविधस्त्रिप्रकृतिकः षड्भेदोऽथ रसः स्मृतः।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -6911,8 +7084,10 @@ On this point there are two Āryās:
 
 <details><summary>मूलम्</summary>
 
-तस्याश्रुपातपरिदेवनमुखशोषणवैवर्ण्य-  
+[^p311_m_7] तस्याश्रुपातपरिदेवनमुखशोषणवैवर्ण्य-  
 [^p311_m_8]स्रस्तगात्रतानिश्श्वासस्मृतिलोपादिभिरनुभावैरभिनयः प्रयोक्तव्यः ।
+
+[^p311_m_7]: द.अ. तस्य चाश्रु । क्ष.म. तस्याश्रुपतन ।
 
 [^p311_m_8]: म.त. वैवर्ण्यस्वरमुखभेद ।
 </details>
@@ -6975,7 +7150,7 @@ On this point there are two Āryās:
 <details><summary>मूलम्</summary>
 
 इष्टवधदर्शनाद्वा विप्रियवचनस्य संश्रवा[^p312_m_1]द्वापि ।  
-एभिर्भावविशेषैः करुणरसो नाम संभवति ।। ६२ ।
+एभिर्भावविशेषैः करुणरसो नाम संभवति ।। ६२ ।।
 
 [^p312_m_1]: ड.म. संश्रयाद्वापि ।
 </details>
@@ -7018,8 +7193,10 @@ On these points there are two Āryās:
 
 <details><summary>मूलम्</summary>
 
-सस्वनरुदितैर्मोहागमैश्च[^p312_m_3] परिदेवितैर्विलपितैश्च ।  
-अभिनेयःकरुणरसो देहायासाभिघातैश्च ।। ६३ ।
+[^p312_m_2]सस्वनरुदितैर्मोहागमैश्च[^p312_m_3] परिदेवितैर्विलपितैश्च ।  
+अभिनेयःकरुणरसो देहायासाभिघातैश्च ।। ६३ ।।
+
+[^p312_m_2]: प.त. सस्वर । न. श्वसन ।
 
 [^p312_m_3]: त. र्मोहप्राप्त्या । म. मोहोद्गमैश्च ।
 </details>
@@ -7280,7 +7457,9 @@ On these points there are two Āryās:
 
 <details><summary>मूलम्</summary>
 
-द्यानि कर्माणि[^p314_m_2] ।
+[^p314_m_1]द्यानि कर्माणि[^p314_m_2] ।
+
+[^p314_m_1]: क्ष. रुधिरास्राकर्षणाद्यानि । प.त. रधिरास्रावणाद्यानि । त. रुधिराकर्षणादिभिरनुभावैरभिनयः प्रयोक्तव्यः । पुनश्च।
 
 [^p314_m_2]: ड.म. कार्याणि ।
 </details>
@@ -7331,8 +7510,10 @@ On these points there are two Āryās:
 
 <details><summary>मूलम्</summary>
 
-भावाश्चास्यासम्मोहोत्साहावेगामर्षचपलतौग्य्रगर्व[^p315_m_2]स्वेदवेपथु-  
+[^p315_m_1]भावाश्चास्यासम्मोहोत्साहावेगामर्षचपलतौग्य्रगर्व[^p315_m_2]स्वेदवेपथु-  
 रोमाञ्चगद्गदादयः[^p315_m_3]।
+
+[^p315_m_1]: क्ष.न.म.त.व्यभिचारिणश्चास्यासम्मो । द.अ. भावाश्चास्य संमोह ।
 
 [^p315_m_2]: म. तौग्य्रस्वेद।
 
@@ -7520,7 +7701,9 @@ On these points there are two Āryās:
 
 <details><summary>मूलम्</summary>
 
-शृङगारश्च तैः प्रायशः प्रसभं सेव्यते ।
+[^p316_m_4]शृङगारश्च तैः प्रायशः प्रसभं सेव्यते ।
+
+[^p316_m_4]: म. इदं वाक्यं नास्ति ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -7613,8 +7796,10 @@ On these points there are two Āryās:
 
 <details><summary>मूलम्</summary>
 
-युद्धप्रहारघा[^p317_m_2]तनविकृतच्छेदनविदारणैश्चैव ।  
-सङ्ग्रामसम्भ्रमा[^p317_m_3]द्यैरेभिः सञ्जायते रौद्रः[^p317_m_4] ।। ६४ ।
+[^p317_m_1]युद्धप्रहारघा[^p317_m_2]तनविकृतच्छेदनविदारणैश्चैव ।  
+सङ्ग्रामसम्भ्रमा[^p317_m_3]द्यैरेभिः सञ्जायते रौद्रः[^p317_m_4] ।। ६४ ।।
+
+[^p317_m_1]: ड.म. सत्त्व ।
 
 [^p317_m_2]: ब. पात । क्ष.म. घातौ विच्छेदविदारणैश्चैव ।
 
@@ -7679,7 +7864,7 @@ On these points there are two Āryās:
 <details><summary>मूलम्</summary>
 
 नानाप्रहरणमोक्षैः[^p317_m_5] शिरःकबन्धभुजकर्तनैश्चैव ।  
-[^p317_m_6]एभिश्चार्थविशेषैरस्या[^p317_m_7]भिनयः प्रयोक्तव्यः ।। ६५ ।
+[^p317_m_6]एभिश्चार्थविशेषैरस्या[^p317_m_7]भिनयः प्रयोक्तव्यः ।। ६५ ।।
 
 [^p317_m_5]: N. अ. म. क्ष. सङ्कुलशिरः ।
 
@@ -7720,7 +7905,7 @@ Now the Heroic (*vīra*) Sentiment, relates to the superior type of persons and 
 <details><summary>मूलम्</summary>
 
 इति रौद्ररसो दृष्टो रौद्रवागङ्गचेष्टितः।  
-शस्त्रप्रहारभूयिष्ठ उग्रकर्मक्रियात्मकः ।। ६६ ।
+शस्त्रप्रहारभूयिष्ठ उग्रकर्मक्रियात्मकः ।। ६६ ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -7909,7 +8094,9 @@ Now the Heroic (*vīra*) Sentiment, relates to the superior type of persons and 
 
 <details><summary>मूलम्</summary>
 
-भावाश्चास्य धृतिमतिगर्वावेगौग्य्रामर्षस्मृतिरोमाञ्चादयः[^p318_m_5]।
+[^p318_m_4]भावाश्चास्य धृतिमतिगर्वावेगौग्य्रामर्षस्मृतिरोमाञ्चादयः[^p318_m_5]।
+
+[^p318_m_4]: क्ष.ड.म.सञ्चारिभावाश्चास्य । त.म. व्यभिचारिणश्च ।
 
 [^p318_m_5]: ड. रोमाञ्चप्रतिबोधादयः।
 </details>
@@ -7955,7 +8142,7 @@ Now the Heroic (*vīra*) Sentiment, relates to the superior type of persons and 
 <details><summary>मूलम्</summary>
 
 उत्साहा(होऽ)ध्यवसायादविषादित्वादविस्मयामोहात्।  
-विविधादर्थविशेषाद्वीररसो नाम सम्भवति ।। ६७ ।
+विविधादर्थविशेषाद्वीररसो नाम सम्भवति ।। ६७ ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -8009,7 +8196,7 @@ On these points there are two traditional Āryās:
 <details><summary>मूलम्</summary>
 
 स्थि[^p319_m_1]तिधैर्यवीर्यगर्वैरुत्साहपराक्रमप्रभावैश्च ।  
-वाक्यैश्चाक्षेपकृतैर्वीररसः सम्यगभिनेयः ।। ६८ ।
+वाक्यैश्चाक्षेपकृतैर्वीररसः सम्यगभिनेयः ।। ६८ ।।
 
 [^p319_m_1]: अ. ब. स्थितिशौर्यवीर्यधैर्यैरु । क्ष. स्मृतिधैर्यवीर्यशौर्यै॰ ।
 </details>
@@ -8134,8 +8321,10 @@ On these points there are two traditional Āryās:
 
 <details><summary>मूलम्</summary>
 
-भावाश्चास्य स्तम्भस्वेदगद्गदरोमाञ्चवेपथुस्वरभेदवैवर्ण्यशङ्का-  
+[^p320_m_5]भावाश्चास्य स्तम्भस्वेदगद्गदरोमाञ्चवेपथुस्वरभेदवैवर्ण्यशङ्का-  
 मोहदैन्यावेगचापलजडतात्रासापस्मारमरणादयः।
+
+[^p320_m_5]: क्ष.व्यभिचारिभावाश्चास्य। म.त.व्यभिचारिणश्चास्य शङ्कादैन्यावेगचापलजडतात्रासापस्मारमरणादयः। स्तम्भस्वेदरोमाञ्चगद्गद- वेपथुस्वरभेदवैवर्ण्यादयः सात्त्विकाश्च। अत्राप्यार्या भवन्ति ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -8177,7 +8366,7 @@ On these points there are two traditional Āryās:
 <details><summary>मूलम्</summary>
 
 विकृतरवसत्त्वदर्शनसंग्रामारण्यशून्यगृहगमनात् ।  
-गुरुनृपयोरपराधात्कृतकश्च [^p321_m_1]भयानको ज्ञेयः ।। ६९ ।
+गुरुनृपयोरपराधात्कृतकश्च [^p321_m_1]भयानको ज्ञेयः ।। ६९ ।।
 
 [^p321_m_1]: ढ. तथा बुधैर्जैयः ।
 </details>
@@ -8203,8 +8392,10 @@ On these points there are two traditional Āryās:
 
 <details><summary>मूलम्</summary>
 
-गात्रमुखदृष्टिभेदै[^p321_m_3]रूरुस्तम्भा[^p321_m_4]भिवीक्षणोद्वेगैः ।  
-सन्नमुखशोषहृदय[^p321_m_5]स्पन्दनरोमोद्गमैश्च भयम् ।। ७० ।
+[^p321_m_2]गात्रमुखदृष्टिभेदै[^p321_m_3]रूरुस्तम्भा[^p321_m_4]भिवीक्षणोद्वेगैः ।  
+सन्नमुखशोषहृदय[^p321_m_5]स्पन्दनरोमोद्गमैश्च भयम् ।। ७० ।।
+
+[^p321_m_2]: प. गोत्र ।
 
 [^p321_m_3]: न.त. दृष्टिकम्पै ।
 
@@ -8266,7 +8457,7 @@ On these points there are two traditional Āryās:
 <details><summary>मूलम्</summary>
 
 एतत्स्वभावजं स्यात्सत्त्वसमुत्थं तथैव कर्तव्यम् ।  
-पुनरेभिरेव भावैः कृतकं मृदुचेष्टितैः[^p321_m_6] कार्यम् ।। ७१ ।
+पुनरेभिरेव भावैः कृतकं मृदुचेष्टितैः[^p321_m_6] कार्यम् ।। ७१ ।।
 
 [^p321_m_6]: क्ष. मृदुचेष्टितैश्च भयम् ।
 </details>
@@ -8347,7 +8538,7 @@ Now the Odious (*bībhatsa*) Sentiment has as its basis the Durable Psychologica
 <details><summary>मूलम्</summary>
 
 करचरणवेपथुस्तम्भगात्रहृदयप्रकम्पेन[^p321_m_7] ।  
-शुष्कोष्ठतालुकण्ठैर्भयानको नित्यमभिनेयः ।। ७२ ।
+शुष्कोष्ठतालुकण्ठैर्भयानको नित्यमभिनेयः ।। ७२ ।।
 
 [^p321_m_7]: न. वेपनेन स्तम्भेन च गात्रहृदयकम्पेन । त.म. करचरणवेपनकृतैर्गात्रस्तम्भैश्च हृदयकम्पेन । ब. गात्रसङ्कोचहृदयकम्पेन ।
 </details>
@@ -8428,7 +8619,9 @@ Now the Odious (*bībhatsa*) Sentiment has as its basis the Durable Psychologica
 
 <details><summary>मूलम्</summary>
 
-भावाश्चास्यापस्मारोद्वेगावेगमोहव्याधिमरणादयः ।
+[^p322_m_4]भावाश्चास्यापस्मारोद्वेगावेगमोहव्याधिमरणादयः ।
+
+[^p322_m_4]: क्ष.व्यभिचारिभावाश्चास्यापस्मारग्रहचेष्टितावेग
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -8470,8 +8663,10 @@ Now the Odious (*bībhatsa*) Sentiment has as its basis the Durable Psychologica
 
 <details><summary>मूलम्</summary>
 
-अनभिमतदर्शनेन च [^p323_m_2]गन्धरसस्पर्शशब्ददोषैश्च ।  
-[^p323_m_3]उद्वेजनैश्च बहुभिर्बीभत्सरसः समुद्धवति ।। ७३ ।
+[^p323_m_1]अनभिमतदर्शनेन च [^p323_m_2]गन्धरसस्पर्शशब्ददोषैश्च ।  
+[^p323_m_3]उद्वेजनैश्च बहुभिर्बीभत्सरसः समुद्धवति ।। ७३ ।।
+
+[^p323_m_1]: क्ष.त.म. अनभिहित ।
 
 [^p323_m_2]: क्ष.ड.म. रसगन्ध ।
 
@@ -8534,7 +8729,7 @@ On this point there are two traditional Āryās:
 <details><summary>मूलम्</summary>
 
 मुखनेत्रविकूण[^p323_m_4]नया नासाप्रच्छादनावनमितास्यैः[^p323_m_5] ।  
-अव्यक्तपादपतनैर्बीभत्सः सम्यगभिनेयः[^p323_m_6] ।। ७४ ।
+अव्यक्तपादपतनैर्बीभत्सः सम्यगभिनेयः[^p323_m_6] ।। ७४ ।।
 
 [^p323_m_4]: क्ष. विकूणननयननासा/?/
 
@@ -8667,7 +8862,9 @@ On this point there are two traditional Āryās:
 
 <details><summary>मूलम्</summary>
 
-भावाश्चास्य स्तम्भा-
+[^p323_m_11]भावाश्चास्य स्तम्भा-
+
+[^p323_m_11]: क्ष.ड.म. व्यभिचारिभावाश्चास्य ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -8724,7 +8921,7 @@ On this point there are two traditional Āryās:
 <details><summary>मूलम्</summary>
 
 यत्त्वतिशयार्थयुक्तं वाक्यं शिल्पं च कर्मरूपं वा[^p324_m_2] ।  
-[^p324_m_3]तत्सर्वमद्धुतरसे विभावरूपं हि विज्ञेयम् ।। ७५ ।
+[^p324_m_3]तत्सर्वमद्धुतरसे विभावरूपं हि विज्ञेयम् ।। ७५ ।।
 
 [^p324_m_2]: क्ष. ड. म. रूपं च ।
 
@@ -8747,8 +8944,10 @@ On this point there are two traditional Āryās:
 
 <details><summary>मूलम्</summary>
 
-स्पर्शग्रहोल्लुकसनैर्हाहाकरैश्च साधुवादैश्च ।  
-वेपथुगद्गदवचनैः [^p324_m_5]स्वेदाद्यैरभिनयस्तस्य[^p324_m_6] ।। ७६ ।
+[^p324_m_4]स्पर्शग्रहोल्लुकसनैर्हाहाकरैश्च साधुवादैश्च ।  
+वेपथुगद्गदवचनैः [^p324_m_5]स्वेदाद्यैरभिनयस्तस्य[^p324_m_6] ।। ७६ ।।
+
+[^p324_m_4]: क्ष. स्पर्शग्रहोत्कहसनैः. म. त. स्पर्शग्रहोग्रहसनै । N. स्पर्शप्रहरणोल्लसनैः । ब. स्पर्शग्रहणैरुल्बकश ।
 
 [^p324_m_5]: ड.म.त. वचनस्वेदा ।
 
@@ -8814,8 +9013,10 @@ On this point there are two traditional Āryās:
 
 <details><summary>मूलम्</summary>
 
-शृङ्गारं त्रिविधं [^p325_m_2]विद्याद्वाङ्नैपथ्यक्रियात्मकम् ।  
-अङ्गनैपथ्यवाक्यैश्च हास्यरौद्रौ [^p325_m_3]त्रिधा स्मृतौ ।। ७७ ।
+[^p325_m_1]शृङ्गारं त्रिविधं [^p325_m_2]विद्याद्वाङ्नैपथ्यक्रियात्मकम् ।  
+अङ्गनैपथ्यवाक्यैश्च हास्यरौद्रौ [^p325_m_3]त्रिधा स्मृतौ ।। ७७ ।।
+
+[^p325_m_1]: त. पुस्तके इमे श्लोकाः शान्तरसप्रकरणात्परं दृश्यन्ते ।
 
 [^p325_m_2]: क्ष.म. विद्यात्भ्रूनेपथ्य ।
 
@@ -8851,7 +9052,7 @@ On this point there are two traditional Āryās:
 <details><summary>मूलम्</summary>
 
 धर्मोपघातज[^p325_m_4]श्चैव तथार्थापचयोद्धवः ।  
-तथा [^p325_m_5]शोककृतश्चैव करुणस्त्रिविधः स्मृतः ।। ७८ ।
+तथा [^p325_m_5]शोककृतश्चैव करुणस्त्रिविधः स्मृतः ।। ७८ ।।
 
 [^p325_m_4]: म. घातक ।
 
@@ -8894,7 +9095,7 @@ On this point there are two traditional Āryās:
 <details><summary>मूलम्</summary>
 
 दानवीरं धर्मवीरं [^p325_m_6]युद्धवीरं तथैव च ।  
-रस[^p325_m_7]वीरमपि प्राह ब्रह्मा त्रिविधमेव हि[^p325_m_8] ।। ७९ ।
+रस[^p325_m_7]वीरमपि प्राह ब्रह्मा त्रिविधमेव हि[^p325_m_8] ।। ७९ ।।
 
 [^p325_m_6]: ब. युद्धवीरमतस्त्रिधा ।
 
@@ -8922,7 +9123,7 @@ On this point there are two traditional Āryās:
 <details><summary>मूलम्</summary>
 
 व्याजाच्चैवापराधाच्च वित्रासितकमेव च ।  
-पुनर्भयानक[^p326_m_1]स्यापि विद्यात् त्रिविधमेव हि ।। ८० ।
+पुनर्भयानक[^p326_m_1]स्यापि विद्यात् त्रिविधमेव हि ।। ८० ।।
 
 [^p326_m_1]: N. closes chapter here. It adds last Verse 83 below.
 </details>
@@ -8979,7 +9180,7 @@ On this point there are two traditional Āryās:
 <details><summary>मूलम्</summary>
 
 बीभत्सः क्षोभजः[^p326_m_2] शुद्ध उद्वेगी [^p326_m_3]स्यात् द्वितीयकः ।  
-विष्ठाकृमिभिरुद्वेगी क्षोभ[^p326_m_4]जो रुधिरादिजः ।। ८१ ।
+विष्ठाकृमिभिरुद्वेगी क्षोभ[^p326_m_4]जो रुधिरादिजः ।। ८१ ।।
 
 [^p326_m_2]: त.भणः ।
 
@@ -9034,7 +9235,7 @@ On this point there are two traditional Āryās:
 <details><summary>मूलम्</summary>
 
 द्विव्यश्चानन्दजश्चैव द्विधा ख्यातोऽद्भुतो रसः ।  
-दिव्यदर्शनजो दिव्यो हर्षादानन्जजः स्मृतः ।। ८२ ।
+दिव्यदर्शनजो दिव्यो हर्षादानन्जजः स्मृतः ।। ८२ ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -9453,7 +9654,7 @@ On this point there are two traditional Āryās:
 <details><summary>मूलम्</summary>
 
 मोक्षाध्यात्म[^p327_m_1]समुत्थस्तत्त्वज्ञानार्थहेतुसंयुक्तः ।  
-नैःश्रेयसोपदिष्टः[^p327_m_2] शान्तरसो नाम सम्भवति[^p327_m_3] ।
+नैःश्रेयसोपदिष्टः[^p327_m_2] शान्तरसो नाम सम्भवति[^p327_m_3] ।।
 
 [^p327_m_1]: त. निमित्तः ।
 
@@ -9497,7 +9698,7 @@ On this point there are two traditional Āryās:
 
 <details><summary>मूलम्</summary>
 
-समः सर्वेषु भूतेषु स शान्तः प्रथितो रसः ।
+समः सर्वेषु भूतेषु स शान्तः प्रथितो रसः ।।
 </details>
 </details>
 
@@ -9931,7 +10132,7 @@ On this point there are two traditional Āryās:
 
 <details><summary>मूलम्</summary>
 
-विकारः प्रकृतेर्जातः पुनस्तत्रैव लीयते ।
+विकारः प्रकृतेर्जातः पुनस्तत्रैव लीयते ।।
 </details>
 </details>
 
@@ -9946,7 +10147,7 @@ On this point there are two traditional Āryās:
 <details><summary>मूलम्</summary>
 
 स्वं स्वं निमित्तमासाद्य शान्ताद्भावः प्रवर्तते ।  
-पुनर्निमित्तापाये च शान्त एवोपलीयते ।
+पुनर्निमित्तापाये च शान्त एवोपलीयते ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -10072,7 +10273,7 @@ If it is really an instance of textual corruption it may be said to have been sa
 <details><summary>मूलम्</summary>
 
 एवमेते रसा ज्ञेयास्त्वष्टौ लक्षणलक्षिताः ।  
-अत ऊर्ध्व प्रवक्ष्यामि भावानामपि लक्षणम् ।।83।
+अत ऊर्ध्व प्रवक्ष्यामि भावानामपि लक्षणम् ।।83।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -10144,36 +10345,6 @@ If it is really an instance of textual corruption it may be said to have been sa
 इति भारतीये नाट्यशास्त्रे रसाध्यायः[^p335_m_1] षष्ठः ।
 
 [^p335_m_1]: क्ष.म. रसविकल्पो नाम । त. रसस्वरूपपरिपातनं नाम ।
-
-> **पाठान्तरम् (पु. 283, 1)**: क्ष.अ.म.त.ब. प्रेक्षकास्तस्मान्नाट्यरसा इति व्याख्याताः।
-
-> **पाठान्तरम् (पु. 283, 2)**: अ. रसा रस इत्य । 3. N. अ.ब. अपि चात्रा ।
-
-> **पाठान्तरम् (पु. 286, 4)**: त. भवन्ति वंश्ये श्लोकाः। क्ष.म. तत्र श्लोकाः। N. अ.ब. भवतश्चात्र श्लोकौ ।
-
-> **पाठान्तरम् (पु. 308, 8)**: त.ब. अत्र श्लोकाः। म. नास्ति ।
-
-> **पाठान्तरम् (पु. 308, 9)**: प.ब. श्रेष्ठानाम् । द.अ. स्मितहसितं ज्येष्ठानाम् । भ.त. स्मितहसितमुत्तमानाम् ।
-
-> **पाठान्तरम् (पु. 308, 10)**: ड.त. तथातिहसितं च ।
-
-> **पाठान्तरम् (पु. 309, 1)**: ज. ईषद्व्यववसितै । ड.ब. म. इषद्विहसितै ।
-
-> **पाठान्तरम् (पु. 309, 2)**: Cited in SS.
-
-> **पाठान्तरम् (पु. 309, 3)**: न. त. नेत्रं यत् । क्ष. म. नेत्रैस्तु ।
-
-> **पाठान्तरम् (पु. 309, 4)**: न. म. विहसितैरथ ।
-
-> **पाठान्तरम् (पु. 309, 5)**: म.त. गण्डञ्च हसितं तत्प्रकीर्तितम्।
-
-> **पाठान्तरम् (पु. 309, 6)**: N. म. मध्यानाम् ।
-
-> **पाठान्तरम् (पु. 309, 7)**: न. त. स्यात्सस्वरं मधुरं च यत् ।
-
-> **पाठान्तरम् (पु. 309, 8)**: ज. द. कलागतम् ।
-
-> **पाठान्तरम् (पु. 309, 9)**: cited in SS.
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>

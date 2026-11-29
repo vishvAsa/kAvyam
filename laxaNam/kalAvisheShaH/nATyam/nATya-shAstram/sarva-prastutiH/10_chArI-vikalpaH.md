@@ -3404,7 +3404,7 @@ Here ends Chapter XI of Bharata’s Nāṭyaśāstra, which treats of the Rule o
 
 <details><summary>मूलम्</summary>
 
-अत उर्ध्वं[^p117_m_6] प्रवक्ष्यामि मण्डलानां विकल्पनम्[^p117_m_7] ।
+अत उर्ध्वं[^p117_m_6] प्रवक्ष्यामि मण्डलानां विकल्पनम्[^p117_m_7] ।।
 
 [^p117_m_6]: **म**-परं
 
@@ -3430,12 +3430,9 @@ Here ends Chapter XI of Bharata’s Nāṭyaśāstra, which treats of the Rule o
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 इति [^p117_m_8]भारतीये नाट्यशास्त्रे  
 चारीविधानो[^p117_m_9] नाम  
-10दशमोध्यायः ।
+10दशमोध्यायः ।।
 
 [^p117_m_8]: **द** -श्रीभारतीये
 

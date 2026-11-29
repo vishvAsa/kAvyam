@@ -3,6 +3,11 @@ title = "०३ रङ्ग-दैवत-पूजनम्"
 
 +++
 
+श्रीः ।  
+
+
+अथ तृतीयोऽध्यायः ।
+
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>अभिनवगुप्तः - अवतारिका</summary>
@@ -27,9 +32,10 @@ title = "०३ रङ्ग-दैवत-पूजनम्"
 
 <pb n="071"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १ सर्वलक्षणसम्पन्ने</summary>
 
-श्रीः ।
+सर्व-लक्षण-सम्पन्ने कृते नाट्य-गृहे शुभे ।  
+गावो वसेयुः सप्ताहं सह जप्यपरैर्द्वजैः ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -56,33 +62,6 @@ title = "०३ रङ्ग-दैवत-पूजनम्"
 
 Having made obeisance to these, and other divine sages (*devarṣi*), he should with folded palms invoke all the gods to their respective positions, and say, “Ye, holy ones, should take us under your protection during the night, and ye with your followers should offer us assistance in this dramatic performance.”
 </details>
-
-<details><summary>मूलम्</summary>
-
-श्रीः ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अथ तृतीयो ऽध्यायः ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-अथ तृतीयोऽध्यायः ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १ सर्वलक्षणसम्पन्ने</summary>
-
-सर्व-लक्षण-सम्पन्ने कृते नाट्य-गृहे शुभे ।  
-गावो वसेयुः सप्ताहं सह जप्यपरैर्द्वजैः ॥ १ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -581,7 +560,7 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 <details><summary>मूलम्</summary>
 
 रक्ताः प्रतिसराः 11सूत्रं रक्तगन्धाश्च पूजिताः ।  
-रक्ताः सुमनसश्चैव यच्च रक्तं फलं भवेत ॥ १९ ।
+रक्ताः सुमनसश्चैव यच्च रक्तं फलं भवेत ॥ १९ ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -624,11 +603,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 यवैस्सिद्धार्थकैर्लाजैरक्षतैः शालितण्डुलैः[^p073_m_12] ।  
-नागपुष्पस्य चूर्णेन[^p073_m_13] वितुषाभिः प्रियङ्गुभिः ।। २० ।
+नागपुष्पस्य चूर्णेन[^p073_m_13] वितुषाभिः प्रियङ्गुभिः ।। २० ।।
 
 [^p073_m_12]: क्ष.ठ.लक्षितैर्लाजतण्डुलैः ।
 
@@ -660,10 +636,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
 एतैर्द्रव्यैर्युतं [^p074_m_1]कुर्याद्देवतानां निवेशनम् ।  
-आलिखेन्मण्डलं[^p074_m_2] पूर्वं यथास्थानं यथाविधि ।। २१ ।
+आलिखेन्मण्डलं[^p074_m_2] पूर्वं यथास्थानं यथाविधि ।। २१ ।।
 
 [^p074_m_1]: च.ब.त. कार्यम् ।
 
@@ -693,11 +667,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 2aसमन्ततश्च [^p074_m_3]कर्तव्यं हस्ताः षोडश [^p074_m_4]मण्डलम् ।  
-द्वाराणि चात्र कुर्वीत [^p074_m_5]विधानेन चतुर्दिशम् ।। २२ ।
+द्वाराणि चात्र कुर्वीत [^p074_m_5]विधानेन चतुर्दिशम् ।। २२ ।।
 
 [^p074_m_3]: क्ष. ठ.म. स्तु कर्तव्या ।
 
@@ -735,11 +706,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 मध्ये चैवात्र कर्तव्ये द्वे रेखे तिर्यगूर्ध्वगे ।  
-तयोः [^p074_m_6]कक्ष्याविभागेन[^p074_m_7] दैवतानि निवेशयेत् ।। २३ ।
+तयोः [^p074_m_6]कक्ष्याविभागेन[^p074_m_7] दैवतानि निवेशयेत् ।। २३ ।।
 
 [^p074_m_6]: च.ब. उक्तविभागेन ।
 
@@ -777,11 +745,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 पद्मोपविष्टं ब्रह्माणं [^p074_m_8]तस्य मध्ये निवेशयेत् ।  
-आदौ निवेश्यो भगवान्सार्धं भूतगणैः शिवः[^p074_m_9] ।। २४ ।
+आदौ निवेश्यो भगवान्सार्धं भूतगणैः शिवः[^p074_m_9] ।। २४ ।।
 
 [^p074_m_8]: क्ष. च. म.त. रङ्गमध्ये ।
 
@@ -825,11 +790,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 नारायणो महेन्द्रश्च [^p074_m_10]स्कन्दः सूर्योऽश्विनौ शशी ।  
-[^p074_m_11]सरस्वती च लक्ष्मीश्च श्रद्धा मेधा च पूर्वतः ।। २५ ।
+[^p074_m_11]सरस्वती च लक्ष्मीश्च श्रद्धा मेधा च पूर्वतः ।। २५ ।।
 
 [^p074_m_10]: क्ष.ठ.म. स्कन्दार्कावश्विनौ शशी ।
 
@@ -847,11 +809,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 पूर्वदक्षिणतो वह्निर्निवेश्यः स्वाहया सह[^p074_m_12] ।  
-विश्वेदेवाः सगन्धर्वा [^p074_m_13]रुद्राः सर्पगणास्तथा ।। २६ ।
+विश्वेदेवाः सगन्धर्वा [^p074_m_13]रुद्राः सर्पगणास्तथा ।। २६ ।।
 
 [^p074_m_12]: N.शशिनं भानुमेव च । क्ष.ठ.म. चन्द्रमा भानुरेव च ।
 
@@ -874,11 +833,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 दक्षिणेन निवेश्यस्तु [^p074_m_14]यमो मित्रश्त सानुगः ।  
-पितॄन्पिशाचानुरगान् गुह्यकांश्च निवेशयेत् ।। २७ ।
+पितॄन्पिशाचानुरगान् गुह्यकांश्च निवेशयेत् ।। २७ ।।
 
 [^p074_m_14]: न. यमः प्रेतगणैः सह ।
 </details>
@@ -895,8 +851,6 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
 नैऋ/?
 </details>
 </details>
@@ -912,7 +866,7 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 <details><summary>मूलम्</summary>
 
 /त्यां राक्षसांश्चैव [^p075_m_1]भूतानि च निवेशयेत् ।  
-पश्चिमायां समुद्रांश्च वरुणं [^p075_m_2]यादसां पतिम् ।। २८ ।
+पश्चिमायां समुद्रांश्च वरुणं [^p075_m_2]यादसां पतिम् ।। २८ ।।
 
 [^p075_m_1]: क्ष.ठ.म. नैऋ/?/तांश्चैव सर्वभूतान् ।
 
@@ -929,10 +883,7 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
-[^p075_m_3]वायव्यायां दिशि तथा सप्त वायून्निवेशयेत् ।
+[^p075_m_3]वायव्यायां दिशि तथा सप्त वायून्निवेशयेत् ।।
 
 [^p075_m_3]: क्ष.च. वायव्यां वै ।
 </details>
@@ -947,8 +898,7 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-[^p075_m_4]तत्रैव विनिवेश्यस्तु गरुडः पक्षिभिः सह ।। २९ ।
+[^p075_m_4]तत्रैव विनिवेश्यस्तु गरुडः पक्षिभिः सह ।। २९ ।।
 
 [^p075_m_4]: क्ष. न. म. निवेशयेच्च तत्रैव गरुडम् ।
 </details>
@@ -964,11 +914,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p075_m_5]उत्तरस्यां [^p075_m_6]दिशि तथा धनदं संनिवेशयेत् ।  
-नाट्यस्य मातॄश्च तथा यक्षानथ [^p075_m_7]सगुह्यकान् ।। ३० ।
+नाट्यस्य मातॄश्च तथा यक्षानथ [^p075_m_7]सगुह्यकान् ।। ३० ।।
 
 [^p075_m_5]: N. उतरायां ।
 
@@ -999,9 +946,6 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 (तथैवोत्तरपूर्वायां [^p075_m_8]नन्द्याद्यांश्च गणेश्वरान् ।  
 ब्रह्मर्षिभूतसंघांश्च यथाभागं निवेशयेत् ।। ३१ ।।)
 
@@ -1025,7 +969,7 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 <details><summary>मूलम्</summary>
 
 स्तम्भे सनत्कुमारं तु दक्षिणे दक्षमेव च[^p075_m_9] ।  
-[^p075_m_10]ग्रामण्यमुत्तरे स्तम्भे [^p075_m_11]पूजार्थं संनिवेशयेत् ।। ३२ ।
+[^p075_m_10]ग्रामण्यमुत्तरे स्तम्भे [^p075_m_11]पूजार्थं संनिवेशयेत् ।। ३२ ।।
 
 [^p075_m_9]: N. तु ।
 
@@ -1050,11 +994,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 अनेनैव विधानेन यथास्थानं[^p075_m_12] यथाविधि ।  
-[^p075_m_13]सुप्रसादानि सर्वाणि दैवतानि निवेशयेत् ।। ३३ ।
+[^p075_m_13]सुप्रसादानि सर्वाणि दैवतानि निवेशयेत् ।। ३३ ।।
 
 [^p075_m_12]: त. यथा शास्त्रम् ।
 
@@ -1091,11 +1032,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 स्थाने स्थाने यथान्यायं [^p075_m_14]विनिवेश्य तु देवताः ।  
-[^p075_m_15]तासां प्रकुर्वीत ततः पूजनं तु यथार्हतः[^p075_m_16] ।। ३४ ।
+[^p075_m_15]तासां प्रकुर्वीत ततः पूजनं तु यथार्हतः[^p075_m_16] ।। ३४ ।।
 
 [^p075_m_14]: न. विनिवेश्यास्तु ।
 
@@ -1132,10 +1070,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
 देवताभ्यस्तु[^p076_m_1] दातव्यं सितमाल्यानुलेपनम् ।  
-[^p076_m_2]गन्धर्ववह्निसूर्येभ्यो रक्तमाल्यानुलेपनम् ।। ३५ ।
+[^p076_m_2]गन्धर्ववह्निसूर्येभ्यो रक्तमाल्यानुलेपनम् ।। ३५ ।।
 
 [^p076_m_1]: क्ष.ठ.म. दैवतेभ्यस्तु ।
 
@@ -1172,11 +1108,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 गन्धं माल्यं च[^p076_m_3] धूपं च यथावदनुपूर्वशः ।  
-दत्त्वा ततः प्रकुर्वीत [^p076_m_4]बलिं पूजां यथाविधि ।। ३६ ।
+दत्त्वा ततः प्रकुर्वीत [^p076_m_4]बलिं पूजां यथाविधि ।। ३६ ।।
 
 [^p076_m_3]: ठ.ब. गन्धमाल्यांश्च । च. गन्धान् ।
 
@@ -1194,11 +1127,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 ब्रह्माणं[^p076_m_5] मधुपर्केण पायसेन सरस्वतीम् ।  
-शिवविष्णुमहेन्द्राद्याः सम्पूज्या मोदकैरथ ।। ३७ ।
+शिवविष्णुमहेन्द्राद्याः सम्पूज्या मोदकैरथ ।। ३७ ।।
 
 [^p076_m_5]: क्ष.ठ.म. द्रुहिणम् ।
 </details>
@@ -1214,11 +1144,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 घृतौदनेन [^p076_m_6]हुतभुक्सोमार्कौ तु गुडौदनैः ।  
-विश्वेदेवाः सगन्धर्वा मुनयो मधुपायसैः ।। ३८ ।
+विश्वेदेवाः सगन्धर्वा मुनयो मधुपायसैः ।। ३८ ।।
 
 [^p076_m_6]: क्ष.ज.म. वह्निश्च ।
 </details>
@@ -1234,11 +1161,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 यममित्रौ [^p076_m_7]च सम्पूज्यावपूपैर्मोदकैस्तथा ।  
-पितॄन्पिशाचानुरगान् सर्पिःक्षीरेण तर्पयेत् ।। ३९ ।
+पितॄन्पिशाचानुरगान् सर्पिःक्षीरेण तर्पयेत् ।। ३९ ।।
 
 [^p076_m_7]: क्ष. ठ.म. समभ्यर्च्यौ मोदकैः सूपमिश्रितैः।
 </details>
@@ -1254,11 +1178,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 पक्वान्नेन[^p076_m_8] तु मांसेन सुरासीधुफलासवैः ।  
-अर्चयेद्भुतसंघांश्च चणकैः [^p076_m_9]पललाप्लुतैः ।। ४० ।
+अर्चयेद्भुतसंघांश्च चणकैः [^p076_m_9]पललाप्लुतैः ।। ४० ।।
 
 [^p076_m_8]: म. पक्वामकेन । त. पक्वामेन तु ।
 
@@ -1276,11 +1197,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 अनेनैव विधानेन सम्पूज्या मत्तवारणी ।  
-[^p076_m_10]पक्वामेन तु मांसेन सम्पूज्या रक्षसां गणाः ।। ४१ ।
+[^p076_m_10]पक्वामेन तु मांसेन सम्पूज्या रक्षसां गणाः ।। ४१ ।।
 
 [^p076_m_10]: प.म.त. पक्वामकेन मांसेन ।
 </details>
@@ -1296,11 +1214,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p076_m_11]सुरामांसप्रदानेन [^p076_m_12]दानवान्प्रतिपूजयेत् ।  
-[^p076_m_13]शेषान्देवगणांस्तज्ज्ञः सापूपोत्कारिकौदनैः ।। ४२ ।
+[^p076_m_13]शेषान्देवगणांस्तज्ज्ञः सापूपोत्कारिकौदनैः ।। ४२ ।।
 
 [^p076_m_11]: च.ब. सुरया गुडधानेन । मांसैश्च विधिनार्चयेत् ।
 
@@ -1327,10 +1242,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
 मत्स्यैश्च पिष्टभक्ष्यैश्च सागरान्सरितस्तथा ।  
-1सम्पूज्य वरुणं चापि दातव्यं घृतपायसम् ।। ४३ ।
+1सम्पूज्य वरुणं चापि दातव्यं घृतपायसम् ।। ४३ ।।
 
 > **पाठान्तरम् (पु. 077, *)**: क्ष.ठ.म. अभ्यर्च्य । च.ब. सदृशं वरुणायाथ ।
 </details>
@@ -1346,11 +1259,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 नाना[^p077_m_2]मूलफलैश्चापि[^p077_m_3] मुनीन्सम्प्रतिपूजयेत् ।  
-वायूंश्च पक्षिणश्चैव [^p077_m_4]विचित्रैर्भक्ष्यभोजनेः ।। ४४ ।
+वायूंश्च पक्षिणश्चैव [^p077_m_4]विचित्रैर्भक्ष्यभोजनेः ।। ४४ ।।
 
 [^p077_m_2]: N. पुष्प॰ ।
 
@@ -1370,11 +1280,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p077_m_5]मातॄर्नाट्यस्य सर्वास्ता धनदं च सहानुगैः[^p077_m_6] ।  
-[^p077_m_7]अपूपैर्लाजिकामिश्रैर्भक्ष्यभोज्यैश्च पूजयेत्[^p077_m_8] ।। ४५ ।
+[^p077_m_7]अपूपैर्लाजिकामिश्रैर्भक्ष्यभोज्यैश्च पूजयेत्[^p077_m_8] ।। ४५ ।।
 
 [^p077_m_5]: क्ष.ठ.म. नाट्यस्य च तथा मातॄः ।
 
@@ -1401,11 +1308,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 एवमेषां बलिः कार्यो नानाभोजनसंश्रयः ।  
-पुनर्मन्त्रविधानेन[^p077_m_9] बलिकर्म च वक्ष्यते ।। ४६ ।
+पुनर्मन्त्रविधानेन[^p077_m_9] बलिकर्म च वक्ष्यते ।। ४६ ।।
 
 [^p077_m_9]: ठ.म. नत्वे । त. नञ्च बलिकर्म प्रवक्ष्यते । बलिकर्मणि ।
 </details>
@@ -1428,11 +1332,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 देवदेव [^p077_m_10]महाभाग [^p077_m_11]सर्वलोकपितामह ।  
-मन्त्रपूतमिमं सर्वं [^p077_m_12]प्रतिगृह्णीष्व मे बलिम् ।। ४७ ।
+मन्त्रपूतमिमं सर्वं [^p077_m_12]प्रतिगृह्णीष्व मे बलिम् ।। ४७ ।।
 
 [^p077_m_10]: N. महादेव ।
 
@@ -1457,11 +1358,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 देवदेव[^p077_m_13] महादेव [^p077_m_14]गणेश त्रिपुरान्तक ।  
-प्रगृह्यतां बलिर्देव मन्त्रपूतो मयोद्यतः[^p077_m_15] ।। ४८ ।
+प्रगृह्यतां बलिर्देव मन्त्रपूतो मयोद्यतः[^p077_m_15] ।। ४८ ।।
 
 [^p077_m_13]: त.ब. महादेव । N. ब. महादेव महायोगिन् देवदेव सुरोत्तम ।
 
@@ -1491,11 +1389,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p077_m_16]नारायणामितगते पद्मनाभ सुरोत्तम ।  
-प्रगृह्यतां बलिर्देव मन्त्रपूतो मयार्पितः[^p077_m_17] ।। ४९ ।
+प्रगृह्यतां बलिर्देव मन्त्रपूतो मयार्पितः[^p077_m_17] ।। ४९ ।।
 
 [^p077_m_16]: छ.ब. नारायण हरे विष्णो । द. अ. नारायणामृतपते ।
 
@@ -1518,11 +1413,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 पुरन्दरामरपते वज्रपाणे शतक्रतो ।  
-प्रगृह्यतां बलिर्देव विधिमन्त्रपुरस्कृतः18 ।। ५० ।
+प्रगृह्यतां बलिर्देव विधिमन्त्रपुरस्कृतः18 ।। ५० ।।
 </details>
 </details>
 
@@ -1541,11 +1433,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 देवसेनापते स्कन्द भगवन् शङ्करप्रिय[^p077_m_19] ।  
-बलिः प्रीतेन मनसा षण्मुख प्रतिगृह्यताम् ।। ५१ ।
+बलिः प्रीतेन मनसा षण्मुख प्रतिगृह्यताम् ।। ५१ ।।
 
 [^p077_m_19]: अ. छागलप्रिय ।
 </details>
@@ -1563,8 +1452,6 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
 ([^p078_m_1]महादेव महायोगिन्देवदेव सुरोत्तम ।  
 संप्रगृह्य बलिं देव रक्ष विघ्नात्सदोत्थितात् ।।)
 
@@ -1588,7 +1475,7 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 <details><summary>मूलम्</summary>
 
 देवि देव[^p078_m_2]महाभागे सरस्वति हरिप्रिये ।  
-प्रगृह्यतां बलिर्मातर्मया भक्त्या समर्पितः ।। ५२ ।
+प्रगृह्यतां बलिर्मातर्मया भक्त्या समर्पितः ।। ५२ ।।
 
 [^p078_m_2]: N. म.त.ब. देवदेवि । क्ष. देवि देवि ।
 </details>
@@ -1609,11 +1496,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 नानानि[^p078_m_3]मित्तसम्भूताः पौलस्त्याः सर्व एव तु[^p078_m_4] ।  
-राक्षसेन्द्रा महासत्त्वाः [^p078_m_5]प्रतिगृह्णीत मे बलिम् ।। ५३ ।
+राक्षसेन्द्रा महासत्त्वाः [^p078_m_5]प्रतिगृह्णीत मे बलिम् ।। ५३ ।।
 
 [^p078_m_3]: नीतिज्ञ॰ ।
 
@@ -1638,11 +1522,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 लक्ष्मीः सिद्धिर्मति[^p078_m_6]र्मेधा सर्वलोकनमस्कृताः ।  
-मन्त्रपूतमिमं दाव्यः प्रतिगृह्णन्तु मे बलिम् ।। ५४ ।
+मन्त्रपूतमिमं दाव्यः प्रतिगृह्णन्तु मे बलिम् ।। ५४ ।।
 
 [^p078_m_6]: च.ब. देव्यः सिद्धिबृद्धिलक्ष्म्यः । अ.त. र्धृतिः ।
 </details>
@@ -1663,11 +1544,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p078_m_7]सर्वभूतानुभावज्ञ लोकजीवन मारुत ।  
-प्रगृह्यतां बलिर्देव मन्त्रपूतो मयोद्यतः ।। ५५ ।
+प्रगृह्यतां बलिर्देव मन्त्रपूतो मयोद्यतः ।। ५५ ।।
 
 [^p078_m_7]: च.ब. भावज्ञ सर्वभूतानाम् ।
 </details>
@@ -1688,11 +1566,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p078_m_8]देववक्त्र सुरश्रेष्ठ धूमकेतो हुताशन ।  
-भक्त्या समुद्यतो देव बलिः सम्प्रति गृह्यताम् ।। ५६ ।
+भक्त्या समुद्यतो देव बलिः सम्प्रति गृह्यताम् ।। ५६ ।।
 
 [^p078_m_8]: अयं श्लोकः म.त. कोशयोरेव दृश्यते । N. omits this and next verse.
 </details>
@@ -1713,11 +1588,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 सर्वग्रहाणां प्रवर तेजोराशे दिवाकर ।  
-भक्त्या मयोद्यतो देव बलिः सम्प्रति गृह्यताम् ।। ५७ ।
+भक्त्या मयोद्यतो देव बलिः सम्प्रति गृह्यताम् ।। ५७ ।।
 </details>
 </details>
 
@@ -1736,11 +1608,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 सर्वग्रहपते सोम द्विजराज जगत्प्रिय ।  
-प्रगृह्यतामेष बलिर्मन्त्र[^p078_m_9]पूतो मयोद्यतः ।। ५८ ।
+प्रगृह्यतामेष बलिर्मन्त्र[^p078_m_9]पूतो मयोद्यतः ।। ५८ ।।
 
 [^p078_m_9]: क्ष. मन्त्रपूतपुरस्कृतः ।
 </details>
@@ -1763,11 +1632,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p078_m_10]महागणेश्वराः सर्वे नन्दीश्वरपुरोगमाः ।  
-[^p078_m_11]प्रगृह्यतां बलिर्भक्त्या मया [^p078_m_12]सम्प्रति चोदितः ।। ५९ ।
+[^p078_m_11]प्रगृह्यतां बलिर्भक्त्या मया [^p078_m_12]सम्प्रति चोदितः ।। ५९ ।।
 
 [^p078_m_10]: अ. महासत्त्वोद्धुराः ।
 
@@ -1788,8 +1654,6 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
 नमः पितृभ्यः सर्वेभ्यः [^p079_m_1]प्रतिगृह्णन्त्विमं बलिम् ।
 
 [^p079_m_1]: प.अ.त.ब. प्रतिगृह्णन्तु मे ।
@@ -1814,7 +1678,7 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 <details><summary>मूलम्</summary>
 
 ([^p079_m_2]भूतेभ्यश्च नमो नित्यं [^p079_m_3]येषामेष बलिः प्रियः ।)  
-कामपाल नमो नत्यं यस्यायं ते विधिः कृतः ।। ६० ।
+कामपाल नमो नत्यं यस्यायं ते विधिः कृतः ।। ६० ।।
 
 [^p079_m_2]: इयं पङि्क्तः म.त.कोशयोरेव दृश्यते । N.omits it. न. त. ऋर्षिभ्यश्च ।
 
@@ -1832,11 +1696,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 नारदस्तुम्बुरुश्चैव विश्वावसुपुरोगमाः ।  
-परिगृहणन्तु मे सर्वे गन्धर्वा बलिमुद्यतम्[^p079_m_4] ।। ६१ ।
+परिगृहणन्तु मे सर्वे गन्धर्वा बलिमुद्यतम्[^p079_m_4] ।। ६१ ।।
 
 [^p079_m_4]: ठ.म. बलिमुत्तमम् । अ. बलिं गान्धर्वपुङ्गवाः ।
 </details>
@@ -1857,11 +1718,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 यमो मित्रश्च भगवानीश्वरौ लोकपूजितौ ।  
-इमं मे प्रतिगृह्णीतां[^p079_m_5] बलिं मन्त्रपुरस्कृतम् ।। ६२ ।
+इमं मे प्रतिगृह्णीतां[^p079_m_5] बलिं मन्त्रपुरस्कृतम् ।। ६२ ।।
 
 [^p079_m_5]: गृह्णीतम् ।
 </details>
@@ -1886,11 +1744,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 रसातलगतेभ्यश्च पन्नगेभ्यो नमोनमः ।  
-दिशन्तु सिद्धिं नाट्यस्य पूजिताः पापनाशनाः[^p079_m_6] ।। ६३ ।
+दिशन्तु सिद्धिं नाट्यस्य पूजिताः पापनाशनाः[^p079_m_6] ।। ६३ ।।
 
 [^p079_m_6]: क्ष. म. त. पवनाशनाः ।
 </details>
@@ -1915,11 +1770,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 सर्वाम्भसां पतिर्देवो वरुणो हंसवाहनः ।  
-पूजितः प्रीतिमानस्तु ससमुद्रनदीनदः ।। ६४ ।
+पूजितः प्रीतिमानस्तु ससमुद्रनदीनदः ।। ६४ ।।
 </details>
 </details>
 
@@ -1933,11 +1785,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 वैनतेय महासत्त्व सर्वपक्षिपते विभो ।  
-प्रगृह्यतां बलिर्देव मन्त्रपूतो मयोद्यतः ।। ६५ ।
+प्रगृह्यतां बलिर्देव मन्त्रपूतो मयोद्यतः ।। ६५ ।।
 </details>
 </details>
 
@@ -1951,11 +1800,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 धनाध्यक्षो यक्षपतिर्लोकपालो धनेश्वरः ।  
-[^p079_m_7]सगुह्यकस्सयक्षश्च प्रतिगृह्णातु मे बलिम् ।। ६६ ।
+[^p079_m_7]सगुह्यकस्सयक्षश्च प्रतिगृह्णातु मे बलिम् ।। ६६ ।।
 
 [^p079_m_7]: म. सगुह्यकैश्च यक्षैश्च ।
 </details>
@@ -1971,11 +1817,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 नमोऽस्तु नाट्यमातृभ्यो ब्राहम्याद्याभ्यो नमोनमः ।  
-सुमुखीभिः प्रसन्नाभिर्बलिरद्य प्रगृह्यताम्[^p079_m_8] ।। ६७ ।
+सुमुखीभिः प्रसन्नाभिर्बलिरद्य प्रगृह्यताम्[^p079_m_8] ।। ६७ ।।
 
 [^p079_m_8]: क्ष. च.म. बलिस्सम्प्रति गृह्यताम् ।
 </details>
@@ -1996,11 +1839,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 रुद्रप्रहरणं [^p079_m_9]सर्वं प्रतिगृह्णातु मे बलिम् ।  
-विष्णुप्रहरणं चैव विष्णुभक्त्या मयोद्यतम् ।। ६८ ।
+विष्णुप्रहरणं चैव विष्णुभक्त्या मयोद्यतम् ।। ६८ ।।
 
 [^p079_m_9]: ठ.म. चैव ।
 </details>
@@ -2016,11 +1856,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 तथा [^p079_m_10]कृतान्तः कालश्च सर्वप्राणिवधेश्वरौ[^p079_m_11] ।  
-मृत्युश्च नियतिश्चैव [^p079_m_12]प्रतिगृह्णात् मे बलिम् ।। ६९ ।
+मृत्युश्च नियतिश्चैव [^p079_m_12]प्रतिगृह्णात् मे बलिम् ।। ६९ ।।
 
 [^p079_m_10]: अ. भूतान्तकः कालः ।
 
@@ -2047,10 +1884,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
 याश्चास्यां मत्तवारण्या संश्रिता[^p080_m_1] वास्तुदेवताः ।  
-मन्त्रपूतमिमं सम्यक्प्रतिगृह्णन्तु मे बलिम् ।। ७० ।
+मन्त्रपूतमिमं सम्यक्प्रतिगृह्णन्तु मे बलिम् ।। ७० ।।
 
 [^p080_m_1]: अ. संस्थिता ।
 </details>
@@ -2071,11 +1906,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p080_m_2]अन्ये ये देवगन्धर्वा दिशो दश समाश्रिताः ।  
-दिव्यान्तरिक्षभौमाश्च तेभ्यश्चायं बलिः कृतः ।। ७१ ।
+दिव्यान्तरिक्षभौमाश्च तेभ्यश्चायं बलिः कृतः ।। ७१ ।।
 
 [^p080_m_2]: क.व. अन्येऽपि ये देवगणा । अ. अथान्येऽपि ये देवगणा ।
 </details>
@@ -2098,11 +1930,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 कुम्भं सलिलसम्पूर्णं [^p080_m_3]पुष्पमालापुरस्कृतम् ।  
-स्थापयेद्रङ्गमध्ये तु सुवर्णं चात्र दापयेत् ।। ७२ ।
+स्थापयेद्रङ्गमध्ये तु सुवर्णं चात्र दापयेत् ।। ७२ ।।
 
 [^p080_m_3]: अ.त.म. पर्णमाला ।
 </details>
@@ -2137,9 +1966,6 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 ([^p080_m_4]आतोद्यानि तु सर्वाणि कृत्वा वस्त्रोत्तराणि तु ।  
 गन्धैर्माल्यैश्च धूपैश्च भक्ष्यैर्भोज्यैश्च पूजयेत् ।।)
 
@@ -2163,7 +1989,7 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 <details><summary>मूलम्</summary>
 
 पूजयित्वा तु सर्वाणि दैवतानि यथाक्रमम् ।  
-जर्जरस्त्वभिसंपूज्यः स्यात्ततो विघ्नजर्जरः ।। ७३ ।
+जर्जरस्त्वभिसंपूज्यः स्यात्ततो विघ्नजर्जरः ।। ७३ ।।
 </details>
 </details>
 
@@ -2184,11 +2010,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 श्वेतं शिरसि वस्त्रं स्यान्नीलं रौद्रे [^p080_m_5]च पर्वणि ।  
-विष्णुपर्वणि वै पीतं रक्तं स्कन्दस्य पर्वणि ।। ७४ ।
+विष्णुपर्वणि वै पीतं रक्तं स्कन्दस्य पर्वणि ।। ७४ ।।
 
 [^p080_m_5]: त.ब. रौद्रेऽथ ।
 </details>
@@ -2204,11 +2027,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p080_m_6]मृडपर्वणि चित्रं तु देयं वस्त्रं हितार्थिना ।  
-सदृशं च प्रदातव्यं धूपमाल्यानुलेपनम् ।। ७५ ।
+सदृशं च प्रदातव्यं धूपमाल्यानुलेपनम् ।। ७५ ।।
 
 [^p080_m_6]: म. त. क्ष. मूल । ब. मूव ।
 </details>
@@ -2224,11 +2044,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 आतोद्यानि च सर्वाणि वासोभिरवगुण्ठ्येत् ।  
-गन्धैर्माल्यैश्च धूपैश्च भक्ष्यभोज्यैश्च पूजयेत् ।। ७६ ।
+गन्धैर्माल्यैश्च धूपैश्च भक्ष्यभोज्यैश्च पूजयेत् ।। ७६ ।।
 </details>
 </details>
 
@@ -2247,11 +2064,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 सर्वमेवं विधिं कृत्वा [^p080_m_7]गन्धमाल्यानुलेपनैः ।  
-विघ्नजर्जरणार्थं तु जर्जरं त्वभिमन्त्रयेत् ।। ७७ ।
+विघ्नजर्जरणार्थं तु जर्जरं त्वभिमन्त्रयेत् ।। ७७ ।।
 
 [^p080_m_7]: क्ष. धूप॰ ।
 </details>
@@ -2274,10 +2088,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
 [^p081_m_1]अत्र विघ्नविनाशार्थ पितामहमुखैस्सुरैः ।  
-निर्मतस्त्वं महावीर्यो[^p081_m_2] वज्रसारो महातनुः ।। ७८ ।
+निर्मतस्त्वं महावीर्यो[^p081_m_2] वज्रसारो महातनुः ।। ७८ ।।
 
 [^p081_m_1]: क्ष.ठ.म.विघ्नानां शमनार्थ हि देवैर्ब्रह्मपुरोगमैः ।
 
@@ -2302,11 +2114,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 शिरस्ते रक्षतु ब्रह्मा [^p081_m_3]सर्वैर्देवगणैः सह ।  
-द्वितीयं च हरः पर्व तृतीयं च जनार्दनः ।। ७९ ।
+द्वितीयं च हरः पर्व तृतीयं च जनार्दनः ।। ७९ ।।
 
 [^p081_m_3]: क्ष.ठ.म. सर्वदे ।
 </details>
@@ -2327,11 +2136,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 चतुर्थं [^p081_m_4]च कुमारस्ते पञ्चमं पन्नगोत्तमः ।  
-नित्यं [^p081_m_5]सर्वेऽपि पान्तु त्वां [^p081_m_6]सुरार्थे च शिवो भव ।। ८० ।
+नित्यं [^p081_m_5]सर्वेऽपि पान्तु त्वां [^p081_m_6]सुरार्थे च शिवो भव ।। ८० ।।
 
 [^p081_m_4]: न. रक्षतु स्कन्दः ।
 
@@ -2351,11 +2157,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 नक्षत्रेऽभिजिति त्वं हि[^p081_m_7] प्रसूतोऽहितसूदन[^p081_m_8] ।  
-जयं चाभ्युदयं चैव [^p081_m_9]पार्थिवस्य समावह ।। ८१ ।
+जयं चाभ्युदयं चैव [^p081_m_9]पार्थिवस्य समावह ।। ८१ ।।
 
 [^p081_m_7]: N. श्रेष्टे ।
 
@@ -2380,11 +2183,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 जर्जरं पूजयित्वैवं[^p081_m_10] बलिं सर्व [^p081_m_11]निवेद्य च ।  
-अग्नौ होमं ततः कुर्यान्मन्त्राहुतिपुरस्कृतम् ।। ८२ ।
+अग्नौ होमं ततः कुर्यान्मन्त्राहुतिपुरस्कृतम् ।। ८२ ।।
 
 [^p081_m_10]: त्वा-च । N. पुनस्त्वं च शिवो भव ।
 
@@ -2407,11 +2207,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p081_m_12]हुताश एव दीप्ताभिरुल्काभिः परिमार्जनम् ।  
-नृपतेर्नर्तकीनां च [^p081_m_13]कुर्याद्दीप्त्याभिवर्धनम् ।। ८३ ।
+नृपतेर्नर्तकीनां च [^p081_m_13]कुर्याद्दीप्त्याभिवर्धनम् ।। ८३ ।।
 
 [^p081_m_12]: न. समाप्तैवंविधानेऽस्मिन्नुल्काभिः । N.म.त.ब. हुत्वा स ।
 
@@ -2439,11 +2236,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 अभिद्यत्य सहातोद्यैर्नृपतिं नर्तकीस्तथा ।  
-मन्त्रपूतेन तोयेन पुनरभ्युक्ष्य तान्वदेत् ।। ८४ ।
+मन्त्रपूतेन तोयेन पुनरभ्युक्ष्य तान्वदेत् ।। ८४ ।।
 </details>
 </details>
 
@@ -2462,11 +2256,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 14महाकुले प्रसूताः स्त गुणौघैश्चाप्यलङ्कृताः ।  
-यद्वो जन्मगुणोपेतं तद्वो[^p081_m_15] भवन्तु नित्यशः ।। ८५ ।
+यद्वो जन्मगुणोपेतं तद्वो[^p081_m_15] भवन्तु नित्यशः ।। ८५ ।।
 
 [^p081_m_15]: N. म. तद्वै । त. यद्यत्पूज्यं वचो लोके ।
 </details>
@@ -2491,11 +2282,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p081_m_16]एवमुक्त्वा ततो वाक्यं नृपतेर्भूतये बुधः ।  
-नाट्ययोगप्रसिद्ध्यर्थमाशिषस्सम्प्रयोजयेत् ।। ८६ ।
+नाट्ययोगप्रसिद्ध्यर्थमाशिषस्सम्प्रयोजयेत् ।। ८६ ।।
 
 [^p081_m_16]: अयं श्लोकः 'म.त.' कोशयोरेवोपलभ्यते । N. omits it.
 </details>
@@ -2511,11 +2299,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 सरस्वती धृतिर्मेधा ह्रीः श्रीर्लक्ष्मीस्स्मृतिर्मतिः ।  
-पान्तु वो मातरः [^p081_m_17]सौम्यास्सिद्धिदाश्च भवन्तु वः ।। ८७ ।
+पान्तु वो मातरः [^p081_m_17]सौम्यास्सिद्धिदाश्च भवन्तु वः ।। ८७ ।।
 
 [^p081_m_17]: क्ष. म. अ. सर्वाः ।
 </details>
@@ -2538,10 +2323,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
 होमं कृत्वा यथान्यायं हविर्मन्त्रपुरस्कृतम् ।  
-भिन्द्यात्कुम्भं ततश्चैव नाट्याचार्यः प्रयत्नतः ।। ८८ ।
+भिन्द्यात्कुम्भं ततश्चैव नाट्याचार्यः प्रयत्नतः ।। ८८ ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -2565,11 +2348,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 अभिन्रे तु भवेत्कुम्भे स्वामिनः शत्रुतो भयम् ।  
-[^p082_m_1]भिन्रे चैव तु विज्ञेयः 2स्वामिनः शत्रुसंक्षयः ।। ८९ ।
+[^p082_m_1]भिन्रे चैव तु विज्ञेयः 2स्वामिनः शत्रुसंक्षयः ।। ८९ ।।
 
 [^p082_m_1]: N. अ. भिन्ने तु जायते राज्ञः सर्वशत्रुपरिक्षयः । त. ज्ञेयो भिन्ने तु कुम्भेऽथ । 2. N. शत्रूणां चैव संक्षयः ।
 </details>
@@ -2590,11 +2370,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 भिन्रे कुम्भे ततश्चैव नाट्याचार्यः प्रयत्नतः[^p082_m_3] ।  
-प्रगृह्य दीपिकां दीप्तां सर्वं रङ्गं प्रदीपयेत् ।। ९० ।
+प्रगृह्य दीपिकां दीप्तां सर्वं रङ्गं प्रदीपयेत् ।। ९० ।।
 
 [^p082_m_3]: ठ.म.त. नाट्याचार्यो व्यपेतभीः ।
 </details>
@@ -2615,11 +2392,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p082_m_4]क्ष्वेडितैः स्फोटितैश्चैव वल्गितैश्च प्रधावितैः ।  
-रङ्गमध्ये तु तां दीप्तां [^p082_m_5]सशब्दां सम्प्रयोजयेत् ।। ९१ ।
+रङ्गमध्ये तु तां दीप्तां [^p082_m_5]सशब्दां सम्प्रयोजयेत् ।। ९१ ।।
 
 [^p082_m_4]: अ. ब. क्ष्वेडितास्फोटितैश्चैव वल्गितैर्विप्रधावितैः ।
 
@@ -2644,11 +2418,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p082_m_6]शङ्खदुन्दुभिनिर्घोषैर्मृदङ्गपणवैस्तथा ।  
-सर्वातोद्यैः प्रणदितै रङ्गे [^p082_m_7]युद्धानि कारयेत् ।। ९२ ।
+सर्वातोद्यैः प्रणदितै रङ्गे [^p082_m_7]युद्धानि कारयेत् ।। ९२ ।।
 
 [^p082_m_6]: अ. गाढ ।
 
@@ -2671,11 +2442,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p082_m_8]तत्र च्छिन्नं च भिन्नं च दारितं च सशोणितम् ।  
-क्षतं प्रदीप्तमायस्तं निमित्तं सिद्धिलक्षणम् ।। ९३ ।
+क्षतं प्रदीप्तमायस्तं निमित्तं सिद्धिलक्षणम् ।। ९३ ।।
 
 [^p082_m_8]: क्ष.म. तत्र भिन्नं च छिन्नं च । अ. तदुच्छिन्नम् ।
 </details>
@@ -2696,11 +2464,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 सम्यगिष्टस्तु रङ्गो वै स्वामिनः [^p082_m_9]शुभमावहेत् ।  
-[^p082_m_10]पुरस्याबालवृद्धस्य तथा जनपदास्य च ।। ९४ ।
+[^p082_m_10]पुरस्याबालवृद्धस्य तथा जनपदास्य च ।। ९४ ।।
 
 [^p082_m_9]: अ.सिद्धि ।
 
@@ -2723,11 +2488,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p082_m_11]दुरिष्टस्तु तथा रङ्गो दैवतैर्दुरधिष्ठितः ।  
-नाट्यविध्वंसनं कुर्यान्नृपस्य च तथाऽशुभम् ।। ९५ ।
+नाट्यविध्वंसनं कुर्यान्नृपस्य च तथाऽशुभम् ।। ९५ ।।
 
 [^p082_m_11]: अ. अनिष्टस्तु ।
 </details>
@@ -2750,10 +2512,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
 [^p083_m_1]य एवं विधिमुत्सृज्य यथेष्टं सम्प्रयोजयेत् ।  
-प्राप्नोत्यपचयं शीघ्रं तिर्यग्योनिं च गच्छति ।। ९६ ।
+प्राप्नोत्यपचयं शीघ्रं तिर्यग्योनिं च गच्छति ।। ९६ ।।
 
 [^p083_m_1]: क्ष.न.म. यस्त्वेवम् ।
 </details>
@@ -2774,11 +2534,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 यज्ञेन [^p083_m_2]सम्मितं ह्येतद्रङ्गदैवतपूजनम् ।  
-अपूजयित्वा रङगं तु नैव प्रेक्षां प्रयोजयेत् ।। ९७ ।
+अपूजयित्वा रङगं तु नैव प्रेक्षां प्रयोजयेत् ।। ९७ ।।
 
 [^p083_m_2]: N. संमतं ।
 </details>
@@ -2799,11 +2556,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 पूजिताः पूजयन्त्येते मानिता मानयन्ति च ।  
-तस्मात्सर्वप्रयत्नेन कर्तव्यं रङ्गपूजनम् ।। ९८ ।
+तस्मात्सर्वप्रयत्नेन कर्तव्यं रङ्गपूजनम् ।। ९८ ।।
 </details>
 </details>
 
@@ -2822,11 +2576,8 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p083_m_3]न तथा प्रदहत्यग्निः प्रभञ्जनसमीरितः ।  
-यथा ह्यापप्रयोगस्तु प्रयुक्तो दहति क्षणात् ।। ९९ ।
+यथा ह्यापप्रयोगस्तु प्रयुक्तो दहति क्षणात् ।। ९९ ।।
 
 [^p083_m_3]: N. न.ब.न. तथाऽऽशु दहत्यग्निः । क्ष. omits verses 99 and
 </details>
@@ -2849,11 +2600,8 @@ Here ends Chapter III of Bharata’s Nāṭyaśāstra, which treats of Pūjā to
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 शास्त्रज्ञेन विनीतेन शुचिना दीक्षितेन च ।  
-नाट्याचार्येण शान्तेन[^p083_m_4] कर्तव्यं रङ्गपूजनम् ।। १०० ।
+नाट्याचार्येण शान्तेन[^p083_m_4] कर्तव्यं रङ्गपूजनम् ।। १०० ।।
 
 [^p083_m_4]: अ. सार्धञ्च ।
 </details>
@@ -2869,11 +2617,8 @@ Here ends Chapter III of Bharata’s Nāṭyaśāstra, which treats of Pūjā to
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 स्थानभ्रष्टं तु यो दद्याद्बलिमुद्विग्नमानसः ।  
-मन्त्रहीनो यथा होता प्रायश्चित्ती भवेत्तु सः ।। १०१ ।
+मन्त्रहीनो यथा होता प्रायश्चित्ती भवेत्तु सः ।। १०१ ।।
 </details>
 </details>
 
@@ -2887,11 +2632,8 @@ Here ends Chapter III of Bharata’s Nāṭyaśāstra, which treats of Pūjā to
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
 [^p083_m_5]इत्ययं यो विधिर्दृष्टो रङ्गदैवतपूजने ।  
-नवे नाट्यगृहे कार्यः प्रेक्षायां [^p083_m_6]च प्रयोक्तृभिः ।। १०२ ।
+नवे नाट्यगृहे कार्यः प्रेक्षायां [^p083_m_6]च प्रयोक्तृभिः ।। १०२ ।।
 
 [^p083_m_5]: ज.म.त. एवमेव ।
 
@@ -2935,10 +2677,7 @@ Here ends Chapter III of Bharata’s Nāṭyaśāstra, which treats of Pūjā to
 
 <details><summary>मूलम्</summary>
 
-।  
-  
-  
-इति भारतीये नाट्यशास्त्रे रङ्गदैवतपूजन[^p083_m_7] नाम तृतीयोऽध्यायः समाप्तः ।
+इति भारतीये नाट्यशास्त्रे रङ्गदैवतपूजन[^p083_m_7] नाम तृतीयोऽध्यायः समाप्तः ।।
 
 [^p083_m_7]: N. प. अ. रङ्गदेवता । ठ. ब. रङ्गदैवतपूजाविधानम् ।
 </details>
