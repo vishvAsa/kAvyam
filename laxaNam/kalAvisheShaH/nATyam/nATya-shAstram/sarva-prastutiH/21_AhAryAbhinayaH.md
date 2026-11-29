@@ -5,6 +5,7 @@ title = "२१ आहार्याभिनयः"
 
 **श्रीः**
 
+
 **नाट्यशास्त्रम्**
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -26,6 +27,13 @@ title = "२१ आहार्याभिनयः"
 
 <pb n="108"/>
 
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एक-विंशो ऽध्यायः*
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 एकविंशोऽध्यायः[^p108_m_1]*
@@ -42,6 +50,13 @@ title = "२१ आहार्याभिनयः"
 </details>
 </details>
 
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+(आहार्याभिनयः)
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 (आहार्याभिनयः)
@@ -55,6 +70,11 @@ title = "२१ आहार्याभिनयः"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+1\. I shall speak in due order, O Brahmins, about the Costumes and Make-up; for the entire production [of a play] depends on these.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -81,6 +101,11 @@ title = "२१ आहार्याभिनयः"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+2\. The Extraneous Representation (*āhāryābhinaya*) deals with the rules of the Costumes and Make-up (*nepathya*). Anyone who wishes for the success of a dramatic production should pay attention to these.
+</details>
 
 <details><summary>मूलम्</summary>
 

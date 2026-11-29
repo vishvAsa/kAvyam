@@ -5,7 +5,11 @@ title = "२८ जातिविकल्पः"
 
 **श्रीरस्तु**
 
+
 **भरतमुनिप्रणीतं**
+
+
+**नाटयशास्त्रम्**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -43,9 +47,18 @@ title = "२८ जातिविकल्पः"
 
 <pb n="001"/>
 
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+**अष्टाविंशो ऽध्यायः**
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
-**नाटयशास्त्रम्**
+**अष्टाविंशोऽध्यायः[^p001_m_1]**
+
+[^p001_m_1]: **भ**-- पञ्चविंशः र-- N सप्तविंशः **नच**--एकोनविंशः 1a. N--आतोद्यमिदानीं वक्ष्यामः
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -88,10 +101,6 @@ title = "२८ जातिविकल्पः"
 प्रयोजनमन्तरायोपसंग्रहो नाम काक्वध्याय एषां पूर्वमुदितानामेव ।
 
 किंच ।
-</details>
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
 
 ...द्रूपमित्यातोद्यस्यैव स्वरूपं वाच्यमिति न कदाचिदसंगतिः ।
 </details>
@@ -103,6 +112,11 @@ title = "२८ जातिविकल्पः"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+I shall now explain the formal aspects (lit. rule) of the instrumental music (*ātodya*). They are as follows:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3443,8 +3457,6 @@ I shall now relate the rules regarding the Overlapping of notes (*sādhāraṇa-
 <details><summary>अभिनवगुप्तः</summary>
 
 ३४ ।।
-
-> **पाठान्तरम् (व्या, पु. 017, *)**: *. उच्यतेऽ त्रान्तरः कार्यः संवादिधैवतस्य सः । न चान्तरोल्पप्रयोगादसंवादी भवेदिह । काकल्यन्तरयोरल्पप्रयोगत्वं
 </details>
 </details>
 
@@ -3463,6 +3475,8 @@ I shall now relate the rules regarding the Overlapping of notes (*sādhāraṇa-
 <details><summary>अभिनवगुप्तः</summary>
 
 एतमेव विभागं दर्शयति डु इति ।
+
+> **पाठान्तरम् (व्या, पु. 017, *)**: *. उच्यतेऽ त्रान्तरः कार्यः संवादिधैवतस्य सः । न चान्तरोल्पप्रयोगादसंवादी भवेदिह । काकल्यन्तरयोरल्पप्रयोगत्वं
 </details>
 </details>
 

@@ -5,24 +5,14 @@ title = "३१ तालाध्यायः"
 
 ॥ **श्रीः** ॥
 
+
+**अथैकत्रिंशोऽध्यायः1**a
+
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>अभिनवगुप्तः - अवतारिका</summary>
 
 ॥
-</details>
-</details>
-
-<pb n="150"/>
-
-<details><summary>मूलम्</summary>
-
-**अथैकत्रिंशोऽध्यायः1**a
-
-> **पाठान्तरम् (पु. 150, 1a)**: N: त्रिंशोऽध्यायः
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
 
 एकत्रिंशोऽध्यायः ॥
 
@@ -48,6 +38,51 @@ title = "३१ तालाध्यायः"
 
 तेन ह्यनुहारमात्रेण  
 केवलमत्र स्वरात्मका(कता)ऽक्षरषोडशवत् ।
+</details>
+</details>
+
+<pb n="150"/>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १ वाद्यं तु</summary>
+
+वाद्यं तु यद्धनं प्रोक्तं कलापातलयान् वितम् ।  
+कालस् तस्य प्रमाणं हि विज्ञेयं ताल-योगतः ॥ १ ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+1\. The [instrument named] Tāla[^mg31_1_1] is of the ‘solid’ class (*ghana*), and it relates to a division into Kalās (*kalāpāta*)[^mg31_2_2] and to an observation of the tempo (*laya*).[^mg31_3_3] Those who apply Tālas in a musical performance, should know Kalās to be the measure of time (*tāla*.)
+
+[^mg31_1_1]: This word comes from tala (the palm of the hand), and primarily refers to the beating of time by the clapping of hands, e.g. tālaiḥ śiñjāvalaya-subhagaiḥ nartito kāntayā me (Megh. 79). But generally it is used in the sense of ‘time-measure.’ Śd.’s explanation of this word (SR. VI. 2) seems to be fanciful. The word is also used as a variety of audible Tāla which is of four kinds. See below 32.
+
+[^mg31_2_2]: By following Śd. (SR. V. 5-6) one will probably see in this compound two words kalā and pāta. But such a view will be misleading.
+
+[^mg31_3_3]: See below 4 and 486.
+</details>
+
+<details><summary>मूलम्</summary>
+
+[^p150_m_1]वाद्यं तु यद्धनं प्रोक्तं [^p150_m_2]कलापातलयान्वितम्[^p150_m_3] ।  
+[^p150_m_4]कालस्तस्य प्रमाणं हि[^p150_m_5] विज्ञेयं तालयोगतः[^p150_m_6] ॥ १ ॥
+
+[^p150_m_1]: N: **ड**. तालो घन इति प्रोक्तः
+
+[^p150_m_2]: **ड**. काल । **ढ**. मात्रा
+
+[^p150_m_3]: **ड**. लयान्वितः
+
+[^p150_m_4]: **ड**. कालस्य तु
+
+[^p150_m_5]: **ड**. वै
+
+[^p150_m_6]: N: **ड**. या(यो)क्तृभिः
+
+> **पाठान्तरम् (पु. 150, 1a)**: N: त्रिंशोऽध्यायः
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
 
 अक्षराणां हि यद्यपि स्फुटत्वं स्यात् **करन(ज)--  
 करततकरथ(ट)गतकरिकरटकतटकटकाभरणकेलिकाल** इति श्रूयमाणानां च यथा वाद्यप्रतिपत्तिर्भवति तथा  
@@ -73,36 +108,6 @@ title = "३१ तालाध्यायः"
 प्रक्रान्तः ।
 
 तस्य सङ्गतिं कर्तुमाह ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १ वाद्यं तु</summary>
-
-वाद्यं तु यद्धनं प्रोक्तं कलापातलयान् वितम् ।  
-कालस् तस्य प्रमाणं हि विज्ञेयं ताल-योगतः ॥ १ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-[^p150_m_1]वाद्यं तु यद्धनं प्रोक्तं [^p150_m_2]कलापातलयान्वितम्[^p150_m_3] ।  
-[^p150_m_4]कालस्तस्य प्रमाणं हि[^p150_m_5] विज्ञेयं तालयोगतः[^p150_m_6] ॥ १ ॥
-
-[^p150_m_1]: N: **ड**. तालो घन इति प्रोक्तः
-
-[^p150_m_2]: **ड**. काल । **ढ**. मात्रा
-
-[^p150_m_3]: **ड**. लयान्वितः
-
-[^p150_m_4]: **ड**. कालस्य तु
-
-[^p150_m_5]: **ड**. वै
-
-[^p150_m_6]: N: **ड**. या(यो)क्तृभिः
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
 
 <pb n="151"/>
 
@@ -624,10 +629,6 @@ title = "३१ तालाध्यायः"
 मत्वर्थीयोऽकारः ।
 
 **स** इति पूर्वपक्षितः ।
-
-> **पाठान्तरम् (व्या, पु. 153, 3)**: and अभिनवभारती on **भरतनाट्यशास्त्र** ch. 29.26.
-
-> **पाठान्तरम् (व्या, पु. 153, 7)**: **ड**. निमेषैकं कालमाना मात्रायोगात् कला स्मृता । इत्यधिकः । **ब** निमेषकलो मात्रा स्यात् मात्रायोगात् कला स्मृता ।
 </details>
 </details>
 
@@ -692,6 +693,10 @@ title = "३१ तालाध्यायः"
 तथापि योनिरूपमदृष्टविशेषस्य हेतुभूतं **कीर्त्यमानमागमे** प्रसिद्धं  
 यद् वक्ष्यमाणभेदद्वयमत एव प्राधान्यं तदेव मूलप्रकृतितयेह निरूप्यमाणं गुरुलघप्लुतद्रुतबिन्दुवैचित्र्यादीनां  
 सङ्ख्याभेदस्य द्वैगुण्यादिना च तालभेदस्य योनिभूतं जानीत यद्यपि मूलभूतं गुर्वेकघनप्रस्तारे इत्यर्थः ।।
+
+> **पाठान्तरम् (व्या, पु. 153, 3)**: and अभिनवभारती on **भरतनाट्यशास्त्र** ch. 29.26.
+
+> **पाठान्तरम् (व्या, पु. 153, 7)**: **ड**. निमेषैकं कालमाना मात्रायोगात् कला स्मृता । इत्यधिकः । **ब** निमेषकलो मात्रा स्यात् मात्रायोगात् कला स्मृता ।
 </details>
 </details>
 

@@ -5,6 +5,9 @@ title = "१० चारी-विकल्पः"
 
 **श्रीः**
 
+
+**नाट्यशास्त्रम्**
+
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>अभिनवगुप्तः - अवतारिका</summary>
@@ -18,24 +21,6 @@ title = "१० चारी-विकल्पः"
 </details>
 
 <pb n="093"/>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-**नाट्य-शास्त्रम्**
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-1\. Moving thus simultaneously feet, shanks and the hip is Cārī.
-</details>
-
-<details><summary>मूलम्</summary>
-
-**नाट्यशास्त्रम्**
-</details>
-</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -59,6 +44,11 @@ title = "१० चारी-विकल्पः"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+1\. Moving thus simultaneously feet, shanks and the hip is Cārī.
+</details>
 
 <details><summary>मूलम्</summary>
 

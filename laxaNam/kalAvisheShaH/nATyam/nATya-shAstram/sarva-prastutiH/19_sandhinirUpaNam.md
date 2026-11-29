@@ -8,6 +8,9 @@ title = "१९ सन्धिनिरूपणम्"
 
 श्रीगणपतये नमः
 
+
+**नाट्यशास्त्रम्**
+
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>अभिनवगुप्तः - अवतारिका</summary>
@@ -25,30 +28,6 @@ title = "१९ सन्धिनिरूपणम्"
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-**नाट्य-शास्त्रम्**
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-1\. The Plot (*itivṛtta*)[^mg21_1_1] has been called the body of the drama (lit. poem). It is known to be divided into five Segments (*sandhi*)[^mg21_2_2].
-
-[^mg21_1_1]: Also called vastu. Cf. DR, 1. II, SD. 294-295.
-
-[^mg21_2_2]: See DR. I, 22-23. Cf. SD, 330 and etc. See also NL. 216-217.
-</details>
-
-<details><summary>मूलम्</summary>
-
-**नाट्यशास्त्रम्**
-
-> **पाठान्तरम् (पु. 001, *)**: अष्टादशेऽध्यायेऽन्तिमश्लोकस्योत्तरार्धमित्थं संस्करणीयम्-- "पुनरस्य शरीरविधानसन्धिविधिलक्षणं वक्ष्ये" इति ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
 एकोन-विंशो ऽध्यायः
 </details>
 
@@ -59,6 +38,8 @@ title = "१९ सन्धिनिरूपणम्"
 एकोनविंशोऽध्यायः[^p001_m_1]
 
 [^p001_m_1]: **भ**-- अत्राध्यायविभागो नास्ति **ट**-- विंशोऽध्यायः जादिबान्तेषु यसंज्ञके च एकविंशः
+
+> **पाठान्तरम् (पु. 001, *)**: अष्टादशेऽध्यायेऽन्तिमश्लोकस्योत्तरार्धमित्थं संस्करणीयम्-- "पुनरस्य शरीरविधानसन्धिविधिलक्षणं वक्ष्ये" इति ।
 </details>
 </details>
 
@@ -82,6 +63,15 @@ title = "१९ सन्धिनिरूपणम्"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+1\. The Plot (*itivṛtta*)[^mg21_1_1] has been called the body of the drama (lit. poem). It is known to be divided into five Segments (*sandhi*)[^mg21_2_2].
+
+[^mg21_1_1]: Also called vastu. Cf. DR, 1. II, SD. 294-295.
+
+[^mg21_2_2]: See DR. I, 22-23. Cf. SD, 330 and etc. See also NL. 216-217.
+</details>
 
 <details><summary>मूलम्</summary>
 

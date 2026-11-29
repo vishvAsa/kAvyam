@@ -5,6 +5,7 @@ title = "२३ वैशिकः"
 
 **श्रीः**
 
+
 **नाट्यशास्त्रम्**
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -21,6 +22,13 @@ title = "२३ वैशिकः"
 </details>
 </details>
 
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+त्रयो विंशो ऽध्यायः
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>मूलम्</summary>
 
 त्रयोविंशोऽध्यायः[^p000_m_1]
@@ -29,6 +37,17 @@ title = "२३ वैशिकः"
 </details>
 </details>
 
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+(वैशिकः)
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+(वैशिकः)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - १ विशेषयेत्कलाः</summary>
@@ -38,6 +57,17 @@ title = "२३ वैशिकः"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+1\. One excelling (*viśeṣayet*)[^mg25_1_1] in all the arts (*kalā*)[^mg25_2_2] is called a Vaiśeṣika (specialist) or one is also called Vaiśika because of his dealings with the courtezans (*veśyopacāra*)[^mg25_3_3].
+
+[^mg25_1_1]: See BhP. p. 106, 1-10.
+
+[^mg25_2_2]: These are generally considered to be sixty-four in number. See Vātsyāyana. KS. I. 3. 34. But the Jains have their number as seventy-two (See Amulya Chandra Sen, “Social Life in Jain Literature,” Calcutta, 1933. pp. 12-15).
+
+[^mg25_3_3]: This etymology is sensible. For veśa (residence of courtezans) is connected with veśyā (woman who is available for all the members of the tribe or the settlement).
+</details>
 
 <details><summary>मूलम्</summary>
 
