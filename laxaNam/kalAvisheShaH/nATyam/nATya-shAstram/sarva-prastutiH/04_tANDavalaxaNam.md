@@ -2441,21 +2441,6 @@ title = "०४ ताण्डवलक्षणम्"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-</section>  
-</report>
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-</section>  
-</report>
-</details>
-</details>
-
 <pb n="101"/>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ७० पादौ निकुट्टितौ</summary>

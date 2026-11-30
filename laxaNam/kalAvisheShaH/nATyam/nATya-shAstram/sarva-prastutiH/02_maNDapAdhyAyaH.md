@@ -2825,52 +2825,28 @@ With the preceding table of measurement I shall describe them (*i.e*. the differ
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७३ शुद्धादर्शतलाकारम्</summary>
 
-शुद्धा-दर्श-तलाकारं रङ्गशीर्ष प्रशस्यते ।
+शुद्धादर्श-तलाकारं रङ्गशीर्ष प्रशस्यते ।  
+रत्नानि चात्र देयानि पूर्वे वजं/?/ विचक्षणैः ॥ ७३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-शुद्धादर्शतलाकारं[^p062_m_10] रङ्गशीर्ष[^p062_m_11] प्रशस्यते ।
+शुद्धादर्शतलाकारं[^p062_m_10] रङ्गशीर्ष[^p062_m_11] प्रशस्यते ।  
+रत्नानि चात्र देयानि पूर्वे वजं/?/ विचक्षणैः ।। ७३ ।।
 
 [^p062_m_10]: N. च.त. तलप्रख्यम् ।
 
 [^p062_m_11]: न.ब.त. रङ्गपीठम् ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-रत्नानि चात्र देयानि पूर्वे वजं/?
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-रत्नानि चात्र देयानि पूर्वे वजं/?
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
 
 रत्नानि तदायुधं तद्वर्णानु--  
 रूपत्वेन यथायोगम् ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ७३ / विचक्षणैः</summary>
-
-/ विचक्षणैः ॥ ७३ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-/ विचक्षणैः ।। ७३ ।।
 </details>
 </details>
 

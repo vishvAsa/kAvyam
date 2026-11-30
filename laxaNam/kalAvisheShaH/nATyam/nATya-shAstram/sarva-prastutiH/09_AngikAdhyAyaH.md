@@ -1558,7 +1558,6 @@ Patāka (flag)—the fingers extended and close against one another, and the thu
 <details><summary>मूलम्</summary>
 
 एतेन सत्त्वशौण्डीर्य[^p036_m_8]वीर्यकान्ति[^p036_m_9]धृतिदिव्य[^p036_m_10]गार्म्भीयम् ।  
-  
 आशीर्वादाश्च तथा[^p037_m_1] भावा हितसंज्ञकाः कार्याः[^p037_m_2] ।। ४७
 
 [^p036_m_8]: **न**--शौठीर्य
@@ -2096,7 +2095,6 @@ Patāka (flag)—the fingers extended and close against one another, and the thu
 <details><summary>मूलम्</summary>
 
 उत्क्षिप्तवक्रा[^p040_m_11] तु यदानामिका सकनीयसी ।  
-  
 अस्यैव तु कपित्थस्य तदासौ [^p041_m_1]खटकामुखः ।। ६०
 
 [^p040_m_11]: **प**--चक्रा ।
@@ -3159,7 +3157,6 @@ Patāka (flag)—the fingers extended and close against one another, and the thu
 <details><summary>मूलम्</summary>
 
 एतेन तरुणफलरूपणानि[^p047_m_6] नानाविधानि च [^p047_m_7]लघूनि ।  
-  
 कार्याणि [^p048_m_1]रोषजानि स्त्रीवचनान्यङ्गुलिक्षेपैः[^p048_m_2] ।। ८९
 
 [^p047_m_6]: **न**--फलरूपाणि **ड**--फलानि **म**--फलनिरूपानि रत्नानि **द**, N --फलरूपणानि नानाविधानि योगेन
@@ -3644,7 +3641,6 @@ Patāka (flag)—the fingers extended and close against one another, and the thu
 <details><summary>मूलम्</summary>
 
 तर्जनीमध्यमाङ्गुष्ठास्त्रेताग्निस्था निरन्तराः[^p050_m_14] ।  
-  
 भवेयुर्हंसवक्त्रस्य शेषे द्वे सम्प्रसारिते ।। १०४
 
 [^p050_m_14]: **म**--निरन्तरम् ।
@@ -4294,6 +4290,11 @@ Patāka (flag)—the fingers extended and close against one another, and the thu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Manomohan Ghosh</summary>
+
+124\. When the fingers in a hand are close to one another, bent and the thumb is set on them, the same is [also] called the Tāmracūḍa hand.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [तथा कलासु काष्ठासु निमेषे तु[^p055_m_1] क्षणे तथा ।  
@@ -4305,23 +4306,9 @@ Patāka (flag)—the fingers extended and close against one another, and the thu
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२५ अथवा अङ्गुल्यस्</summary>
 
-अथवा --
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-[^p055_m_3]अथवा --
-
-[^p055_m_3]: **ढ, प**--योर्नास्ति (द्वौ श्लोकौ च)
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १२५ अङ्गुल्यस्</summary>
-
+अथवा --  
 अङ्गुल्यस् संयुता वक्रा उपर्यङ्गुष्ठपीडिताः ।  
 प्रसारिता कनिष्ठा च ताम्रचूडकरः स्मृतः ॥ १२५
 </details>
@@ -4330,13 +4317,17 @@ Patāka (flag)—the fingers extended and close against one another, and the thu
 
 <details><summary>Manomohan Ghosh</summary>
 
-124\. When the fingers in a hand are close to one another, bent and the thumb is set on them, the same is [also] called the Tāmracūḍa hand.
+125\. By this hand are to be indicated hundred, thousand and lac of gold coins, and when the fingers in it are suddenly made to move freely it will represent sparks or drops.
 </details>
 
 <details><summary>मूलम्</summary>
 
+[^p055_m_3]अथवा --  
+  
 अङ्गुल्यस्संयुता[^p055_m_4] वक्रा उपर्यङ्गुष्ठपीडिताः ।  
 प्रसारिता कनिष्ठा च [^p055_m_5]ताम्रचूडकरः स्मृतः ।। १२५
+
+[^p055_m_3]: **ढ, प**--योर्नास्ति (द्वौ श्लोकौ च)
 
 [^p055_m_4]: **ड**--सहिता **द**--संहताः **न**--संयुता वक्रा तूपर्यङ्गुष्ठपीडिता
 
@@ -4355,20 +4346,21 @@ Patāka (flag)—the fingers extended and close against one another, and the thu
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शतं सहस्रं लक्षं च कनकं चापि दर्शयेत् ।  
-क्षिप्रमुक्ताङ्गुलीभिस् तु स्फुलिङ्गान् विप्रुषस् तथा ॥
+क्षिप्रमुक्ताङ्गुलीभिस् तु स्फुलिङ्गान् विप्रुषस् तथा ॥  
+इति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Manomohan Ghosh</summary>
 
-125\. By this hand are to be indicated hundred, thousand and lac of gold coins, and when the fingers in it are suddenly made to move freely it will represent sparks or drops.
+126\. O the best of Brahmins, these are the single hands described by me. Now hear about the combined hands which I am going to describe.
 </details>
 
 <details><summary>मूलम्</summary>
 
 [^p055_m_6]शतं सहस्रं [^p055_m_7]लक्षं च कनकं चापि[^p055_m_8] दर्शयेत्[^p055_m_9] ।  
-क्षिप्रमुक्ताङ्गुलीभिस्तु[^p055_m_10] स्फुलिङ्गान्विप्रुषस्तथा[^p055_m_11] ।
+क्षिप्रमुक्ताङ्गुलीभिस्तु[^p055_m_10] स्फुलिङ्गान्विप्रुषस्तथा[^p055_m_11] ।। इति ।
 
 [^p055_m_6]: **म**-नतं
 
@@ -4386,24 +4378,6 @@ Patāka (flag)—the fingers extended and close against one another, and the thu
 <details><summary>अभिनवगुप्तः</summary>
 
 क्षिप्रं कृत्वा मुक्ताभिरङ्गुलीभिरिति ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-इति ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-126\. O the best of Brahmins, these are the single hands described by me. Now hear about the combined hands which I am going to describe.
-</details>
-
-<details><summary>मूलम्</summary>
-
-। इति ।
 </details>
 </details>
 
@@ -4583,7 +4557,6 @@ Patāka (flag)—the fingers extended and close against one another, and the thu
 <details><summary>मूलम्</summary>
 
 हस्तः [^p056_m_7]कपोतको नाम कर्म चास्य निबोधत ।  
-  
 [^p057_m_1]एष विनयाभ्युपगमे प्रणामकरणे गुरोश्च संभाषे[^p057_m_2] ।। १३१
 
 [^p056_m_7]: **प**--कपोतनामा स्यात्कर्म चास्याभिधीयते ।
@@ -4878,7 +4851,9 @@ Patāka (flag)—the fingers extended and close against one another, and the thu
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-[अन्ये-
+[अन्ये-  
+कुमुदोत्पल-वृन्तेषु कर्तव्यश्छत्र-धारणे ॥  
+इति ] १३८
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -4890,25 +4865,9 @@ Patāka (flag)—the fingers extended and close against one another, and the thu
 
 <details><summary>मूलम्</summary>
 
-[अन्ये-
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-कुमुदोत्पल-वृन्तेषु कर्तव्यश्छत्र-धारणे ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-139\. Niṣadha—When the Kapittha hand surrounds the Mukulā hand the Niṣadha hand is made.
-</details>
-
-<details><summary>मूलम्</summary>
-
-कुमुदोत्पलवृन्तेषु कर्तव्य[^p059_m_1]श्छत्रधारणे ।
+[अन्ये-  
+  
+कुमुदोत्पलवृन्तेषु कर्तव्य[^p059_m_1]श्छत्रधारणे ।। इति ] १३८
 
 [^p059_m_1]: **च**--कर्तव्यौ
 </details>
@@ -4917,24 +4876,6 @@ Patāka (flag)—the fingers extended and close against one another, and the thu
 
 "कुमुदोत्पलकुन्देषु कर्तव्यः शङ्खधारणे"  
 इति वा पाठः ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-इति ] १३८
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-140\. (Uses): It is used to indicate collecting, acceptance, holding, a doctrine, and to indicate brief truth the two hands are to press (each other).
-</details>
-
-<details><summary>मूलम्</summary>
-
-। इति ] १३८
 </details>
 </details>
 
@@ -4948,7 +4889,7 @@ Patāka (flag)—the fingers extended and close against one another, and the thu
 
 <details><summary>Manomohan Ghosh</summary>
 
-140\. Ka-Kha: Niṣadha—The left hand holding the [right] arm above the elbow and the right hand similarly touching the left arm with a clenched fist will make a Niṣadha hand.
+139\. Niṣadha—When the Kapittha hand surrounds the Mukulā hand the Niṣadha hand is made.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5183,19 +5124,6 @@ Patāka (flag)—the fingers extended and close against one another, and the thu
 एतेन धैर्यमदगर्वसौष्ठवौत्सुक्यविक्रमाटोपाः ।  
 अभिमानावष्टम्भस्तम्भस्थैर्यादयः कार्याः ।। १४६
 </details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-5अथवा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-5अथवा--
-</details>
 
 <details><summary>अभिनवगुप्तः</summary>
 
@@ -5206,6 +5134,7 @@ Patāka (flag)—the fingers extended and close against one another, and the thu
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
+5अथवा--  
 ज्ञेयो वै निषधो नाम हंस-पक्षौ पराङ्मुखौ ।  
 जालवातायनादीनां प्रयोक्तव्यो ऽभिघट्टने ॥ ] १४७
 </details>
@@ -5219,6 +5148,8 @@ Patāka (flag)—the fingers extended and close against one another, and the thu
 
 <details><summary>मूलम्</summary>
 
+5अथवा--  
+  
 ज्ञेयो वै निषधो नाम हंसपक्षौ पराङ्मुखौ ।  
 जालवातायनादीनां प्रयोक्तव्योऽभिघट्टने ।। ] १४७
 </details>
@@ -5629,39 +5560,25 @@ I shall now describe the varied movements which these gestures (lit. hands) [sho
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-[अन्यैरप्युक्तम्--
+[अन्यैरप्युक्तम्--  
+आकृत्या चेष्टया चिह्नैर् जात्या विज्ञाय वस्तुतः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-[अन्यैरप्युक्तम्[^p064_m_1]--
+[अन्यैरप्युक्तम्[^p064_m_1]--  
+  
+[^p064_m_2]आकृत्या[^p064_m_3] चेष्टया चिह्नैर्जात्या विज्ञाय वस्तुतः[^p064_m_4] ।
 
 [^p064_m_1]: **कखगघच**--आदर्शेष्वेवास्ति
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-आकृत्या चेष्टया चिह्नैर् जात्या विज्ञाय वस्तुतः ।  
-स्वयं वितर्क्य कर्तव्यं हस्ताभिनयनं बुधैः ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-[^p064_m_2]आकृत्या[^p064_m_3] चेष्टया चिह्नैर्जात्या विज्ञाय वस्तुतः[^p064_m_4] ।  
-स्वयं [^p064_m_5]वितर्क्य कर्तव्यं हस्ताभिनयनं बुधैः ।
 
 [^p064_m_2]: **द, म**--योर्नास्ति
 
 [^p064_m_3]: **ड**--प्रकृत्या
 
 [^p064_m_4]: **प**--तत्पुनः
-
-[^p064_m_5]: **ड**--वितर्कात्
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -5675,6 +5592,7 @@ I shall now describe the varied movements which these gestures (lit. hands) [sho
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
+स्वयं वितर्क्य कर्तव्यं हस्ताभिनयनं बुधैः ॥  
 इति ] १६१
 </details>
 
@@ -5687,14 +5605,16 @@ I shall now describe the varied movements which these gestures (lit. hands) [sho
 
 <details><summary>मूलम्</summary>
 
-। इति ] १६१
+स्वयं [^p064_m_5]वितर्क्य कर्तव्यं हस्ताभिनयनं बुधैः ।। इति ] १६१
+
+[^p064_m_5]: **ड**--वितर्कात्
 </details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - १६२ नास्ति कश्चिद्</summary>
 
 नास्ति कश्चिद् अहस्तस् तु नाट्ये ऽर्थोऽभिनयं प्रति ।  
-यस्य य/? /दॄश्यते रूपं बहुशस्तन्मयोदितम् ॥ १६२
+यस्य य/?/दॄश्यते रूपं बहुशस्तन्मयोदितम् ॥ १६२
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -6106,26 +6026,20 @@ I shall now describe the varied movements which these gestures (lit. hands) [sho
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ज्येष्ठे स्वल्प-प्रचाराः स्युर् मध्ये कुर्वीत मध्यमैः ।  
-अधमेषु प्रकीर्णाश् च हस्ताः कार्याः प्रयोक्तृभिः ॥
+ज्येष्ठे स्वल्प-प्रचाराः स्युर् मध्ये कुर्वीत मध्यमैः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-[^p067_m_1]ज्येष्ठे स्वल्पप्रचाराः स्युर्मध्ये[^p067_m_2] कुर्वीत मध्यमैः[^p067_m_3] ।  
-[^p067_m_4]अधमेषु प्रकीर्णाश्च[^p067_m_5] हस्ताः कार्याः प्रयोक्तृभिः ।
+[^p067_m_1]ज्येष्ठे स्वल्पप्रचाराः स्युर्मध्ये[^p067_m_2] कुर्वीत मध्यमैः[^p067_m_3] ।
 
 [^p067_m_1]: **द**--ज्येष्ठेष्वल्प **म**--आदर्शे श्लोको नास्ति
 
 [^p067_m_2]: **ढ**--स्तु मध्ये
 
 [^p067_m_3]: **प**, N--मध्य विचारिणः
-
-[^p067_m_4]: **क**--आदर्शे श्लोको नास्ति
-
-[^p067_m_5]: **ड**--प्रकीर्णास्तु । 5a---N 'कार्याः प्रकीर्णास्तु'
 
 > **पाठान्तरम् (पु. 067, 1)**: विधावपि 2 विशेषणादिस्मिन्नाट्ये ।
 </details>
@@ -6163,6 +6077,31 @@ I shall now describe the varied movements which these gestures (lit. hands) [sho
 ये परिमितमभिनेयं गमयन्ति ते स्फुटमेवार्थस्य गमकाः, अर्थप्रकरणादेस्तत्र सुखेन सहायत्वात् ।
 
 अनन्तार्थजातव्यवच्छेदकत्वं हि क्लेशः ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अधमेषु प्रकीर्णाश् च हस्ताः कार्याः प्रयोक्तृभिः ॥ 5a १७३
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+173\. These are the hand gestures connected with the various kinds of Histrionic Representations. I shall now speak of Dance-hands (*i.e*. gestures to be used in dance).
+</details>
+
+<details><summary>मूलम्</summary>
+
+[^p067_m_4]अधमेषु प्रकीर्णाश्च[^p067_m_5] हस्ताः कार्याः प्रयोक्तृभिः ।।5a १७३
+
+[^p067_m_4]: **क**--आदर्शे श्लोको नास्ति
+
+[^p067_m_5]: **ड**--प्रकीर्णास्तु । 5a---N 'कार्याः प्रकीर्णास्तु'
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
 
 तादृशा उत्तमप्रकृतिषु हस्ताः ।
 
@@ -6200,24 +6139,6 @@ I shall now describe the varied movements which these gestures (lit. hands) [sho
 
 यथा विदूषकेण प्रत्यक्षं दृश्यमानेनावस्थावेशकारिणि  
 उद्यानादिवर्णने ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-5a १७३
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-173\. These are the hand gestures connected with the various kinds of Histrionic Representations. I shall now speak of Dance-hands (*i.e*. gestures to be used in dance).
-</details>
-
-<details><summary>मूलम्</summary>
-
-।5a १७३
 </details>
 </details>
 
@@ -6493,23 +6414,9 @@ I shall now describe the varied movements which these gestures (lit. hands) [sho
 
 <pb n="070"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८२ अन्ये तु1a</summary>
 
-अन्ये तु1a--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-[^p070_m_1]अन्ये तु1a--
-
-[^p070_m_1]: एष श्लोकश्च **कगन**--आदर्शेष्वस्ति 1a--N: 'अन्ये तु' not read in N.
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १८२ उत्तानो</summary>
-
+अन्ये तु1a--  
 उत्तानो वर्तुलस्ञ्यश्रः स्थितो ऽधोमुख एव च ।  
 पञ्च प्रचारा हस्तस्य नाट्य-नृत्त-समाश्रयाः इति ॥ १८२
 </details>
@@ -6523,8 +6430,13 @@ I shall now describe the varied movements which these gestures (lit. hands) [sho
 
 <details><summary>मूलम्</summary>
 
+[^p070_m_1]अन्ये तु1a--  
+  
+  
 [^p070_m_2]उत्तानो वर्तुलस्ञ्यश्रः स्थितोऽधोमुख एव च ।  
 [^p070_m_3]पञ्च प्रचारा हस्तस्य नाट्यनृत्तसमाश्रयाः [^p070_m_4]इति ।। १८२
+
+[^p070_m_1]: एष श्लोकश्च **कगन**--आदर्शेष्वस्ति 1a--N: 'अन्ये तु' not read in N.
 
 [^p070_m_2]: **न**--उत्तानोऽधस्तलस्त्र्यश्र ऊर्ध्वाधोमुख एव च **ड**--उत्तलोऽधस्तलस्तिर्यगूर्ध्वामुख एव च **म**--आदर्शे नास्ति
 
@@ -6817,46 +6729,16 @@ Nitamba—the two Patāka hands taken out from the boulder [to the hip].
 चातुरश्रयसंस्थानेन कुर्यात् ।
 
 स्वस्तिकेनेति त्वपरे ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-6अन्यें तु-
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-6अन्यें तु-
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-तथैव मणि-बन्धान्ते ह्यरालौ विच्युताव् उभौ ।  
-ज्ञेयौ प्रयोक्तृभिर् नित्य-मराल–खटकाव् इति ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-[^p072_m_7]तथैव मणिबन्धान्ते ह्यरालौ विच्युतावुभौ ।  
-ज्ञेयौ प्रयोक्तृभिर्नित्यमरालखटकाविति ।
-
-[^p072_m_7]: **क ग च**-आदर्शेष्वेव
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
 
 अरालौ ततः खटकावित्येके ।
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १८९ इति</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८९ 6अन्यें तु</summary>
 
+6अन्यें तु-  
+तथैव मणि-बन्धान्ते ह्यरालौ विच्युताव् उभौ ।  
+ज्ञेयौ प्रयोक्तृभिर् नित्य-मराल-खटकाव् इति ॥  
 इति ॥ १८९
 </details>
 
@@ -6869,7 +6751,12 @@ Nitamba—the two Patāka hands taken out from the boulder [to the hip].
 
 <details><summary>मूलम्</summary>
 
-। इति ।। १८९
+6अन्यें तु-  
+  
+[^p072_m_7]तथैव मणिबन्धान्ते ह्यरालौ विच्युतावुभौ ।  
+ज्ञेयौ प्रयोक्तृभिर्नित्यमरालखटकाविति ।। इति ।। १८९
+
+[^p072_m_7]: **क ग च**-आदर्शेष्वेव
 </details>
 </details>
 
@@ -6957,23 +6844,9 @@ Pārśvamaṇḍalī—the same movement made on one side.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९२ अन्ये</summary>
 
-अन्ये-
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-[^p073_m_5]अन्ये-
-
-[^p073_m_5]: **क**-अन्यैः **कचछ** आदर्शेष्वेव, N does not read अन्ये
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १९२ सर्पशीर्षौ यदा</summary>
-
+अन्ये-  
 सर्प-शीर्षौ यदा हस्तौ भवेतां7 स्वस्तिक-स्थितौ ।  
 मध्य-प्रसारि ताङ्गुष्ठौ ज्ञेयौ सूची-मुखौ तदा ॥ १९२
 </details>
@@ -6987,8 +6860,12 @@ Pārśvamaṇḍalī—the same movement made on one side.
 
 <details><summary>मूलम्</summary>
 
+[^p073_m_5]अन्ये-  
+  
 [^p073_m_6]सर्पशीर्षौ यदा हस्तौ भवेतां7 स्वस्तिकस्थितौ ।  
 मध्यप्रसारि ताङ्गुष्ठौ ज्ञेयौ सूचीमुखौ तदा ।। १९२
+
+[^p073_m_5]: **क**-अन्यैः **कचछ** आदर्शेष्वेव, N does not read अन्ये
 
 [^p073_m_6]: **कचछम**-आदर्शेष्वेव 7**छ** -भवतः
 </details>
@@ -7502,7 +7379,6 @@ Valita—the two Latā hands crossed at their elbows.
 <details><summary>मूलम्</summary>
 
 [^p077_m_5]अलपल्लवकारालावुरोऽर्धभ्रमणक्रमात् ।  
-  
 [^p078_m_1]पार्श्वावर्तश्च विज्ञेयावुरःपार्श्वार्धमण्डलौ[^p078_m_2] ।। २०५
 
 [^p077_m_5]: **म**-अलपल्लवसंस्थानावूर्ध्वाग्रौ पद्मकोशकौ **ड**-अलपल्लवकारालानुरोर्ध्व **न**-अलपल्लवकारालावधोर्ध्व ।
@@ -8089,33 +7965,31 @@ Here ends Chapter IX of Bharata’s Nāṭyaśāstra, which treats of the Gestur
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हस्तानां करण-विधिर्मया समासेन निगदितो विप्राः ।  
-अत ऊर्ध्वं व्याख्यास्ये हृदयोदर-पार्श्व-कर्माणि ॥
+हस्तानां करण-विधिर्मया समासेन निगदितो विप्राः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-हस्तानां करणविधिर्मया समासेन निगदितो विप्राः ।  
-अत ऊर्ध्वं व्याख्यास्ये [^p082_m_2]हृदयोदरपार्श्वकर्माणि[^p082_m_3] ।
-
-[^p082_m_2]: **प**--हृदयोरः
-
-[^p082_m_3]: **ज**--प्रभृति **म**-- पर्यन्तं सर्वासु मातृकासु "इति भारतीये नाट्यशास्त्रे हस्ताभिनयो नाम नवमोऽध्यायः **म**--हस्ताध्यायः **द**-- नवमः (१८८ आदितः १६८८ श्लो) N --हस्ताध्यायो नवमः ।
+हस्तानां करणविधिर्मया समासेन निगदितो विप्राः ।
 </details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-२२२*
+अत ऊर्ध्वं व्याख्यास्ये हृदयोदर-पार्श्व-कर्माणि ॥ २२२*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-। २२२*
+अत ऊर्ध्वं व्याख्यास्ये [^p082_m_2]हृदयोदरपार्श्वकर्माणि[^p082_m_3] ।। २२२*
+
+[^p082_m_2]: **प**--हृदयोरः
+
+[^p082_m_3]: **ज**--प्रभृति **म**-- पर्यन्तं सर्वासु मातृकासु "इति भारतीये नाट्यशास्त्रे हस्ताभिनयो नाम नवमोऽध्यायः **म**--हस्ताध्यायः **द**-- नवमः (१८८ आदितः १६८८ श्लो) N --हस्ताध्यायो नवमः ।
 </details>
 </details>
 
@@ -8392,35 +8266,33 @@ These are the movements of the waist. Now listen about their uses.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वैरेवाङ्ग-विन्यासैश् चतुर्-अश्र-कृतैः कृतम् ।  
-उरः **समं** तु विज्ञेयं स्वस्थं सौष्ठवसंयुतम् ॥
+सर्वैरेवाङ्ग-विन्यासैश् चतुर्-अश्र-कृतैः कृतम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-[^p084_m_3]सर्वैरेवाङ्गविन्यासैश्चतुरश्रकृतैः कृतम्[^p084_m_4] ।  
-[^p084_m_5]उरः **समं** तु विज्ञेयं स्वस्थं सौष्ठवसंयुतम् ।
+[^p084_m_3]सर्वैरेवाङ्गविन्यासैश्चतुरश्रकृतैः कृतम्[^p084_m_4] ।
 
 [^p084_m_3]: N **ड**--सर्वैः ससौष्ठवैरङ्गैः
 
 [^p084_m_4]: **न** --कृतैस्तु यत् **द**--कृतैश्चयत् 4a--Nचतुरस्रकृतैश्चयत्
-
-[^p084_m_5]: **म**--समंतच्चैव विज्ञेयमुरःसौष्ठवसम्भवम् **द**,N-- उरः सममिदं ज्ञेयं स्वभावाभिनयात्मकम् ।
 </details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-२३२*
+उरः **समं** तु विज्ञेयं स्वस्थं सौष्ठव-संयुतम् ॥ २३२*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-। २३२*
+[^p084_m_5]उरः **समं** तु विज्ञेयं स्वस्थं सौष्ठवसंयुतम् ।। २३२*
+
+[^p084_m_5]: **म**--समंतच्चैव विज्ञेयमुरःसौष्ठवसम्भवम् **द**,N-- उरः सममिदं ज्ञेयं स्वभावाभिनयात्मकम् ।
 </details>
 </details>
 
@@ -8519,41 +8391,12 @@ Udvāhitā (raised): in the [movement of] corpulent [persons] and the amorous mo
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-आयामनाद् उभयतः पार्श्वयोः स्यात् प्रसारितम् ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-[^p084_m_19]आयामनादुभयतः पार्श्वयोः स्यात्प्रसारितम् ।
-
-[^p084_m_19]: **म**--प्रसारणात् N (v. ९.): सर्वैः ससौष्ठवैरङ्गैः, चतुरस्रकृतैश्च यत् । 32 उरःसममिदं ज्ञेयं स्वभावाभिनयाश्रयम् ।।
-</details>
-</details>
-
 <pb n="085"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २३७ आयामनाद् उभयतः</summary>
 
-परिवर्तात्ति/?
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-[^p085_m_1]परिवर्तात्ति/?
-
-[^p085_m_1]: **झ**--परिवर्तः **ड**-- परिवर्तितकस्यपि **म**--परिवर्तं त्रिकस्याथ **न** --परिवर्तनात्त्त्रिकस्यापि
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - २३७ /कस्यापि</summary>
-
-/कस्यापि विवर्त्तितमिहेष्यते ॥ २३७
+आयामनाद् उभयतः पार्श्वयोः स्यात् प्रसारितम् ।  
+परिवर्तात्ति/?/कस्यापि विवर्त्तितमिहेष्यते ॥ २३७
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -8565,7 +8408,12 @@ Udvāhitā (raised): in the [movement of] corpulent [persons] and the amorous mo
 
 <details><summary>मूलम्</summary>
 
-/कस्यापि विवर्त्तितमिहेष्यते[^p085_m_2] ।। २३७
+[^p084_m_19]आयामनादुभयतः पार्श्वयोः स्यात्प्रसारितम् ।  
+[^p085_m_1]परिवर्तात्ति/?/कस्यापि विवर्त्तितमिहेष्यते[^p085_m_2] ।। २३७
+
+[^p084_m_19]: **म**--प्रसारणात् N (v. ९.): सर्वैः ससौष्ठवैरङ्गैः, चतुरस्रकृतैश्च यत् । 32 उरःसममिदं ज्ञेयं स्वभावाभिनयाश्रयम् ।।
+
+[^p085_m_1]: **झ**--परिवर्तः **ड**-- परिवर्तितकस्यपि **म**--परिवर्तं त्रिकस्याथ **न** --परिवर्तनात्त्त्रिकस्यापि
 
 [^p085_m_2]: **म**--अथोच्यते
 </details>
@@ -9033,7 +8881,6 @@ Kuñcita—the heels thrown up, toes all bent down and the middle of the feet to
 <details><summary>मूलम्</summary>
 
 [^p087_m_14]विवर्तनं च कर्तव्यं सम्भ्रमादिपरिक्रमे[^p087_m_15] ।  
-  
 [^p088_m_1]यथादर्शनमन्यच्च लोकद्ग्राह्यं प्रयोक्तृभिः ।। २५६
 
 [^p087_m_14]: **न**--निवर्तनं
@@ -9387,7 +9234,7 @@ Here ends Chapter X of Bharata’s Naṭyaśāstra, which treats of Gestures of 
 <details open><summary>विश्वास-प्रस्तुतिः - २७० [1समस्यैव यदा</summary>
 
 [1समस्यैव यदा पार्ष्णिः पादस्याभ्यन्तरे भवेत् ।  
-बहिः पार्श्वस्थितोऽङ्गुष्ठस्त्य्र/? /श्रपादस्तु स स्मृतः1a ॥ २७०
+बहिः पार्श्वस्थितोऽङ्गुष्ठस्त्य्र/?/श्रपादस्तु स स्मृतः1a ॥ २७०
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -9718,7 +9565,7 @@ Here ends Chapter X of Bharata’s Naṭyaśāstra, which treats of Gestures of 
 
 इति श्रीभारतीये नाट्यशास्त्रे  
 5अङ्गाभिनयो5a नाम  
-[^p092_m_6]नवमोऽध्यायः ।
+[^p092_m_6]नवमोऽध्यायः ।।
 
 [^p092_m_6]: **ज** -प्रभृति **म** -पर्यन्तेष्वादर्शेषु **भ**-संज्ञके विना दशमोऽध्यायः । **भ** -संज्ञके अध्यायविभाग एव नास्ति **द**, N- **संज्ञके दशमोध्यायः** ४९ ।। **आदितः** १७३७ ।।**इति च**। *वृत्तौ
 </details>

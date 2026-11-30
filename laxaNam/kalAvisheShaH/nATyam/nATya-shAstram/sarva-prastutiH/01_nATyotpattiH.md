@@ -1187,12 +1187,10 @@ title = "०१ नाट्योत्पत्तिः"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ११ महेन्द्रप्रमुखैर्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 महेन्द्र-प्रमुखैर् देवैर्  
-उक्तः किल पितामहः ।  
-**क्रीडनीयकम्** इच्छामो  
-दृश्यं श्रव्यं च यद् भवेत् ॥ ११ ॥
+उक्तः किल पितामहः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1200,13 +1198,7 @@ title = "०१ नाट्योत्पत्तिः"
 <details><summary>मूलम्</summary>
 
 महेन्द्र-प्रमुखैर् देवैर्  
-उक्तः किल पितामहः ।  
-**क्रीडनीयकम्** इच्छामो  
-दृश्यं श्रव्यं[^p010_m_3] च यद्भवेत्[^p010_m_4] ॥ ११ ।।
-
-[^p010_m_3]: ठ. म. त. श्राव्यम् ।
-
-[^p010_m_4]: न. म. यद्विभो ।
+उक्तः किल पितामहः ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -1219,27 +1211,31 @@ title = "०१ नाट्योत्पत्तिः"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ क्रीडनीयकम्</summary>
 
-+++(5)+++
+**क्रीडनीयकम्** इच्छामो  
+दृश्यं श्रव्यं च यद् भवेत् ॥ ११ ॥+++(5)+++
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-+++(5)+++
+**क्रीडनीयकम्** इच्छामो  
+दृश्यं श्रव्यं[^p010_m_3] च यद्भवेत्[^p010_m_4] ॥ ११ ।।+++(5)+++
+
+[^p010_m_3]: ठ. म. त. श्राव्यम् ।
+
+[^p010_m_4]: न. म. यद्विभो ।
 </details>
 </details>
 
 <pb n="011"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १२ न</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न वेद-व्यवहारोऽयं  
-संश्राव्यः शूद्र-जातिषु ।  
-तस्मात् सृजापरं वेदं  
-पञ्चमं सार्व-वर्णिकम् ॥ १२ ॥
+संश्राव्यः शूद्र-जातिषु ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1247,9 +1243,7 @@ title = "०१ नाट्योत्पत्तिः"
 <details><summary>मूलम्</summary>
 
 न वेद-व्यवहारोऽयं  
-संश्राव्यः शूद्र-जातिषु ।  
-तस्मात् सृजापरं वेदं  
-पञ्चमं सार्व-वर्णिकम् ।। १२ ।।
+संश्राव्यः शूद्र-जातिषु ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -1280,23 +1274,28 @@ title = "०१ नाट्योत्पत्तिः"
 श्रुत्या भवतामेतदुपदिष्टमिति ना(न) श्रा[^p012_a_3]व्याः ।
 
 [^p012_a_3]: के. न श्लाघ्याः ।
-
-**सार्ववर्णिकमिति** ।
-
-अधिकृतानामनधिकृतानामपि सुकुमाराणां व्युत्पत्तिदायीत्यर्थः ।
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ तस्मात् सृजापरम्</summary>
 
-+++(5)+++
+तस्मात् सृजापरं वेदं  
+पञ्चमं सार्व-वर्णिकम् ॥ १२ ॥+++(5)+++
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-+++(5)+++
+तस्मात् सृजापरं वेदं  
+पञ्चमं सार्व-वर्णिकम् ।। १२ ।।+++(5)+++
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+**सार्ववर्णिकमिति** ।
+
+अधिकृतानामनधिकृतानामपि सुकुमाराणां व्युत्पत्तिदायीत्यर्थः ।
 </details>
 </details>
 
@@ -1664,7 +1663,7 @@ title = "०१ नाट्योत्पत्तिः"
 
 [^p014_m_4]: N. असृजन्नाट्यवेदं तु सर्ववेदाङ्गसम्भवम् ।
 
-> **पाठान्तरम् (पु. 014, 6)**: ब. नृत्ताना ।
+> **पाठान्तरम् (पु. 014, 5)**: न. सामतो ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -1698,24 +1697,19 @@ title = "०१ नाट्योत्पत्तिः"
 जग्राह पाठ्यम् ऋग्-वेदात्  
 सामभ्यो6 गीतम् एव च ।  
 यजुर्-वेदाद् अभिनयान्  
-रसान्6 आथर्वणाद् अपि ॥ १७ ॥
+रसान् आथर्वणाद् अपि ॥ १७ ॥+++(5)+++
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-17-18. The recitative (*pāṭhya*) he took from the Ṛgveda, the song from the Sāma[veda], the Histrionic Representation (*abhinaya*) from the Yajur[veda] and Sentiments (*rasa*) from the Atharvaveda, [and] thus was created the Nāṭyaveda connected with the Vedas principal and subsidiary (*vedopaveda*),[^mg01_19_19] by the holy Brahmā who is omniscient.
-
-[^mg01_19_19]: The Vedas are all well-known, and there are at least four Upavedas, one being attached to each of the Vedas. They are as follow: the Ayurveda (the Science of Medicine) to the Ṛgveda, Dhanur-veda (the Science of Arms) to the Yajurveda, Gāndharva-veda (Musical Science) to the Sāmaveda, and Sthāpatya-śāstra (the Science of Architecture) to the Atharvaveda.
-</details>
 
 <details><summary>मूलम्</summary>
 
 जग्राह पाठ्यम् ऋग्-वेदात्  
 सामभ्यो6 गीतम् एव च ।  
 यजुर्-वेदाद् अभिनयान्  
-रसान्6 आथर्वणाद् अपि ।। १७ ।।
+रसान्[^p014_m_6] आथर्वणाद् अपि ।। १७ ।।+++(5)+++
+
+[^p014_m_6]: ब. नृत्ताना ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -1806,24 +1800,6 @@ title = "०१ नाट्योत्पत्तिः"
 अत एव रस्यन्ते ।
 
 तत्रैव च रस्यन्त इति हि वक्ष्यामः ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-+++()+++
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-+++([^p014_m_5])+++
-
-[^p014_m_5]: न. सामतो ।
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
 
 तदेवं नाट्यादिरूपकोपक्रमं गीतातोद्यप्राणाभिनयवर्गपरिपुष्यद्रसचर्वणात्मकं  
 परप्रीतिमयमेव नाट्यम् ।
@@ -1893,6 +1869,13 @@ title = "०१ नाट्योत्पत्तिः"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+17-18. The recitative (*pāṭhya*) he took from the Ṛgveda, the song from the Sāma[veda], the Histrionic Representation (*abhinaya*) from the Yajur[veda] and Sentiments (*rasa*) from the Atharvaveda, [and] thus was created the Nāṭyaveda connected with the Vedas principal and subsidiary (*vedopaveda*),[^mg01_19_19] by the holy Brahmā who is omniscient.
+
+[^mg01_19_19]: The Vedas are all well-known, and there are at least four Upavedas, one being attached to each of the Vedas. They are as follow: the Ayurveda (the Science of Medicine) to the Ṛgveda, Dhanur-veda (the Science of Arms) to the Yajurveda, Gāndharva-veda (Musical Science) to the Sāmaveda, and Sthāpatya-śāstra (the Science of Architecture) to the Atharvaveda.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2014,7 +1997,7 @@ title = "०१ नाट्योत्पत्तिः"
 कुशला ये विदग्धाश् च  
 प्रगल्भाश् च जित-श्रमाः ।  
 तेष्व् अयं नाट्य-संज्ञो हि  
-वेदः संक्राम्यतां त्वया ॥ २० ॥
+वेदः संक्राम्यतां त्वया ॥ २० ॥+++(4)+++
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2024,7 +2007,7 @@ title = "०१ नाट्योत्पत्तिः"
 कुशला ये विदग्धाश् च  
 प्रगल्भाश्च [^p016_m_1]जितश्रमाः ।  
 तेष्व् अयं नाट्यसंज्ञो[^p016_m_2] हि  
-वेदः संक्राम्यतां त्वया[^p016_m_3] ।। २० ।।
+वेदः संक्राम्यतां त्वया[^p016_m_3] ।। २० ।।+++(4)+++
 
 [^p016_m_1]: प. जितक्लमाः ।
 
@@ -2048,24 +2031,6 @@ title = "०१ नाट्योत्पत्तिः"
 परिषद्यभीरवः ।
 
 **जितश्रमाः** ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-+++()+++
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-+++([^p016_m_4])+++
-
-[^p016_m_4]: न. भगवान् शक्रो।
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
 
 योग्याः समुचितदेहा अखिन्नकायाश्च ।
 </details>
@@ -2073,7 +2038,7 @@ title = "०१ नाट्योत्पत्तिः"
 
 <details open><summary>विश्वास-प्रस्तुतिः - २१ तच्छ्रुत्वा</summary>
 
-तच्छ्रुत्वा वचनं4 शक्रो ब्रह्मणा यद् उदाहृतम् ।  
+तच्छ्रुत्वा वचनं शक्रो ब्रह्मणा यद् उदाहृतम् ।  
 प्राञ्जलिः प्रणतो भूत्वा प्रत्युवाच पितामहम् ॥ २१ ॥
 </details>
 
@@ -2086,8 +2051,10 @@ title = "०१ नाट्योत्पत्तिः"
 
 <details><summary>मूलम्</summary>
 
-तच्छ्रुत्वा वचनं4 शक्रो ब्रह्मणा य[^p016_m_5]दुदाहृतम् ।  
+तच्छ्रुत्वा वचनं[^p016_m_4] शक्रो ब्रह्मणा य[^p016_m_5]दुदाहृतम् ।  
 प्राञ्जलिः प्रणतो[^p016_m_6] भूत्वा प्रत्युवाच पितामहम् ।। २१ ।।
+
+[^p016_m_4]: न. भगवान् शक्रो।
 
 [^p016_m_5]: N.न.म.त. समुदाहृतम् ।
 
@@ -2659,44 +2626,38 @@ title = "०१ नाट्योत्पत्तिः"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ३७ श्यामायनं माठरम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्यामायनं माठरं च लोहिताङ्गं तथैव च ।  
-संवर्तकं पञ्चशिखं त्रिशिखं शिखम् एव च ॥ ३७ ॥
+श्यामायनं माठरं च लोहिताङ्गं तथैव च ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-[^p020_m_4]श्यामायनं माठरं च लोहिताङ्गं तथैव च । [^p020_m_5]  
-संवर्तकं [^p020_m_6]पञ्चशिखं त्रिशिखं [^p020_m_7]शिखमेव च ।। ३७ ।।
+[^p020_m_4]श्यामायनं माठरं च लोहिताङ्गं तथैव च ।
 
 [^p020_m_4]: प. त्यामायनम् ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ३७ संवर्तकम्</summary>
+
+संवर्तकं पञ्चशिखं त्रिशिखं शिखम् एव च ॥ ३७ ॥*
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+[^p020_m_5]  
+संवर्तकं [^p020_m_6]पञ्चशिखं त्रिशिखं [^p020_m_7]शिखमेव च ।। ३७ ।।*
 
 [^p020_m_5]: N निकुट्टकम् ।
 
 [^p020_m_6]: ठ. पञ्चसखम् ।
 
 [^p020_m_7]: ज. शिखिमेव । ठ. शिखरमेव च । * N.reads: गोद्दं च पाटनिं चैव लोमशं श्यावकं तथा ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-39-40. [Thus] at the command of Brahmā and for the benefit of the people I assigned to my sons different roles suitable to them.
-</details>
-
-<details><summary>मूलम्</summary>
-
-*
 </details>
 </details>
 
@@ -2726,6 +2687,11 @@ title = "०१ नाट्योत्पत्तिः"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+39-40. [Thus] at the command of Brahmā and for the benefit of the people I assigned to my sons different roles suitable to them.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3468,8 +3434,6 @@ title = "०१ नाट्योत्पत्तिः"
 <details><summary>अभिनवगुप्तः</summary>
 
 ध्वजस्येन्द्रार्थस्य महनं पूजनं यत्र स ध्वजमहः ।
-
-> **पाठान्तरम् (व्या, पु. 020, 3)**: भ. र्धा च शुद्धम् ।
 </details>
 </details>
 
@@ -3497,6 +3461,8 @@ title = "०१ नाट्योत्पत्तिः"
 
 ध्वजमहस्य विशेषणद्वारेण  
 सम्भवं दर्शयति **निहतासुरदानव** इत्यादिना ।
+
+> **पाठान्तरम् (व्या, पु. 020, 3)**: भ. र्धा च शुद्धम् ।
 </details>
 </details>
 

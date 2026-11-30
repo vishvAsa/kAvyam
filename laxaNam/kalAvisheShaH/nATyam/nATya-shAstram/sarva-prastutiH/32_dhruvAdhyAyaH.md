@@ -126,37 +126,13 @@ title = "३२ ध्रुवाध्यायः"
 
 अक्षराणि यथाकु़डयं तद्विद्याद्गुरुलाघवम् ॥
 
-..:
+… ।
 
-..:
+… ।
 
-..:
+… ।
 
-..: ।
-
-..:
-
-..:
-
-..:
-
-..: ।
-
-..:
-
-..:
-
-..:
-
-..: ।
-
-..:
-
-..:
-
-..:
-
-..: ।
+… ।
 
 शशिचूडामणिं विरचितशोभं वरदम् ।
 
@@ -1757,7 +1733,24 @@ title = "३२ ध्रुवाध्यायः"
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रावेशिकी तु प्रथमा द्वितीयाऽऽक्षेपिकी स्मृता ।  
+प्रावेशिकी तु प्रथमा द्वितीयाऽऽक्षेपिकी स्मृता ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+प्रावेशिकी तु प्रथमा द्वितीयाऽऽक्षेपिकी स्मृता ।
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+२६ ।।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 प्रासादिकी तृतीया च चतुर्थी चान्तरा ध्रुवा ।
 </details>
 
@@ -1765,15 +1758,27 @@ title = "३२ ध्रुवाध्यायः"
 
 <details><summary>मूलम्</summary>
 
-प्रावेशिकी तु प्रथमा द्वितीयाऽऽक्षेपिकी स्मृता ।  
 प्रासादिकी तृतीया च चतुर्थी [^p301_m_1]चान्तरा ध्रुवा ।
 
 [^p301_m_1]: **ब**. चोत्तरा
 </details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+निष्क्रामिकी च विज्ञेया पञ्चमी वृत्त-कर्मणि ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+निष्क्रामिकी च विज्ञेया पञ्चमी वृत्तकर्मणि[^p301_m_2] ।
+
+[^p301_m_2]: **ड**. ध्रुवा बुधैः
+</details>
 
 <details><summary>अभिनवगुप्तः</summary>
-
-२६ ।।
 
 ननु गान्धर्वमुखेन भागवद्गानमिह लक्षयितुमारब्धम् ।
 </details>
@@ -1781,41 +1786,31 @@ title = "३२ ध्रुवाध्यायः"
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निष्क्रामिकी च विज्ञेया पञ्चमी वृत्त-कर्मणि ।  
-आसाम् एव प्रवक्ष्यामि छन्दो वृत्त-समन्वितम् ।
+आसाम् एव प्रवक्ष्यामि छन्दो-वृत्त-समन्वितम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-निष्क्रामिकी च विज्ञेया पञ्चमी वृत्तकर्मणि[^p301_m_2] ।  
 [^p301_m_3]आसामेव प्रवक्ष्यामि छन्दोवृत्तसमन्वितम् ।
-
-[^p301_m_2]: **ड**. ध्रुवा बुधैः
 
 [^p301_m_3]: **ड**. एतासां चैव वक्ष्यामि छन्दोवृत्तिनिदर्शनम्
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - २७ गान्धर्वं यन्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गान्धर्वं यन् मया प्रोक्तं स्वरताल-पदात्मकम् ।  
-पदं तस्यं भवेद् वस्तु स्वरतालानुभावकम् ॥ २७ ॥
+गान्धर्वं यन् मया प्रोक्तं स्वरताल-पदात्मकम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-गान्धर्वं यन् मया प्रोक्तं[^p301_m_4] स्वरतालपदात्मकम् ।  
-[^p301_m_5]पदं तस्यं भवेद् वस्तु स्वरतालानुभावकम्[^p301_m_6] ।। २७ ।।
+गान्धर्वं यन् मया प्रोक्तं[^p301_m_4] स्वरतालपदात्मकम् ।
 
 [^p301_m_4]: **च**. स्मृतं पूर्वं ।
-
-[^p301_m_5]: **र**. यदेतस्य
-
-[^p301_m_6]: **र**. विभावितम् । **च**. अनुभावितम् ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -1855,31 +1850,30 @@ title = "३२ ध्रुवाध्यायः"
 तत्र हि स्वरतालौ प्रधानम् ।
 
 तौ चानाधारौ न शक्यौ प्रयोक्तुमित्याधारतया यदुपयोगि तदाह ।
-
-**स्वरतालानुभावकमि**ति ।।
-
-२७ ।।
-
-नन्वर्थावगतिरत्र प्रधानं गान इव ।
-
-अतश्चैतत् ।
-
-अक्षराणि गान्धर्वे पदानीति यावत् ।
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २७ पदं तस्यम्</summary>
 
-*
+पदं तस्यं भवेद् वस्तु स्वर-तालानुभावकम् ॥ २७ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-*[^p301_m_7]
+[^p301_m_5]पदं तस्यं भवेद् वस्तु स्वरतालानुभावकम्[^p301_m_6] ।। २७ ।।*[^p301_m_7]
+
+[^p301_m_5]: **र**. यदेतस्य
+
+[^p301_m_6]: **र**. विभावितम् । **च**. अनुभावितम् ।
 
 [^p301_m_7]: *(N) गान्धर्वं यन्मया प्रोक्तं स्वरताललयात्मकम् । यदेतस्य भवेद् वस्तु स्वरतालविभावितम् ।। (V. १४ N.)
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+**स्वरतालानुभावकमि**ति ।।
 </details>
 </details>
 
@@ -1911,6 +1905,14 @@ title = "३२ ध्रुवाध्यायः"
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
+
+२७ ।।
+
+नन्वर्थावगतिरत्र प्रधानं गान इव ।
+
+अतश्चैतत् ।
+
+अक्षराणि गान्धर्वे पदानीति यावत् ।
 
 **यत्  
 स्यादक्षरसम्बद्धमि**ति ।
@@ -2292,23 +2294,16 @@ For the purpose of the Dhruvā, it is to conform to a time-measure and is to be 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ३६ उष्णिग्अनुष्टुब्बृहतीपङ्क्तिश्चेतीह</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उष्णिग्-अनुष्टुब्बृहतीपङ्क्तिश्चेतीह जातयः ।  
-एताः प्रासादिकीनां ति त्र्यश्रा ज्ञेया यथाक्रमम् ॥ ३६ ॥
+उष्णिगनुष्टुब्बृहतीपङ्क्तिश्चेतीह जातयः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Manomohan Ghosh</summary>
-
-36\. But those (Padas) which are regularly composed in persuance of the [rule of] syllables in a metre, are called the Dhruvās. I shall next speak of their characteristics.
-</details>
-
 <details><summary>मूलम्</summary>
 
-उष्णिगनुष्टुब्बृहतीपङ्क्तिश्चेतीह जातयः ।[^p304_m_3b]  
-एताः प्रासादिकीनां ति त्र्यश्रा ज्ञेया यथाक्रमम् ।। ३६ ।।
+उष्णिगनुष्टुब्बृहतीपङ्क्तिश्चेतीह जातयः ।[^p304_m_3b]
 
 [^p304_m_3b]: N: श्चेति यथाक्रमम् । 3c. N:reads differently upto V. ३८ (G.O.S. Kavi)
 </details>
@@ -2319,16 +2314,16 @@ For the purpose of the Dhruvā, it is to conform to a time-measure and is to be 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३६ एताः</summary>
 
-3c
+एताः प्रासादिकीनां ति त्र्यश्रा ज्ञेया यथाक्रमम् ॥ ३६ ॥ 3c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-3c
+एताः प्रासादिकीनां ति त्र्यश्रा ज्ञेया यथाक्रमम् ।। ३६ ।।3c
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -2367,7 +2362,7 @@ For the purpose of the Dhruvā, it is to conform to a time-measure and is to be 
 
 <details><summary>Manomohan Ghosh</summary>
 
-37\. The three Tryasra classes [of metre] to be applied in the Sthitāpakṛṣṭā [Dhruvā] are the Atyukta, Madhyā, Pratiṣṭha and Gāyātrī.
+36\. But those (Padas) which are regularly composed in persuance of the [rule of] syllables in a metre, are called the Dhruvās. I shall next speak of their characteristics.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2395,6 +2390,11 @@ For the purpose of the Dhruvā, it is to conform to a time-measure and is to be 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Manomohan Ghosh</summary>
+
+37\. The three Tryasra classes [of metre] to be applied in the Sthitāpakṛṣṭā [Dhruvā] are the Atyukta, Madhyā, Pratiṣṭha and Gāyātrī.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रावेशिकीनां [^p305_m_1]जातीनामुद्धतानां निबोधत ।
@@ -2412,23 +2412,16 @@ For the purpose of the Dhruvā, it is to conform to a time-measure and is to be 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ३८ पङ्क्ति</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पङ्क्ति स्त्रिष्टुप् स जगती तथाऽतिजगती पुनः ।  
-शक्करी चेति निर्दिष्टा उद्धतानां तु जातयः ॥ ३८ ॥
+पङ्क्ति स्त्रिष्टुप् स जगती तथाऽतिजगती पुनः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Manomohan Ghosh</summary>
-
-38\. The Yugma class [of metres] to be applied in the Prāsadīkī Dhruvās are the Uṣṇik, Anuṣṭup, Bṛhatī and Paṅkti.
-</details>
-
 <details><summary>मूलम्</summary>
 
-पङ्क्ति स्त्रिष्टुप् सजगती तथाऽतिजगती पुनः ।  
-शक्करी चेति निर्दिष्टा उद्धतानां तु जातयः ।। ३८ ।।
+पङ्क्ति स्त्रिष्टुप् सजगती तथाऽतिजगती पुनः ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -2437,16 +2430,16 @@ For the purpose of the Dhruvā, it is to conform to a time-measure and is to be 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३८ शक्करी चेति</summary>
 
-1a
+शक्करी चेति निर्दिष्टा उद्धतानां तु जातयः ॥ ३८ ॥ 1a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-1a
+शक्करी चेति निर्दिष्टा उद्धतानां तु जातयः ।। ३८ ।। 1a
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -2465,7 +2458,7 @@ For the purpose of the Dhruvā, it is to conform to a time-measure and is to be 
 
 <details><summary>Manomohan Ghosh</summary>
 
-39-40. The classes [of metre] known to be in use in the Dhruvās of speed, are the Anuṣṭup, Bṛhatī, Jagatī, Drutā, Capalā, Udgatā and Dhṛti.
+38\. The Yugma class [of metres] to be applied in the Prāsadīkī Dhruvās are the Uṣṇik, Anuṣṭup, Bṛhatī and Paṅkti.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2486,6 +2479,11 @@ For the purpose of the Dhruvā, it is to conform to a time-measure and is to be 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+39-40. The classes [of metre] known to be in use in the Dhruvās of speed, are the Anuṣṭup, Bṛhatī, Jagatī, Drutā, Capalā, Udgatā and Dhṛti.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3059,11 +3057,6 @@ madam dahati*.[^mg32_16_16]
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Manomohan Ghosh</summary>
-
-54\. This (Rajanī) is also known as Madhya. These [Dhruvās] are all of the Vṛtta (syllabic) class. I shall now speak of the characteristics [of the Dhruvā of] the Pratiṣṭhā and the Supratiṣṭhā classes.
-</details>
-
 <details><summary>मूलम्</summary>
 
 यथा ।  
@@ -3077,38 +3070,34 @@ madam dahati*.[^mg32_16_16]
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ५५ एता नृत्ते</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एता नृत्ते च गीते च ज्ञेया वै गीत-जातयः ।  
-प्रतिष्ठासु प्रतिष्ठाभ्यां भूयो वक्ष्यामि लक्षणम् ॥ ५५ ॥
+एता नृत्ते च गीते च ज्ञेया वै गीत-जातयः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Manomohan Ghosh</summary>
 
-55\. Pratiṣṭhā—The metre which has in its feet of four syllables the second long, is Pratiṣṭhā.
-
-Supratiṣṭhā—When the two more (i.e. the 3rd and the 4th syllables) are short it (Pratiṣṭhā) becomes Supratiṣṭhā.
+54\. This (Rajanī) is also known as Madhya. These [Dhruvās] are all of the Vṛtta (syllabic) class. I shall now speak of the characteristics [of the Dhruvā of] the Pratiṣṭhā and the Supratiṣṭhā classes.
 </details>
 
 <details><summary>मूलम्</summary>
 
-एता नृत्ते च गीते च ज्ञेया वै गीतजातयः ।  
-प्रतिष्ठासुप्रतिष्ठाभ्यां भूयो वक्ष्यामि लक्षणम् ।। ५५ ।।
+एता नृत्ते च गीते च ज्ञेया वै गीतजातयः ।
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५५ प्रतिष्ठासु</summary>
 
-*
+प्रतिष्ठासु प्रतिष्ठाभ्यां भूयो वक्ष्यामि लक्षणम् ॥ ५५ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-*[^p308_m_5]
+प्रतिष्ठासुप्रतिष्ठाभ्यां भूयो वक्ष्यामि लक्षणम् ।। ५५ ।।*[^p308_m_5]
 
 [^p308_m_5]: This is V. 44 (N) reas as-- जात्यन्ता मध्यमा ज्ञेया गता विवृत्तजातयः । प्रतिष्ठा सुप्रतिष्ठा वा......लक्षणम् ।।
 </details>
@@ -3124,11 +3113,9 @@ Supratiṣṭhā—When the two more (i.e. the 3rd and the 4th syllables) are sh
 
 <details><summary>Manomohan Ghosh</summary>
 
-56\. Ex. (See text.)[^mg32_17_17]
+55\. Pratiṣṭhā—The metre which has in its feet of four syllables the second long, is Pratiṣṭhā.
 
-[^mg32_17_17]: Examples from here are in the Prakrit For avoiding prolixity they are not given here.
-
-*Tr*. Drying up the limbs the wind blows carrying the [scent of] flowers.
+Supratiṣṭhā—When the two more (i.e. the 3rd and the 4th syllables) are short it (Pratiṣṭhā) becomes Supratiṣṭhā.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3143,36 +3130,25 @@ Supratiṣṭhā—When the two more (i.e. the 3rd and the 4th syllables) are sh
 <details open><summary>विश्वास-प्रस्तुतिः - ५७ प्रतिष्ठा यथा</summary>
 
 प्रतिष्ठा यथा ।  
-सोसअन्तो अङ्गआइं वादि वादो पुप्फवाही ॥ ५७ ॥
+सोसअन्तो अङ्गआइं वादि वादो पुप्फवाही ॥ ५७ ॥ 1a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Manomohan Ghosh</summary>
 
-57\. Ex. (See text.)[^mg32_18_18]
+56\. Ex. (See text.)[^mg32_17_17]
 
-[^mg32_18_18]: The passage is corrupt.
+[^mg32_17_17]: Examples from here are in the Prakrit For avoiding prolixity they are not given here.
+
+*Tr*. Drying up the limbs the wind blows carrying the [scent of] flowers.
 </details>
 
 <details><summary>मूलम्</summary>
 
 प्रतिष्ठा यथा ।  
   
-सोसअन्तो अङ्गआइं वादि वादो पुप्फवाही ।। ५७ ।।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-1a
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-1a
+सोसअन्तो अङ्गआइं वादि वादो पुप्फवाही ।। ५७ ।।1a
 </details>
 </details>
 
@@ -3206,11 +3182,9 @@ Supratiṣṭhā—When the two more (i.e. the 3rd and the 4th syllables) are sh
 
 <details><summary>Manomohan Ghosh</summary>
 
-58-59. Bhramarī—The metre which has in its feet of four syllables the first two short and the next two long, is Bhramarī.
+57\. Ex. (See text.)[^mg32_18_18]
 
-Ex. (See text.)
-
-*Tr*. When the forest region is in bloom, the [solitary] elephant feels distressed.
+[^mg32_18_18]: The passage is corrupt.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3228,15 +3202,24 @@ Ex. (See text.)
 <details open><summary>विश्वास-प्रस्तुतिः - ५९ लघुनी प्राग्</summary>
 
 [ईदृशक उत्सुकितार्चति मां हंस-वधूः ।]  
-लघुनी प्राग् गुरुणी द्वे यदि पादे भ्रमरी (मत्तालिः) ॥ ५९ ॥
+लघुनी प्राग् गुरुणी द्वे यदि पादे भ्रमरी (मत्तालिः) ॥ ५९ ॥ 2a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Manomohan Ghosh</summary>
+
+58-59. Bhramarī—The metre which has in its feet of four syllables the first two short and the next two long, is Bhramarī.
+
+Ex. (See text.)
+
+*Tr*. When the forest region is in bloom, the [solitary] elephant feels distressed.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [ईदृशक उत्सुकितार्चति मां हंसवधूः ।]  
-[^p309_m_4]लघुनी प्राग् गुरुणी द्वे यदि पादे भ्रमरी (मत्तालिः)[^p309_m_5] ।। ५९ ।।
+[^p309_m_4]लघुनी प्राग् गुरुणी द्वे यदि पादे भ्रमरी (मत्तालिः)[^p309_m_5] ।। ५९ ।।2a
 
 [^p309_m_4]: र. N आद्यमिह सान्ततमं यत्र गुरुः सा ललिता । यथा एइसरे ऊसइअ खिण्ण इसा हंसवहू (ईदृशके उत्सुकिता खिन्नैषा हंसवधूः ।
 
@@ -3246,19 +3229,6 @@ Ex. (See text.)
 <details><summary>अभिनवगुप्तः</summary>
 
 **हंसवहू** ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-2a
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-2a
 </details>
 </details>
 
@@ -3289,11 +3259,6 @@ TV. The forest region being struck with frost, the elephant is in (lit. has come
 
 [^p309_m_7]: N: (V. ४७ cd.): अइ मन्यो वणहत्थी परिखिण्णा ।
 </details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-**वणहत्थी** ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3312,6 +3277,11 @@ TV. The forest region being struck with frost, the elephant is in (lit. has come
 [^p309_m_8]: Kavi -- खण्डे
 
 [^p309_m_9]: **ड**--लघुः गुरुः सदा पदे भवेन्तु या जया हि सा;
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+**वणहत्थी** ।
 </details>
 </details>
 
@@ -3452,23 +3422,9 @@ TV. Here appear the clouds which are roaring, pouring water and covering the wor
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६६ विद्युद्भ्रान्ता</summary>
 
-विद्युद्भ्रान्ता यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-[^p310_m_10]विद्युद्भ्रान्ता यथा--
-
-[^p310_m_10]: Not read by Kavi
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ६६ मेहा गज्जन्ता</summary>
-
+विद्युद्भ्रान्ता यथा--  
 मेहा (एदे)गज्जन्ता लोअं(यं)छादन्तो(ता)  
 तोयं मुचंन्ता संपत्ता मेहा ॥ ६६ ॥
 </details>
@@ -3486,8 +3442,12 @@ TV. On seeing the sky overcast with clouds, the wife of a person travelling abro
 
 <details><summary>मूलम्</summary>
 
+[^p310_m_10]विद्युद्भ्रान्ता यथा--  
+  
 मेहा[^p310_m_11] (एदे)गज्जन्ता लोअं(यं)[^p310_m_12]छादन्तो(ता)[^p310_m_13]  
 तोयं मुचंन्ता संपत्ता मेहा ।। ६६ ।।[^p310_m_14]
+
+[^p310_m_10]: Not read by Kavi
 
 [^p310_m_11]: Kavi -- मेहा
 
@@ -3709,19 +3669,7 @@ Ex. (See text.)
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-6शिखा यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-6शिखा यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
+6शिखा यथा--  
 वळाहए हिं पगज्जिदेहिं णहं समंता परुण्ण अंव(व्व) (?परुण्णअंव)  
 [बलाहकैः प्रगर्जितैर् नभः समन्तात् पूर्णम् एव ।]
 </details>
@@ -3730,6 +3678,8 @@ Ex. (See text.)
 
 <details><summary>मूलम्</summary>
 
+6शिखा यथा--  
+  
 वळाहएहिं पगज्जिदेहिं णहं समंता परुण्ण अंव(व्व) (?परुण्णअंव)[^p311_m_7]  
 [बलाहकैः प्रगर्जितैर्नभः समन्तात् पूर्णमेव ।]
 
@@ -4880,9 +4830,11 @@ Ex. (See text.)
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १०६ कामिनी यथा</summary>
 
-कामिनी यथा--
+कामिनी यथा--  
+आद्यम् अन्तपञ्चमे स्यात् तृतीयम् एव च ।  
+पादतो गुरूणि वै यस्य(स्याः) सा शिखा तु वा ॥ १०६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -4898,24 +4850,12 @@ Ex. (See text.)
 
 <details><summary>मूलम्</summary>
 
-कामिनी यथा[^p316_m_9]--
-
-[^p316_m_9]: not read by Kavi
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १०६ आद्यम्</summary>
-
-आद्यम् अन्त-पञ्चमे स्यात् तृतीयम् एव च ।  
-पादतो गुरूणि वै यस्य(स्याः) सा शिखा तु वा ॥ १०६ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
+कामिनी यथा[^p316_m_9]--  
+  
 आद्यमन्तपञ्चमे स्यात् तृतीयमेव च ।  
 पादतो गुरूणि वै यस्य(स्याः) सा शिखा तु वा ।। १०६ ।।
+
+[^p316_m_9]: not read by Kavi
 </details>
 </details>
 
@@ -5089,7 +5029,7 @@ Ex. (See text.)
 
 भोगवती  यथा ।  
 चक्कम(ना)मवहू का(क)न्तसहाइणिआ ।  
-णिम्मलअ(य)म्मि जले हिंडदि संगदिआ ॥ १११ ॥
+णिम्मलअ(य)म्मि जले हिंडदि संगदिआ ॥ १११ ॥ 11a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -5098,7 +5038,7 @@ Ex. (See text.)
 
 भोगवती [^p317_m_7] यथा ।  
 चक्कम(ना)[^p317_m_8]मवहू का(क)[^p317_m_9]न्तसहाइणिआ ।  
-णिम्मलअ(य)म्मि[^p317_m_10] जले[^p317_m_11] हिंडदि संगदिआ ।। १११ ।।
+णिम्मलअ(य)म्मि[^p317_m_10] जले[^p317_m_11] हिंडदि संगदिआ ।। १११ ।।11a
 
 [^p317_m_7]: भोगवती -- not read by Kavi;
 
@@ -5124,19 +5064,6 @@ Ex. (See text.)
 भजगी **चञ्चलगतिरमलाम्बु** सनलगगणा ।।
 
 **चक्कसणामवहू** ।।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-11a
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-11a
 </details>
 </details>
 
@@ -5213,23 +5140,11 @@ Ex. (See text.)
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-17b
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-17b
-</details>
-</details>
-
 <pb n="318"/>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
+17b  
 [एष प्रिय-कलता रम्याभरणयुता  
 काले मद-जनने जाता कुसुमवती ॥]
 </details>
@@ -5238,6 +5153,7 @@ Ex. (See text.)
 
 <details><summary>मूलम्</summary>
 
+17b  
 [एष प्रियकलता रम्याभरणयुता[^p318_m_1]  
 काले मदजनने जाता कुसुमवती ।।]
 
@@ -5644,42 +5560,29 @@ Ex. (See text.)
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १२२ द्वितीयं च</summary>
-
-द्वितीयं च चतुर्थं च अन्त्योपान्त्ये तथैव च ।  
-यत्र पादे तु दीर्घाणि उष्णिक् सा तु विलम्बिता ॥ १२२ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-122-123. Dīptā—A metre which in its feet of seven syllables has the first the fifth short and the rest long, is Dīptā.
-
-Ex. (See text.)
-
-*Tr*. In the winter the wind carrying the fragrance of flowers, blows exciting love and creating terror in me.[^mg32_23_23]
-
-[^mg32_23_23]: These are the words of a separated lover.
-</details>
-
-<details><summary>मूलम्</summary>
-
-द्वितीयं च चतुर्थं च अन्त्योपान्त्ये तथैव च ।  
-यत्र पादे तु दीर्घाणि उष्णिक् सा तु विलम्बिता ।। १२२ ।।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-2a
+द्वितीयं च चतुर्थं च अन्त्योपान्त्ये तथैव च ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-2a
+द्वितीयं च चतुर्थं च अन्त्योपान्त्ये तथैव च ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १२२ यत्र पादे</summary>
+
+यत्र पादे तु दीर्घाणि उष्णिक् सा तु विलम्बिता ॥ १२२ ॥ 2a
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यत्र पादे तु दीर्घाणि उष्णिक् सा तु विलम्बिता ।। १२२ ।।2a
 </details>
 </details>
 
@@ -5687,7 +5590,7 @@ Ex. (See text.)
 
 विलम्बिता यथा ।  
 गइंद-तो अ(य)खोआ(हा) पटी(डी)परत्थ-हंसा ।  
-भमन्त-चक्कवाआ नदी गआ समुद्दं ॥ १२३ ॥
+भमन्त-चक्कवाआ नदी गआ समुद्दं ॥ १२३ ॥ 7a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -5697,7 +5600,7 @@ Ex. (See text.)
 विलम्बिता[^p320_m_3] यथा ।  
   
 गइंद-तो अ(य)[^p320_m_4]खोआ(हा)[^p320_m_5] पटी(डी)[^p320_m_6]परत्थहंसा ।  
-भमन्तचक्कवाआ नदी गआ समुद्दं[^p320_m_7] ।। १२३ ।।
+भमन्तचक्कवाआ नदी गआ समुद्दं[^p320_m_7] ।। १२३ ।।7a
 
 [^p320_m_3]: Not read by Kavi.
 
@@ -5708,19 +5611,6 @@ Ex. (See text.)
 [^p320_m_6]: (डी) not read by Kavi.
 
 [^p320_m_7]: Kavi - द्दम् 7a. (N) गइंद पाततोया परित्तरा अहंसा । भमन्ते चक्कवाआ नदी गआ समुद्दम् । -(N. ७४ cd.)
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-7a
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-7a
 </details>
 </details>
 
@@ -5749,37 +5639,15 @@ Ex. (See text.)
 <details open><summary>विश्वास-प्रस्तुतिः - १२४ प्रथमं यत्र</summary>
 
 प्रथमं यत्र पादे लघुनी पञ्चमं च ।  
-कथिता सा तु दीप्ता सततं चेद(य)मुष्णिक् ॥ १२४ ॥
+कथिता सा तु दीप्ता सततं चेद(य)मुष्णिक् ॥ १२४ ॥ 8a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-124-125. Vilambitā—The metre which has in its feet of seven syllables the second, the fourth and the last two long, is Vilambitā.
-
-Ex. (See text.)
-
-*Tr*. The drying-up and [almost] waterless rivers from which birds have been scattered and the *cakrkvākas* are going away, do not shine.
-</details>
 
 <details><summary>मूलम्</summary>
 
 प्रथमं यत्र पादे लघुनी पञ्चमं च ।  
-कथिता सा तु दीप्ता सततं चेद(य)मुष्णिक् ।। १२४ ।।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-8a
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-8a
+कथिता सा तु दीप्ता सततं चेद(य)मुष्णिक् ।। १२४ ।।8a
 </details>
 </details>
 
@@ -5787,7 +5655,7 @@ Ex. (See text.)
 
 दीप्ता यथा ।  
 पवनो(णो) पुप्फहारी(वाही) अइसीदो समन्ता ।  
-सिसिरे वादि काले मम सोअं(सोगं ?) जणंतो ॥ १२५ ॥
+सिसिरे वादि काले मम सोअं(सोगं ?) जणंतो ॥ १२५ ॥ 10a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -5797,7 +5665,7 @@ Ex. (See text.)
 दीप्ता[^p320_m_9] यथा ।  
   
 पवनो(णो) पुप्फहारी(वाही) अइसीदो समन्ता ।  
-सिसिरे वादि काले मम सोअं(सोगं ?)[^p320_m_10] जणंतो ।। १२५ ।।
+सिसिरे वादि काले मम सोअं(सोगं ?)[^p320_m_10] जणंतो ।। १२५ ।।10a
 
 [^p320_m_9]: दीप्ता - not read by Kavi;
 
@@ -5812,24 +5680,22 @@ Ex. (See text.)
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-10a
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-10a
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
 [पवनः पुष्फवाही अतिशीतः समन्तात् ॥  
 शिशिरे वाति काले सम शोकं जनयन् ॥]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+122-123. Dīptā—A metre which in its feet of seven syllables has the first the fifth short and the rest long, is Dīptā.
+
+Ex. (See text.)
+
+*Tr*. In the winter the wind carrying the fragrance of flowers, blows exciting love and creating terror in me.[^mg32_23_23]
+
+[^mg32_23_23]: These are the words of a separated lover.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5850,11 +5716,11 @@ Ex. (See text.)
 
 <details><summary>Manomohan Ghosh</summary>
 
-126-127. Cañcalagati—The metre which has in its feet of seven syllables the first, the fifth and the last one long, is Cañcalagati.
+124-125. Vilambitā—The metre which has in its feet of seven syllables the second, the fourth and the last two long, is Vilambitā.
 
 Ex. (See text.)
 
-*Tr*. The full moon free from the stain of clouds and coming out of white clouds, shines in the courtyard of the sky.
+*Tr*. The drying-up and [almost] waterless rivers from which birds have been scattered and the *cakrkvākas* are going away, do not shine.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5872,6 +5738,15 @@ Ex. (See text.)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+126-127. Cañcalagati—The metre which has in its feet of seven syllables the first, the fifth and the last one long, is Cañcalagati.
+
+Ex. (See text.)
+
+*Tr*. The full moon free from the stain of clouds and coming out of white clouds, shines in the courtyard of the sky.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6171,7 +6046,7 @@ Ex. (See text.)
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 [बहु-कुसुमशोभिते कमल-वनषण्डे(खण्डे) ।  
-सह-चर-सहायिनी परिसरति हंसिका ॥]
+सहचर-सहायिनी परिसरति हंसिका ॥]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -6792,26 +6667,37 @@ Ex. (See text.)
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १५१ एसो पमत्तग</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एसो पमत्त-ग अ-दूमिदाणणो दीणो पफुल्ल-वणवाद-चालिदो  ।  
-वा(प) साभिबद्धचलणो गआणुगो रम्मं(म्मे)वणं(णे) गअवरो  
-पलाय(अ)दि ॥ १५१ ॥
+एसो पमत्त-ग अ-दूमिदाणणो दीणो पफुल्ल-वणवाद-चालिदो  ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-एसो पमत्त-ग अ-दूमिदाणणो दीणो पफुल्ल[^p324_m_8]-वण[^p324_m_9]वाद-चालिदो [^p324_m_10] ।  
-वा(प) [^p324_m_11]साभिबद्धचल[^p324_m_12]णो गआणुगो रम्मं(म्मे)वणं(णे) गअवरो  
-पलाय(अ)दि ।। १५१ ।।
+एसो पमत्त-ग अ-दूमिदाणणो दीणो पफुल्ल[^p324_m_8]-वण[^p324_m_9]वाद-चालिदो [^p324_m_10] ।
 
 [^p324_m_8]: Kavi- ळळ
 
 [^p324_m_9]: Kavi - न
 
 [^p324_m_10]: Kavi - वचा (दचा) ळिदी-
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १५१ वा साभिबद्धचलणो</summary>
+
+वा(प) साभिबद्धचलणो गआणुगो रम्मं(म्मे)वणं(णे) गअवरो  
+पलाय(अ)दि ॥ १५१ ॥ 12a
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+वा(प) [^p324_m_11]साभिबद्धचल[^p324_m_12]णो गआणुगो रम्मं(म्मे)वणं(णे) गअवरो  
+पलाय(अ)दि ।। १५१ ।।12a
 
 [^p324_m_11]: (पा) not read by Kavi
 
@@ -6821,26 +6707,6 @@ Ex. (See text.)
 <details><summary>अभिनवगुप्तः</summary>
 
 रम्मे वणे गअवरो पलाअदी ।।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-12a
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-12a
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-१४८-१५९ ।।
-
-एतदुपसंहरति ।
 </details>
 </details>
 
@@ -6858,6 +6724,13 @@ Ex. (See text.)
 पाशाभिबद्धचरणो गजानुगो रम्ये वने गजवरो[^p324_m_13] पलायते ।। ]
 
 [^p324_m_13]: Kavi - रः
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+१४८-१५९ ।।
+
+एतदुपसंहरति ।
 </details>
 </details>
 
@@ -7375,7 +7248,7 @@ Ex. (See text.)
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एसो मेहो ना (णा)णद्दंतो धूमणिहो  
-विज्जुज्जुत्तो धाराए हिं भूमिदलं ।
+विज्जुज्जुत्तो धाराए हिं भूमिदलं । 3a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -7383,30 +7256,11 @@ Ex. (See text.)
 <details><summary>मूलम्</summary>
 
 एसो मेहो ना (णा)[^p328_m_2]णद्दंतो धूमणिहो  
-विज्जुज्जुत्तो धाराएहिं भूमिदलं[^p328_m_3] ।
+विज्जुज्जुत्तो धाराएहिं भूमिदलं[^p328_m_3] ।3a
 
 [^p328_m_2]: Kavi - (ना)
 
 [^p328_m_3]: Kavi - लम् 3a N. अष्टवादौ यथा स्यान्तं स्यान्नवमं । दीर्घपादे सा विक्रान्ता वै जगती ।। (V. ९८ ab. N)
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-3a
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-3a
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-भमसभसाः **सुकुमारा** त्रिभतनगा-  
-**विझूद्वण्णो पीणाअन्तो णादिगओ** ।
 </details>
 </details>
 
@@ -7429,6 +7283,12 @@ Ex. (See text.)
 संच्छादन्तो लोआलोअं आवदिदो ।। १६२ ।।
 
 [^p328_m_4]: Kavi reads the second half differently as follows- जावा (?ला)बद्धो भीमुव्विग्गो (? भीमविग्गहो) हत्थिणिहो विण्णाकआविज्झो (विदझूद्रण्णो)पीणाअन्तो णादिगओ ।। १६२ ।। [जालाबद्धो भीमविग्रहो हस्तिनिभो, विद्युद्वर्णः पीनान्तो नातिगतः (?)]
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+भमसभसाः **सुकुमारा** त्रिभतनगा-  
+**विझूद्वण्णो पीणाअन्तो णादिगओ** ।
 </details>
 </details>
 
@@ -7528,7 +7388,7 @@ Ex. (See text.)
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पञ्च त्वादै(दौ)यत्र हि गुर्व्-अष्टमनवमम् ।  
-अन्त्यं दीर्घं सा खलु नाम्ना विमल-गतिः ॥
+अन्त्यं दीर्घं सा खलु नाम्ना विमल-गतिः ॥ १६४a ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -7536,20 +7396,7 @@ Ex. (See text.)
 <details><summary>मूलम्</summary>
 
 पञ्च त्वादै(दौ)यत्र हि गुर्वष्टमनवमम् ।  
-अन्त्यं दीर्घं सा खलु नाम्ना विमलगतिः ।।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-१६४a ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-१६४a ।।
+अन्त्यं दीर्घं सा खलु नाम्ना विमलगतिः ।। १६४a ।।
 </details>
 </details>
 
@@ -7571,7 +7418,7 @@ Ex. (See text.)
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एसो अंसं(?अस्सिं)12 अंसुसहस् सो पवण-सखो ।  
-जालालोलो धूम-समिद्धो भमदि वणे ॥
+जालालोलो धूम-समिद्धो भमदि वणे ॥ १६४b ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -7579,24 +7426,11 @@ Ex. (See text.)
 <details><summary>मूलम्</summary>
 
 एसो अंसं(?अस्सिं)12 अंसुसहस्सो पवणसखो ।  
-जालालोलो[^p328_m_13] धूमसमिद्धो भमदि[^p328_m_14] वणे ।।
+जालालोलो[^p328_m_13] धूमसमिद्धो भमदि[^p328_m_14] वणे ।। १६४b ।।
 
 [^p328_m_13]: Kavi- ळाळोळो (N) जालालोलो
 
 [^p328_m_14]: N- दहति वणे.
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-१६४b ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-१६४b ।।
 </details>
 </details>
 
@@ -7699,7 +7533,7 @@ Ex. (See text.)
 <details open><summary>विश्वास-प्रस्तुतिः - १६६ रेणुसमूहम्</summary>
 
 रेणुसमूहं उद्धुय माणो रुणक-विलो  
-वायदि वादो चण्ड-पवाही गगण-दले ॥ १६६ ॥
+वायदि वादो चण्ड-पवाही गगण-दले ॥ १६६ ॥ 7a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -7707,26 +7541,13 @@ Ex. (See text.)
 <details><summary>मूलम्</summary>
 
 रेणुसमूहं उद्धुय [^p329_m_5]माणो रुणकविलो  
-वाय[^p329_m_6]दि वादो चण्डपवाही गगणदले[^p329_m_7] ।। १६६ ।।
+वाय[^p329_m_6]दि वादो चण्डपवाही गगणदले[^p329_m_7] ।। १६६ ।।7a
 
 [^p329_m_5]: Kavi -दधुर॰
 
 [^p329_m_6]: Kavi - वाअदि
 
 [^p329_m_7]: Kavi -ळे 7a(N). Kavi- पादवसंडं कम्पअमाणो महणिणदो । वियदि वादी चण्डपवाही रुसिद इव ।। (V. १०१ cd. N.)
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-7a
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-7a
 </details>
 </details>
 
@@ -8208,7 +8029,7 @@ Ex. (See text.)
 <details open><summary>विश्वास-प्रस्तुतिः - १७६ पादे</summary>
 
 पादे पञ्चममन्त्ये(न्त्यं) च दीर्धं द्वादशम् एव च ।  
-यदा ऽतिधृत्यां सा ज्ञेया चपला मुख-सहिता ॥ १७६ ॥
+यदा ऽतिधृत्यां सा ज्ञेया चपला मुख-सहिता ॥ १७६ ॥ 9a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -8216,22 +8037,9 @@ Ex. (See text.)
 <details><summary>मूलम्</summary>
 
 पादे पञ्चममन्त्ये(न्त्यं) च दीर्धं द्वादशमेव च ।  
-यदाऽतिधृत्यां सा ज्ञेया चपला मुखसहिता ।। १७६ ।।
+यदाऽतिधृत्यां सा ज्ञेया चपला मुखसहिता ।। १७६ ।।9a
 
 > **पाठान्तरम् (पु. 331, 108)**: N) 10.मुख॰ not read by Kavi
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-9a
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-9a
 </details>
 </details>
 
@@ -8540,6 +8348,8 @@ Ex. (See text.)
 <details><summary>अभिनवगुप्तः</summary>
 
 १८१ ।।
+
+पूर्वं बृहत्याद्यान्यतिजगत्यन्तानि च्छन्दांसि त्रिविधाऽवकृष्टात्मध्रुवांसङ्ग्रहे दर्शितानि ।
 </details>
 </details>
 
@@ -8558,29 +8368,11 @@ Ex. (See text.)
 
 [^p333_m_3]: This example is found neither in g. nor in u.
 </details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-पूर्वं बृहत्याद्यान्यतिजगत्यन्तानि च्छन्दांसि त्रिविधाऽवकृष्टात्मध्रुवांसङ्ग्रहे दर्शितानि ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आपूरयन्तो पटुतर(?
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-आपूरयन्तो पटुतर(?
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-पडुय(द)२-5सन्ना(ण्णा)दो  
+आपूरयन्तो पटुतर(?पडुय(द)२-5सन्ना(ण्णा)दो  
 तोयापुण्णे(ण्णो)गगन(ण)तले (दले) आभादि ॥
 </details>
 
@@ -8588,7 +8380,7 @@ Ex. (See text.)
 
 <details><summary>मूलम्</summary>
 
-पडुय(द)२-5सन्ना(ण्णा)[^p333_m_6]दो  
+आपूरयन्तो पटुतर(?पडुय(द)२-5सन्ना(ण्णा)[^p333_m_6]दो  
 तोयापुण्णे(ण्णो)[^p333_m_7]गगन(ण)[^p333_m_8]तले (दले)[^p333_m_9] आभादि ।।
 
 [^p333_m_6]: (----) Not read by Kavi;
@@ -8604,6 +8396,14 @@ Ex. (See text.)
 
 अधुना तु  
 द्रुतध्रुवादिविषयाणि तानि **दर्श्यन्ते** ।
+
+> **पाठान्तरम् (व्या, पु. 331, 11)**: (----) not read by Kavi
+
+> **पाठान्तरम् (व्या, पु. 331, 12)**: (----) not read by Kavi
+
+> **पाठान्तरम् (व्या, पु. 331, 13)**: (जु) not read by Kavi
+
+> **पाठान्तरम् (व्या, पु. 331, 14)**: पश्य-not read by Kavi 15.Kavi-आयतगगनतले
 </details>
 </details>
 
@@ -8658,14 +8458,6 @@ Ex. (See text.)
 <details><summary>अभिनवगुप्तः</summary>
 
 **आद्ये** इति ।
-
-> **पाठान्तरम् (व्या, पु. 331, 11)**: (----) not read by Kavi
-
-> **पाठान्तरम् (व्या, पु. 331, 12)**: (----) not read by Kavi
-
-> **पाठान्तरम् (व्या, पु. 331, 13)**: (जु) not read by Kavi
-
-> **पाठान्तरम् (व्या, पु. 331, 14)**: पश्य-not read by Kavi 15.Kavi-आयतगगनतले
 </details>
 </details>
 
@@ -12869,22 +12661,8 @@ Ex. (See text.)
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मत्ताक्रीडा (विद्युन्माला) यथा-
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-मत्ताक्रीडा (विद्युन्माला)[^p355_m_1] यथा-
-
-[^p355_m_1]: ( ) Not read by Kavi.
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-एसो मेहो सेलाभोगो(ओ) असणिमुरज-पटु(डु)पट(ड)ह [ख]सम(द)रओ  
+मत्ताक्रीडा (विद्युन्माला) यथा-  
+एसो मेहो सेला-भोगो(ओ) असणिमुरज-पटु(डु)पट(ड)ह [ख]सम(द)रओ  
 णाणाविज्जुज्जो आलोओ घणपडळ निचयजकळधर-सम(रम)णुगदो ।
 </details>
 
@@ -12892,8 +12670,12 @@ Ex. (See text.)
 
 <details><summary>मूलम्</summary>
 
+मत्ताक्रीडा (विद्युन्माला)[^p355_m_1] यथा-  
+  
 एसो मेहो सेलाभोगो(ओ) असणिमुरजपटु(डु)पट(ड)ह [ख][^p355_m_2]सम(द)रओ  
 णाणाविज्जुज्जो आलोओ घणपडळ निचयजकळधरसम(रम)णुगदो ।
+
+[^p355_m_1]: ( ) Not read by Kavi.
 
 [^p355_m_2]: ( ) Not read by Kavi.
 </details>
@@ -13961,6 +13743,11 @@ Ex. (See text)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Manomohan Ghosh</summary>
+
+287\. *Gaṇas* if they consist of long syllable should be in the Caturasra Dhruvā not less than five and more than nine, if they are all short. Or they may consist of not less than eight and more than thirteen.
+</details>
+
 <details><summary>मूलम्</summary>
 
 *दिंअहंसा वसन्ते सळिळासए  
@@ -13980,7 +13767,7 @@ Ex. (See text)
 
 <details><summary>Manomohan Ghosh</summary>
 
-287\. *Gaṇas* if they consist of long syllable should be in the Caturasra Dhruvā not less than five and more than nine, if they are all short. Or they may consist of not less than eight and more than thirteen.
+288\. These are the *gaṇas* to be known by the expert in Dhruvās. I shall now speak of the distribution of *gaṇas* and *mātrās* in the Drutā Dhruvās.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -14000,7 +13787,7 @@ Ex. (See text)
 
 <details><summary>Manomohan Ghosh</summary>
 
-288\. These are the *gaṇas* to be known by the expert in Dhruvās. I shall now speak of the distribution of *gaṇas* and *mātrās* in the Drutā Dhruvās.
+289\. The Sannipāta of the Drutā Dhruvās is to consist of six *gaṇas* and a half, and these are to be made up of twenty-two *mātrās* in long and short syllables.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -14025,7 +13812,7 @@ Ex. (See text)
 
 <details><summary>Manomohan Ghosh</summary>
 
-289\. The Sannipāta of the Drutā Dhruvās is to consist of six *gaṇas* and a half, and these are to be made up of twenty-two *mātrās* in long and short syllables.
+290\. In the Śīrṣakas these should be rules regarding their pādas, and they are to be made up of different metres.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -14065,7 +13852,7 @@ Ex. (See text)
 
 <details><summary>Manomohan Ghosh</summary>
 
-290\. In the Śīrṣakas these should be rules regarding their pādas, and they are to be made up of different metres.
+291\. In them there should be *gaṇas* beginning with long syllables or with short syllables or having all short syllables, and they will vary from the precious metre (?).
 </details>
 
 <details><summary>मूलम्</summary>
@@ -14084,6 +13871,11 @@ Ex. (See text)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+292\. The Śīrṣaka will have pādas consisting of seven *gaṇas* and a half, and they will include their mātrās in pādas of even or odd number of syllables.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -14104,7 +13896,7 @@ Ex. (See text)
 <details open><summary>विश्वास-प्रस्तुतिः - २९० एतास्तु जातयः</summary>
 
 एतास्तु जातयः प्रोक्ता नर्कुटानां समासतः ।  
-पुनश् च(स्तु) खञ्जकानां च सम्प्रवक्ष्यामि लक्षणम् ॥ २९० ॥
+पुनश् च(स्तु) खञ्जकानां च सम्प्रवक्ष्यामि लक्षणम् ॥ २९० ॥*Abhinavabharatī* will follow just below are verse No. 290
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -14112,7 +13904,12 @@ Ex. (See text)
 <details><summary>मूलम्</summary>
 
 एतास्तु जातयः प्रोक्ता नर्कुटानां समासतः ।  
-पुनश्च(स्तु) खञ्जकानां च सम्प्रवक्ष्यामि लक्षणम् ।। २९० ।।[^p361_m_star]
+पुनश्च(स्तु) खञ्जकानां च सम्प्रवक्ष्यामि लक्षणम् ।। २९० ।।[^p361_m_star]  
+  
+  
+  
+  
+*Abhinavabharatī* will follow just below are verse No. 290
 
 [^p361_m_star]: Note :-- First six lines of the text of Kavi's ed. (P.355) were inadvertently repeated and reprinted here. They must be dropped altogether from this page. The next two lines which are nothing but Sanskrit chāyā of the Prakrit verse 'diahaṁsā'...etc. are transferred to the previous page. Now the Kārikā' eṣāstu jātayaḥ' etc. which bears consecutive No. 292 will have to be numbered as 290 the preceding to verses bearing nos. 290 and 291 dropped. Consequently the text of the commentary
 </details>
@@ -14129,24 +13926,6 @@ Ex. (See text)
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*abhinavabharatī* will follow just below are verse No. 290
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*Abhinavabharatī* will follow just below are verse No. 290
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-२९२ ।।
-</details>
-</details>
-
 <pb n="362"/>
 
 <details open><summary>विश्वास-प्रस्तुतिः - २९१ आमोदं कञ्जनी</summary>
@@ -14157,11 +13936,6 @@ Ex. (See text)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Manomohan Ghosh</summary>
-
-291\. In them there should be *gaṇas* beginning with long syllables or with short syllables or having all short syllables, and they will vary from the precious metre (?).
-</details>
-
 <details><summary>मूलम्</summary>
 
 आमोदं कञ्जनी(खञ्जकं) पूर्वं भावनी मत्तचेष्टितम् ।  
@@ -14171,6 +13945,8 @@ Ex. (See text)
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
+
+२९२ ।।
 
 भरनरनरनगि रजरी जरलगि  
 **मोदकभाविकमत्तविचेष्टा** (:)  
@@ -14185,11 +13961,6 @@ Ex. (See text)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-292\. The Śīrṣaka will have pādas consisting of seven *gaṇas* and a half, and they will include their mātrās in pādas of even or odd number of syllables.
-</details>
 
 <details><summary>मूलम्</summary>
 
@@ -14293,7 +14064,7 @@ Ex. (See text)
 
 [माघवम् आस-शोभितमसग्रक उपवने फुल्ल-कुसुमे  
 नित्य-प्रमत्त-जुष्ट–बहु-पक्षि-सङ्घ-परिघुष्ट-नाद-मुखरे ।  
-फलित-चूत-षण्ड(खण्ड)सह-कार-मञ्जरी-विलोलनाद् अपवने  
+फलित-चूत-षण्ड(खण्ड)सहकार-मञ्जरी-विलोलनाद् अपवने  
 हिण्डति षट्पदानुगत-मार्गकः परभृन्निविष्ट-वदनः ॥]
 </details>
 
@@ -14430,27 +14201,18 @@ Ex. (See text)
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - २९८ पफुळ्ळपुप्पपादवम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पफुळ्ळपुप्प(प्फ)पादवं विहङ्गमोप(व) सोहिदम् ।  
-वणं पगीदछप्पदं उवेइ एस कोकिला (?कोकिलो) [?कोइलो] ॥ २९८ ॥
+पफुळ्ळपुप्प(प्फ)पादवं विहङ्गमोप(व) सोहिदम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Manomohan Ghosh</summary>
-
-298\. The Pause in the Tryasra Dhruvā will be of three Kalās, and in the Caturasra it will be of four Kalās. This is the rule in the Prāveśīkī as well as the Naiṣkrāmikī Dhruvās.
-</details>
-
 <details><summary>मूलम्</summary>
 
-पफुळ्ळपुप्प(प्फ)पादवं विहङ्गमोप(व) [^p363_m_2]सोहिदम् ।  
-वणं पगीदछप्पदं उवेइ एस कोकिला (?कोकिलो) [?कोइलो][^p363_m_3] ।। २९८ ।।
+पफुळ्ळपुप्प(प्फ)पादवं विहङ्गमोप(व) [^p363_m_2]सोहिदम् ।
 
 [^p363_m_2]: (...) Not read by Kavi
-
-[^p363_m_3]: (.....) Not read by Kavi. *। (VMK) record my thanks to Dr. M.L. Wadekar, Offg. Director and Dr. Siddharth Y. Wakankar,. Dy, Director,Oriental Institute, M.S. University, Vadodara for providing me a copy of Sri Manmohan Ghosh's article: "Prakrit Verses in the Bharata Nātyaśāstra" pub. in the **Indian Historical Quarterly**, Vol. VIII. ,1932 an a copy of Dr. V. Raghavan's Paper: "Music in Ancient Indian Drama" Pub. in thye **Journal of the Music Academy**, Madras, XXV. PP. 79-
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -14459,16 +14221,18 @@ Ex. (See text)
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २९८ वणं पगीदछप्पदम्</summary>
 
-*
+वणं पगीदछप्पदं उवेइ एस कोकिला (?कोकिलो) [?कोइलो] ॥ २९८ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-*
+वणं पगीदछप्पदं उवेइ एस कोकिला (?कोकिलो) [?कोइलो][^p363_m_3] ।। २९८ ।।*
+
+[^p363_m_3]: (.....) Not read by Kavi. *। (VMK) record my thanks to Dr. M.L. Wadekar, Offg. Director and Dr. Siddharth Y. Wakankar,. Dy, Director,Oriental Institute, M.S. University, Vadodara for providing me a copy of Sri Manmohan Ghosh's article: "Prakrit Verses in the Bharata Nātyaśāstra" pub. in the **Indian Historical Quarterly**, Vol. VIII. ,1932 an a copy of Dr. V. Raghavan's Paper: "Music in Ancient Indian Drama" Pub. in thye **Journal of the Music Academy**, Madras, XXV. PP. 79-
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -14487,6 +14251,11 @@ Ex. (See text)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+298\. The Pause in the Tryasra Dhruvā will be of three Kalās, and in the Caturasra it will be of four Kalās. This is the rule in the Prāveśīkī as well as the Naiṣkrāmikī Dhruvās.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -17991,7 +17760,7 @@ Such numbers being odd or even, will give rise to its Variety (*prakāra*).
 <details open><summary>विश्वास-प्रस्तुतिः - ३८१ भाषां तु</summary>
 
 भाषां तु शौरसेनीं हि ध्रुवाणां सम्प्रयोजयेत् ।  
-यदा ऽपि मागधी यत्र कर्तव्यं नर्कुटं तथा ॥ ३८१ ॥
+यदा ऽपि मागधी यत्र कर्तव्यं नर्कुटं तथा ॥ ३८१ ॥**
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -18004,7 +17773,11 @@ Such numbers being odd or even, will give rise to its Variety (*prakāra*).
 <details><summary>मूलम्</summary>
 
 भाषां तु शौरसेनीं हि ध्रुवाणां सम्प्रयोजयेत् ।  
-[^p384_m_2]यदाऽपि मागधी यत्र कर्तव्यं नर्कुटं तथा ।। ३८१ ।।
+[^p384_m_2]यदाऽपि मागधी यत्र कर्तव्यं नर्कुटं तथा ।। ३८१ ।।  
+  
+  
+  
+**
 
 [^p384_m_2]: **ब**. भाषायां चैव मागव्यां कर्तव्यं नर्कुटं बुधैः । **र**. भाषा चैव तु कर्तव्या मागध्या नर्कुटं तथा
 </details>
@@ -18022,24 +17795,6 @@ Such numbers being odd or even, will give rise to its Variety (*prakāra*).
 तु **नर्कुटमि**ति साधर्म्यविषयेयमित्युक्तं भवति ।
 
 नर्कुटस्यैतद्विषयत्वेनाभिधानात् ।।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-**
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-**
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-३८१ ।।
 </details>
 </details>
 
@@ -18069,6 +17824,8 @@ Such numbers being odd or even, will give rise to its Variety (*prakāra*).
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
+
+३८१ ।।
 
 **दिव्यानां** तु देवनृपाणां **प्रमाणै**र्व्याकरणादिलक्षणैरुपेतं **संस्कृतं गानं** शुद्धम् ।
 

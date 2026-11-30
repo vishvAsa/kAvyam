@@ -28,31 +28,21 @@ title = "१९ सन्धिनिरूपणम्"
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एकोन-विंशो ऽध्यायः
+एकोन-विंशो ऽध्यायः (सन्धि-निरूपणम्)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-एकोनविंशोऽध्यायः[^p001_m_1]
+एकोनविंशोऽध्यायः[^p001_m_1]  
+  
+  
+(सन्धिनिरूपणम्)
 
 [^p001_m_1]: **भ**-- अत्राध्यायविभागो नास्ति **ट**-- विंशोऽध्यायः जादिबान्तेषु यसंज्ञके च एकविंशः
 
 > **पाठान्तरम् (पु. 001, *)**: अष्टादशेऽध्यायेऽन्तिमश्लोकस्योत्तरार्धमित्थं संस्करणीयम्-- "पुनरस्य शरीरविधानसन्धिविधिलक्षणं वक्ष्ये" इति ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-(सन्धि-निरूपणम्)
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-(सन्धिनिरूपणम्)
 </details>
 </details>
 
@@ -279,7 +269,6 @@ title = "१९ सन्धिनिरूपणम्"
 <details><summary>मूलम्</summary>
 
 [^p003_m_5]कारणात्फलयोगस्य वृत्तं स्यादाधिकारिकम् ।  
-  
 [^p004_m_1]तस्योपकरणार्थं तु कीर्त्यते [^p004_m_2]ह्यानुषङ्गिकम् ।। ४ ।।
 
 [^p003_m_5]: अयं श्लोकः 'कवेः' इति श्लोकानन्तरमेव जादिभान्तेष्वादर्शेषु पठितः.
@@ -317,7 +306,6 @@ title = "१९ सन्धिनिरूपणम्"
 <details><summary>मूलम्</summary>
 
 कवेः प्रयत्नान्नेतॄणां युक्तानां [^p004_m_3]विध्यपाश्रयात् ।  
-  
 [^p005_m_1]कल्प्यते हि[^p005_m_2] फलप्राप्तिः [^p005_m_3]समुत्कर्षात्फलस्य[^p005_m_4] च[^p005_m_5] ।। ५ ।।
 
 [^p004_m_3]: **ट**-- विध्युपाश्रयात्
@@ -738,7 +726,6 @@ title = "१९ सन्धिनिरूपणम्"
 <details><summary>मूलम्</summary>
 
 [^p008_m_6]सर्वस्यैव हि कार्यस्य प्रारब्धस्य[^p008_m_7] फलार्थिभिः ।  
-  
 [^p009_m_1]एतास्त्वनुक्रमेणैव पञ्चावस्था भवन्ति हि ।। १४ ।।
 
 [^p008_m_6]: **य**--इतिवृत्तादिकाव्यस्य
@@ -1184,7 +1171,6 @@ title = "१९ सन्धिनिरूपणम्"
 <details><summary>मूलम्</summary>
 
 प्रयोजनानां विच्छेदे यदविच्छेदकारणम् [^p013_m_5] ।  
-  
 यावत्समाप्तिर्बन्धस्य[^p014_m_1] स बिन्दुः [^p014_m_2]परिकीर्तितः ।। २३ ।।
 
 [^p013_m_5]: **न**--कारकम्
@@ -1599,7 +1585,6 @@ title = "१९ सन्धिनिरूपणम्"
 <details><summary>मूलम्</summary>
 
 [^p018_m_5]यत्रार्थे चिन्तितेऽन्यस्मिन् 5aस्तल्लिङ्गोऽन्यः प्रयुज्यते ।  
-  
 आगन्तुकेन भावेन पताकास्थानकं तु तत् ।। ३० ।।
 
 [^p018_m_5]: **न**--N यत्रान्यस्मिन् चिन्त्यमाने कल्पितोऽन्यः **ढ**--यत्रार्थश्चिन्त्यमानोऽपि तल्लिङ्गोऽर्थः 5a.N. तत्रान्योऽन्यः प्रयुज्यते
@@ -2050,6 +2035,8 @@ title = "१९ सन्धिनिरूपणम्"
 
 तत्रैषां क्रमेण विशेषलक्षणमाह **यत्र  
 बीजसमुत्पत्ति**रिति ।
+
+> **पाठान्तरम् (व्या, पु. 024, 1)**: तदपार्थो
 </details>
 </details>
 
@@ -2073,7 +2060,6 @@ title = "१९ सन्धिनिरूपणम्"
 <details><summary>मूलम्</summary>
 
 बीजस्योद्धाटनं यत्र1 दृष्टनष्टमिव क्वचित् ।  
-  
 मुखन्यस्तस्य सर्वत्र[^p025_m_2] तद्वै प्रतिमुखं स्मृतम्[^p025_m_3] ।। ४० ।।
 
 [^p025_m_2]: **प**--दृश्येत.
@@ -2155,8 +2141,6 @@ title = "१९ सन्धिनिरूपणम्"
 **रत्नावल्यां** --परप्पेसत्तणदूसिदं वि मे सरीरं एदस्य दंसणेण अज्ज मे बहुमदं  
 संपण्णं (परषेष्यत्वदूषितमपि मे शरीरमेतस्य दर्शनेनाद्य मे बहुमतं सम्पन्नम्) इत्यादि सागरिकोक्तेरनङ्गाङ्कात्  
 (प्रथमाङ्कात्) सुसङ्गतारचितराजतत्समागमपर्यन्तं काव्यं द्वितीयाङ्कगतं प्रतिमुखसन्धिः ।
-
-> **पाठान्तरम् (व्या, पु. 024, 1)**: तदपार्थो
 
 > **पाठान्तरम् (व्या, पु. 025, 1)**: Kavi भूमिरिव प्रत्युद्बोधकम्
 </details>
@@ -3368,7 +3352,6 @@ Suggestion (*upakṣepa*) is the origin of the object of the play[^mg21_58_58].
 <details><summary>मूलम्</summary>
 
 [^p036_m_3]पुनरेषां 3aप्रवक्ष्यामि लक्षणानि यथाक्रमम् ।  
-  
 [^p038_m_1]काव्यार्थस्य समुत्पत्तिरुपक्षेप इति स्मृतः ।। ६९ ।।
 
 [^p036_m_3]: **च**--एतेषां तु पुनर्वक्ष्ये 3a. अथैषामर्थसम्बन्धं लक्षणं तु निबोधत ।।
@@ -3745,7 +3728,6 @@ I shall now speak of those of the Progression (*pratimukha*).
 <details><summary>मूलम्</summary>
 
 [^p041_m_5]संघातभेदनार्थो यः स भेद इति कीर्तितः[^p041_m_6] ।  
-  
 [एतानि तु मुखाङ्गानि वक्ष्ये प्रतिमुखे पुनः] ।। ७५ ।।
 
 [^p041_m_5]: **च**--संपात **भ**--उत्साहजननं भेदो विज्ञेयस्तु प्रयोक्तृभिः **प**-- संघातरूपभेदो यः **ट**--संभूत
@@ -3772,10 +3754,13 @@ I shall now speak of those of the Progression (*pratimukha*).
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<pb n="043"/>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ७६ समीहा</summary>
 
 *  
-समीहा रतिभोगार्था विलास इति संज्ञितः ।
+समीहा रतिभोगार्था विलास इति संज्ञितः ।  
+दृष्ट-नष्टानुसरणं परिसर्प इति स्मृतः ॥ ७६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3794,11 +3779,16 @@ Pursuit (*parisarpa*)[^mg21_71_71] is the pursuing of an object once seen and th
 <details><summary>मूलम्</summary>
 
 *  
-[^p042_m_1]समीहा रतिभोगार्था विलास इति संज्ञितः[^p042_m_2] ।
+[^p042_m_1]समीहा रतिभोगार्था विलास इति संज्ञितः[^p042_m_2] ।  
+दृष्टनष्टानुसरणं परिसर्प[^p043_m_1a] इति स्मृतः[^p043_m_1] ।। ७६ ।।
 
 [^p042_m_1]: **भ**--संभोगरतिसंपन्नो
 
 [^p042_m_2]: **ड**--कीर्तितः
+
+[^p043_m_1a]: N. परिसर्पस्तु कथ्यते
+
+[^p043_m_1]: **स** वर्ण्यते, **प**-- श्च कथ्यते
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -3846,28 +3836,6 @@ Pursuit (*parisarpa*)[^mg21_71_71] is the pursuing of an object once seen and th
 
 लस श्लेषणेऽपि  
 हि पठयते ।
-</details>
-</details>
-
-<pb n="043"/>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ७६ दृष्टनष्टानुसरणम्</summary>
-
-दृष्ट-नष्टानुसरणं परिसर्प इति स्मृतः ॥ ७६ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-दृष्टनष्टानुसरणं परिसर्प[^p043_m_1a] इति स्मृतः[^p043_m_1] ।। ७६ ।।
-
-[^p043_m_1a]: N. परिसर्पस्तु कथ्यते
-
-[^p043_m_1]: **स** वर्ण्यते, **प**-- श्च कथ्यते
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
 
 १४ **परिसर्पः --दृष्टनष्टानुसरणं परिसर्प** इति ।
 
@@ -4102,7 +4070,6 @@ Mentioning some favourable peculiarity is called Sweet Words (*puṣpa*, lit. fl
 <details><summary>मूलम्</summary>
 
 क्रुद्धस्यानुनयो [^p045_m_4]यस्तु भवेत्तत्पर्युपासनम् ।  
-  
 विशेषवचनं यत्तु तत्पुष्पमिति संज्ञितम् ।। ८० ।।
 
 [^p045_m_4]: **भ**--यश्च तद्भवेत्
@@ -4294,7 +4261,6 @@ Speaking out [one’s] real intention (lit. reality) is called Indication (*mār
 <details><summary>मूलम्</summary>
 
 [^p047_m_4]तत्त्वार्थवचनं चैव मार्ग इत्यभिधीयते ।  
-  
 [^p048_m_1]चित्रार्थसमवाये तु वितर्को रूपमिष्यते ।। ८३ ।।
 
 [^p047_m_4]: **च**--सत्त्वार्थ
@@ -4331,18 +4297,35 @@ Speaking out [one’s] real intention (lit. reality) is called Indication (*mār
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<pb n="049"/>
 
-यत्सातिशयवद् वाक्यं तद् उदाहरणं स्मृतम् ।
+<details open><summary>विश्वास-प्रस्तुतिः - ८४ यत्सातिशयवद्</summary>
+
+यत्-सातिशयवद् वाक्यं तद् उदाहरणं स्मृतम् ।  
+भाव-तत्त्वोपलब्धिस् तु क्रम इत्यभिधीयते ॥ ८४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Manomohan Ghosh</summary>
+
+84\. A hypothesis with which novel meanings are combined, is called Supposition (*rūpa*)[^mg21_85_85].
+
+[^mg21_85_85]: Cf. DR. I. 39; SD. 367; NL. 735.
+
+A speech with an overstatement is called Exaggeration (*udāharaṇa*).[^mg21_86_86]
+
+[^mg21_86_86]: Cf. NL. 738; DR. I. 39; SD. 368.
+</details>
+
 <details><summary>मूलम्</summary>
 
-[^p048_m_2]यत्सातिशयवद्वाक्यं तदुदाहरणं स्मृतम् ।
+[^p048_m_2]यत्सातिशयवद्वाक्यं तदुदाहरणं स्मृतम् ।  
+[^p049_m_1]भावतत्त्वोपलब्धिस्तु क्रम इत्यभिधीयते ।। ८४ ।।
 
 [^p048_m_2]: **य** --यत्र सातिशयं वाक्यमुदाहरणमिष्यते **भ**--यत्तु सातिशयं वाक्यं तदाहरणमिष्यते
+
+[^p049_m_1]: **भ**--तत्त्वोपलब्धिर्वाक्यस्य **ढ**--तत्त्वोपपत्तिर्भावस्व
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -4368,37 +4351,6 @@ Speaking out [one’s] real intention (lit. reality) is called Indication (*mār
 
 (**रत्नावली** ३/३)  
 इत्यादि ।
-</details>
-</details>
-
-<pb n="049"/>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ८४ भावतत्त्वोपलब्धिस्</summary>
-
-भाव-तत्त्वोपलब्धिस् तु क्रम इत्यभिधीयते ॥ ८४ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-84\. A hypothesis with which novel meanings are combined, is called Supposition (*rūpa*)[^mg21_85_85].
-
-[^mg21_85_85]: Cf. DR. I. 39; SD. 367; NL. 735.
-
-A speech with an overstatement is called Exaggeration (*udāharaṇa*).[^mg21_86_86]
-
-[^mg21_86_86]: Cf. NL. 738; DR. I. 39; SD. 368.
-</details>
-
-<details><summary>मूलम्</summary>
-
-[^p049_m_1]भावतत्त्वोपलब्धिस्तु क्रम इत्यभिधीयते ।। ८४ ।।
-
-[^p049_m_1]: **भ**--तत्त्वोपलब्धिर्वाक्यस्य **ढ**--तत्त्वोपपत्तिर्भावस्व
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
 
 ३० **क्रमः-- भावतत्त्वोपलब्धिस्तु क्रम** इति ।
 
@@ -4629,7 +4581,6 @@ Fear arising from a king, an enemy or a robber is called Dismay (*udvega*)[^mg21
 <details><summary>मूलम्</summary>
 
 भयं [^p051_m_3]नृपारिदस्यूत्थमुद्वेगः3a परिकीर्तितः ।  
-  
 [^p052_m_1]शङ्का भयत्रासकृतो विद्रवः 1aसमुदाहृतः ।। ८८ ।।
 
 [^p051_m_3]: **भ** --नृपारिसंयुक्तमुद्वेग इति कीर्त्यते ट--नृपादि, **प**--नृपारिजानितं 3a N. ॰मुद्वेग इति कीर्तितः अतिबलमिति
@@ -4683,9 +4634,12 @@ Fear arising from a king, an enemy or a robber is called Dismay (*udvega*)[^mg21
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<pb n="053"/>
 
-दोष2aप्रख्यापनं यत् तु सो ऽपवाद इति स्मृतः ।
+<details open><summary>विश्वास-प्रस्तुतिः - ८९ दोष2aप्रख्यापनम्</summary>
+
+दोष2aप्रख्यापनं यत् तु सो ऽपवाद इति स्मृतः ।  
+रोषग्रथित-वाक्यं तु संफेटः 2aपरिकीर्तितः ॥ ८९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -4703,11 +4657,16 @@ Now listen about those in the Pause (*avamarśa* = *vimarśa*).
 
 <details><summary>मूलम्</summary>
 
-[^p052_m_2]दोष2aप्रख्यापनं यत्तु सोऽपवाद इति स्मृतः[^p052_m_3] ।
+[^p052_m_2]दोष2aप्रख्यापनं यत्तु सोऽपवाद इति स्मृतः[^p052_m_3] ।  
+[^p053_m_1]रोषग्रथितवाक्यं तु संफेटः[^p053_m_2] 2aपरिकीर्तितः ।। ८९ ।।
 
 [^p052_m_2]: इतः पूर्वं **भढपादिषु**-- "एतान्यङ्गानि गर्भे तु **वक्ष्येऽवमर्शने** पुनः (ढ--क्ष्याम्यवमृशे)" इत्यर्धमुपलभ्यते, **न**-- "गर्भाङ्गलक्षणं प्रोक्तं विमर्शे च निबोधत" इति संदृश्यते **भ**-- विशेषवचनं यत्तु **ट**-- N दोषप्रस्थापनं यत्स्यात् 2aN. V 89 ab (G.O.S.) V83 cd (N) But V. 89 ab (N): गर्भाङ्गलक्षणं प्रोक्तं विमर्शोऽथ निबोधत ।
 
 [^p052_m_3]: **न**--यत् स्यादपवादस्तु स स्मृतः
+
+[^p053_m_1]: **ट**--दोष
+
+[^p053_m_2]: **प**--संस्फीट इति 2a N. समुदाहृतः
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -4728,39 +4687,6 @@ Now listen about those in the Pause (*avamarśa* = *vimarśa*).
 
 (**रत्नावली** ३/१८) इति  
 अत्र देवीगुणानां सातिशयकोपनत्वेनापवदनं कृतम् ।
-</details>
-</details>
-
-<pb n="053"/>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ८९ रोषग्रथितवाक्यम्</summary>
-
-रोषग्रथित-वाक्यं तु संफेटः 2aपरिकीर्तितः ॥ ८९ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-90\. Proclaiming anyone’s fault is called Censure (*apavāda*).[^mg21_95_95]
-
-[^mg21_95_95]: See NL, 801; Cf. DR. I. 45; SD. 378.
-
-Words spoken in anger are called Angry Words (*saṃpheṭa*)[^mg21_96_96].
-
-[^mg21_96_96]: See NL. 807, Cf. DR. I. 45; SD, 379.
-</details>
-
-<details><summary>मूलम्</summary>
-
-[^p053_m_1]रोषग्रथितवाक्यं तु संफेटः[^p053_m_2] 2aपरिकीर्तितः ।। ८९ ।।
-
-[^p053_m_1]: **ट**--दोष
-
-[^p053_m_2]: **प**--संस्फीट इति 2a N. समुदाहृतः
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
 
 ४० **संफेटः --रोषग्रथितवाक्यं तु संफेट इति ।
 
@@ -4782,13 +4708,13 @@ Words spoken in anger are called Angry Words (*saṃpheṭa*)[^mg21_96_96].
 
 <details><summary>Manomohan Ghosh</summary>
 
-91\. Transgression of the superiors is called Insolence (*abhi-drava*)[^mg21_97_97].
+90\. Proclaiming anyone’s fault is called Censure (*apavāda*).[^mg21_95_95]
 
-[^mg21_97_97]: See NL. 813. SD. 381 and DR. I. 45, has drava in place of abhi-drava.
+[^mg21_95_95]: See NL, 801; Cf. DR. I. 45; SD. 378.
 
-Coming into conflict [with anyone] is called Strength (*śakti*)[^mg21_98_98].
+Words spoken in anger are called Angry Words (*saṃpheṭa*)[^mg21_96_96].
 
-[^mg21_98_98]: Cf. NL. 819; DR. I. 49; SD. 383.
+[^mg21_96_96]: See NL. 807, Cf. DR. I. 45; SD, 379.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4843,13 +4769,13 @@ Coming into conflict [with anyone] is called Strength (*śakti*)[^mg21_98_98].
 
 <details><summary>Manomohan Ghosh</summary>
 
-92\. A promise made on account of some reason is called Assertion (*vyavasāya*)[^mg21_99_99].
+91\. Transgression of the superiors is called Insolence (*abhi-drava*)[^mg21_97_97].
 
-[^mg21_99_99]: Cf. NL. 824; SD. 380 DR. I. 47.
+[^mg21_97_97]: See NL. 813. SD. 381 and DR. I. 45, has drava in place of abhi-drava.
 
-Speaking of one’s superiors is called Mention (*prasaṅga*).[^mg21_100_100]
+Coming into conflict [with anyone] is called Strength (*śakti*)[^mg21_98_98].
 
-[^mg21_100_100]: Cf. DR. I. 46; SD. 384. NL. 826 defines difíerenely.
+[^mg21_98_98]: Cf. NL. 819; DR. I. 49; SD. 383.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4896,13 +4822,13 @@ Speaking of one’s superiors is called Mention (*prasaṅga*).[^mg21_100_100]
 
 <details><summary>Manomohan Ghosh</summary>
 
-93\. Words spoken in contempt are called Injury (*druti*).[^mg21_101_101]
+92\. A promise made on account of some reason is called Assertion (*vyavasāya*)[^mg21_99_99].
 
-[^mg21_101_101]: Cf. NL. 829; DR. I. 46, SD. 382; SD. 385.
+[^mg21_99_99]: Cf. NL. 824; SD. 380 DR. I. 47.
 
-Fatigue arising from a mental effort is called Lassitude (*kheda*).[^mg21_102_102]
+Speaking of one’s superiors is called Mention (*prasaṅga*).[^mg21_100_100]
 
-[^mg21_102_102]: Cf. NL. 832; SD. 385.
+[^mg21_100_100]: Cf. DR. I. 46; SD. 384. NL. 826 defines difíerenely.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4935,8 +4861,6 @@ Fatigue arising from a mental effort is called Lassitude (*kheda*).[^mg21_102_10
 
 यद्यपि श्रमोद्वेगवितर्कलज्जाप्रभृतयो व्यभिचारिवर्गे पूर्वमुक्तास्तथाप्येते सत्यवसरेऽवश्यप्रयोज्याः  
 प्रागुक्तप्रयोजनार्थसिद्धये, ते पृथक्प्रयोजनत्वात् सन्ध्यङ्गत्वेनोक्ता मन्तव्याः ।
-
-> **पाठान्तरम् (व्या, पु. 058, 1)**: Kavi -- प्रविश्यैवमेवापराधमुद्घट्टयति तथा--
 </details>
 </details>
 
@@ -4952,13 +4876,13 @@ Fatigue arising from a mental effort is called Lassitude (*kheda*).[^mg21_102_10
 
 <details><summary>Manomohan Ghosh</summary>
 
-94\. Obstruction to one’s desired object is called Opposition (*niṣedha*)[^mg21_103_103].
+93\. Words spoken in contempt are called Injury (*druti*).[^mg21_101_101]
 
-[^mg21_103_103]: Cf. NL. 838, and SD. 386.
+[^mg21_101_101]: Cf. NL. 829; DR. I. 46, SD. 382; SD. 385.
 
-Speaking and counter-speaking in excitement is called Altercation (*virodhana*)[^mg21_104_104].
+Fatigue arising from a mental effort is called Lassitude (*kheda*).[^mg21_102_102]
 
-[^mg21_104_104]: Cf. DR. I. 47, NL. 840; SD. 387.
+[^mg21_102_102]: Cf. NL. 832; SD. 385.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5117,7 +5041,6 @@ Speaking and counter-speaking in excitement is called Altercation (*virodhana*)[
 <details><summary>मूलम्</summary>
 
 [^p056_m_2](एतान्यवमृशेऽङ्गानि संहारे तु निबोधत) ।  
-  
 मुखबीजोपगमनं[^p057_m_1] सन्धिरित्यभिधीयते [^p057_m_2] ।। १७ ।।
 
 [^p056_m_2]: **भ** -- एतान्यङ्गान्यवमृशे ट-- विमर्श एतान्यङ्गानि ढ-- विमर्शेऽङ्गानि चोक्तानि
@@ -5193,7 +5116,6 @@ Attaining objects [of one’s desire] is called Joy (*ānanda*)[^mg21_115_115].
 <details><summary>मूलम्</summary>
 
 [^p057_m_8]अनुभूतार्थकथनं8a निर्णयः समुदाहृतः[^p057_m_9] ।  
-  
 [^p058_m_1]परिवादकृतं [^p058_m_2]यत्स्यात्तदाहुः2a परिभाषणम् ।  
 [^p058_m_3]लब्धस्यार्थस्य [^p058_m_4]शमनं द्युतिमाचक्षते पुनः[^p058_m_5] ।  
 [^p058_m_6]समागमस्तथार्थानामानन्दः7a परिकीर्तितः[^p058_m_7] ।। १०० ।।
@@ -5270,6 +5192,8 @@ Attaining objects [of one’s desire] is called Joy (*ānanda*)[^mg21_115_115].
 सम्यगपुर्वियोगवद्यदागमनं तदानन्तहेतुत्वादानन्दः ।
 
 यथा (तत्रैव)राजा --को देव्याः प्रसादं न बहुमन्यते--इत्यादि ।
+
+> **पाठान्तरम् (व्या, पु. 058, 1)**: Kavi -- प्रविश्यैवमेवापराधमुद्घट्टयति तथा--
 </details>
 </details>
 
@@ -5548,7 +5472,6 @@ Retrospect (*pūrva-vākya*)[^mg21_119_119] is to be understood as a reference t
 <details><summary>मूलम्</summary>
 
 कविभिः [^p061_m_3]काव्यकुशलै [^p061_m_4]रसभावमपेक्ष्य तु ।  
-  
 [^p062_m_1]संमिश्राणि कदाचित्तु[^p062_m_2] द्वित्रियोगेन वा पुनः ।। १०५ ।।
 
 [^p061_m_3]: **ड** --कार्य, **भ**--नाट्यतत्त्वज्ञैः
@@ -5754,8 +5677,6 @@ Retrospect (*pūrva-vākya*)[^mg21_119_119] is to be understood as a reference t
 **ओज** इति तेजः,  
 सामान्याभिनये (अध्याये) लक्षयिष्यते--"अधिक्षेपावमानादेः" (२२--४१) इत्यत्र संवरणमवहित्थं, चित्रं  
 विस्मयः शिल्पविशेषश्च ।
-
-> **पाठान्तरम् (व्या, पु. 063, 1)**: तत्सथान्यं -- Kavi
 </details>
 </details>
 
@@ -5816,6 +5737,8 @@ Retrospect (*pūrva-vākya*)[^mg21_119_119] is to be understood as a reference t
 ग्रन्थो न विस्तारित.[^p064_a_star]।
 
 [^p064_a_star]: सामादीनामुदाहरणानि ग्रन्थान्तेऽनुबन्धरूपेण दर्शयिष्यन्ते ।
+
+> **पाठान्तरम् (व्या, पु. 063, 1)**: तत्सथान्यं -- Kavi
 </details>
 </details>
 
@@ -5904,7 +5827,7 @@ Retrospect (*pūrva-vākya*)[^mg21_119_119] is to be understood as a reference t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 [नोत्तममध्यम-पुरुषैराचरितो नाप्यथान्त-वचन-कृतः ।  
-प्राकृत-भाषाचारः प्रवेशको नाम विज्ञेयः] ॥
+प्राकृत-भाषाचारः प्रवेशको नाम विज्ञेयः] ॥ ११४ all*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -5912,20 +5835,7 @@ Retrospect (*pūrva-vākya*)[^mg21_119_119] is to be understood as a reference t
 <details><summary>मूलम्</summary>
 
 [नोत्तममध्यमपुरुषैराचरितो नाप्यथान्तवचनकृतः ।  
-प्राकृतभाषाचारः प्रवेशको नाम विज्ञेयः] ।।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-११४ all*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-११४ all*
+प्राकृतभाषाचारः प्रवेशको नाम विज्ञेयः] ।। ११४ all*
 </details>
 </details>
 
@@ -6019,10 +5929,10 @@ Retrospect (*pūrva-vākya*)[^mg21_119_119] is to be understood as a reference t
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ११८ ११८</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११८ ११८ 5a</summary>
 
 [भाणा-कृति-वल्लास्यं विज्ञेयं त्वेकपात्र-हार्यं वा ।  
-प्रकरणवदूह्य कार्यासंस्तवय् उक्तं विविध-भावम्] ॥ ११८ ॥
+प्रकरणवदूह्य कार्यासंस्तवय् उक्तं विविध-भावम्] ॥ ११८ ॥ 5a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -6037,22 +5947,9 @@ Retrospect (*pūrva-vākya*)[^mg21_119_119] is to be understood as a reference t
 <details><summary>मूलम्</summary>
 
 [भाणाकृतिवल्लास्यं विज्ञेयं त्वेकपात्रहार्यं वा[^p066_m_5] ।  
-प्रकरणवदूह्य कार्यासंस्तवयुक्तं विविधभावम्] ।। ११८ ।।
+प्रकरणवदूह्य कार्यासंस्तवयुक्तं विविधभावम्] ।। ११८ ।। 5a
 
 [^p066_m_5]: **ढ** --च 5a N reads:-- भाणाकृतिर्लास्यं विज्ञेयं चेकमात्रहार्यत्वात् । प्रकरणवद्बहुकाव्यं संस्तवयुक्तं द्विविधभावम् ।। 5bN. स्थितयाप्यं
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-5a
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-5a
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -6138,7 +6035,6 @@ Retrospect (*pūrva-vākya*)[^mg21_119_119] is to be understood as a reference t
 <details><summary>मूलम्</summary>
 
 [^p067_m_2]आसनेषूपविष्टैर्यन्तन्त्रीभाण्डोपबृंहितम् ।  
-  
 गायनैर्गीयते शुष्कं तद्गेयपदमुच्यते[^p068_m_1] ।। १२१ ।।
 
 [^p067_m_2]: **ड**--आसने चोपविष्टायां
@@ -6196,9 +6092,7 @@ Retrospect (*pūrva-vākya*)[^mg21_119_119] is to be understood as a reference t
 यत्तुः गायनैः पात्रैः शुष्कमित्यर्थात् छेकाश्रितं गेयं निर्गीतमपि वा, एतत् त्र्यश्रं चतुरश्रं वेत्येवंभूतं  
 गीयमानं गेयानि पदानि यत्र गेयपदमिति व्याचक्षते,[^p068_a_1] तत्सर्वमेवापास्तम् ।
 
-[^p068_a_1]: Kavi तत्पूर्व
-
-    ....:
+[^p068_a_1]: Kavi तत्पूर्व …
 </details>
 </details>
 
@@ -6260,9 +6154,7 @@ Retrospect (*pūrva-vākya*)[^mg21_119_119] is to be understood as a reference t
 तथा हि --यद्वियुक्ता  
 आतप्तापि सती प्राकृतभाषालक्षणयुक्तं तथात्तरसमिति रसोपयोगि [^p068_a_2]स्थायिस्वरसग्रहपूर्वकं पठेत् ।
 
-[^p068_a_2]: Kavi स्थायिसग्रहण
-
-    ...:
+[^p068_a_2]: Kavi स्थायिसग्रहण …
 
 [^p068_a_3]एतदलौकिकं  
 सल्लास्याङ्गादुपजीव्यमानं स्थितपाठयम् ।
@@ -6404,7 +6296,40 @@ Retrospect (*pūrva-vākya*)[^mg21_119_119] is to be understood as a reference t
 <details open><summary>विश्वास-प्रस्तुतिः - १२७ [यत्र स्त्री</summary>
 
 [यत्र स्त्री नर-वेषेण ललितं संस्कृतं पठेत् ।  
-सखीनां तु विनोदाय सा ज्ञेया पुष्प-गण्डिका ॥ १२७ ॥
+सखीनां तु विनोदाय सा ज्ञेया पुष्प-गण्डिका ॥ १२७ ॥*
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+[^p070_m_1][यत्र स्त्री नरवेषेण ललितं संस्कृतं पठेत् ।  
+सखीनां तु विनोदाय सा ज्ञेया पुष्पगण्डिका ।। १२७ ।।*
+
+[^p070_m_1]: डजशादिषु--अयं पाठः
+
+> **पाठान्तरम् (पु. 070, *)**: इयं **गुणाढ्यकृतबृहत्कथायां** प्रथमा गाथा--प्रणमत प्रणयप्रकुपितगौरीचरणाग्रलग्नप्रतिबिम्बम् । दशषु नखदर्पणेषु एकादशतनुतरं रुद्रम् ।। इति छाया
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नृत्तं 2aतु विविधं यत्र गीतं चातोद्य-संयुतम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+[^p070_m_2]नृत्तं 2aतु विविधं यत्र गीतं चातोद्यसंयुतम् ।
+
+[^p070_m_2]: **नयमा**दिष्वयं पाठः 2aN. वृत्तं तु विवधं यत्र गीतं चावाद्यसंयुतम् । स्त्रियः पुंसश्च चेष्टन्ते सा ज्ञेया पुष्पगण्डिका ।। 3a N. यत्र चण्डातपो हतो
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १२८ स्त्रियः पुंवच्</summary>
+
+स्त्रियः पुंवच् च चेष्टन्ते सा ज्ञेया पुष्प-गण्डिका] ॥ १२८ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -6416,62 +6341,7 @@ Retrospect (*pūrva-vākya*)[^mg21_119_119] is to be understood as a reference t
 
 <details><summary>मूलम्</summary>
 
-[^p070_m_1][यत्र स्त्री नरवेषेण ललितं संस्कृतं पठेत् ।  
-सखीनां तु विनोदाय सा ज्ञेया पुष्पगण्डिका ।। १२७ ।।
-
-[^p070_m_1]: डजशादिषु--अयं पाठः
-
-> **पाठान्तरम् (पु. 070, *)**: इयं **गुणाढ्यकृतबृहत्कथायां** प्रथमा गाथा--प्रणमत प्रणयप्रकुपितगौरीचरणाग्रलग्नप्रतिबिम्बम् । दशषु नखदर्पणेषु एकादशतनुतरं रुद्रम् ।। इति छाया
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १२८ नृत्तं 2aतु</summary>
-
-नृत्तं 2aतु विविधं यत्र गीतं चातोद्य-संयुतम् ।  
-स्त्रियः पुंवच् च चेष्टन्ते सा ज्ञेया पुष्प-गण्डिका] ॥ १२८ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-128\. The plays (lit. poems) which contain [harsh], words like *cekrīḍita*[^mg21_149_149] is repulsive (lit. do not shine) like a courtezan in the company of a Brahmin bearing a Kamaṇḍalu.
-
-[^mg21_149_149]: Bhāsa actually uses the root of this verb in his Avi. (III.18.0).
-</details>
-
-<details><summary>मूलम्</summary>
-
-[^p070_m_2]नृत्तं 2aतु विविधं यत्र गीतं चातोद्यसंयुतम् ।  
-स्त्रियः पुंवच्च चेष्टन्ते सा ज्ञेया पुष्पगण्डिका] ।। १२८ ।।
-
-[^p070_m_2]: **नयमा**दिष्वयं पाठः 2aN. वृत्तं तु विवधं यत्र गीतं चावाद्यसंयुतम् । स्त्रियः पुंसश्च चेष्टन्ते सा ज्ञेया पुष्पगण्डिका ।। 3a N. यत्र चण्डातपो हतो
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
+स्त्रियः पुंवच्च चेष्टन्ते सा ज्ञेया पुष्पगण्डिका] ।। १२८ ।।*
 </details>
 </details>
 
@@ -6485,13 +6355,9 @@ Retrospect (*pūrva-vākya*)[^mg21_119_119] is to be understood as a reference t
 
 <details><summary>Manomohan Ghosh</summary>
 
-129\. O Brahmins, I have spoken about the Plot with its Segments and Limbs. I shall hereafter speak of the characteristics of the Styles.
+128\. The plays (lit. poems) which contain [harsh], words like *cekrīḍita*[^mg21_149_149] is repulsive (lit. do not shine) like a courtezan in the company of a Brahmin bearing a Kamaṇḍalu.
 
-Here ends chapter XXI of Bharata’s Nāṭyaśāstra, which treats of the Limbs of the Segments
-
-“anye tu, yaddhi nāṭakārthasya prakṛtibhūtamavamānotsāhābhyāṃ pratyaṅgaṃ parikortyate sa binduḥ | yathā rādhavābhyudaye keka?yāḥ pratyaṅkamutkīrtanam | veṇyāṃ ca kīrtyate draupadīkeśākarṣaṇam | utsāhe ca nāgānande jībhūtavāhanasya sarvāṅke kīrtanamiti | sa ca kāryasya samāptiṃ yāvay prarvatayitavyaḥ(?)” (159ff. 173ff.).
-
-There is a third view also; see NL. 183ff. But bindu literally means ‘semen’. Cf. “saraṇāṃ bindupātena jīvanaṃ bindudhāraṇāt”.
+[^mg21_149_149]: Bhāsa actually uses the root of this verb in his Avi. (III.18.0).
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6554,30 +6420,30 @@ There is a third view also; see NL. 183ff. But bindu literally means ‘semen’
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-4a
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-4a
-</details>
-</details>
-
 <pb n="071"/>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
+4a  
 अनिष्ठुरश्लक्ष्ण-पदं सम-वृत्तैर् अलङ्कृतम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Manomohan Ghosh</summary>
+
+129\. O Brahmins, I have spoken about the Plot with its Segments and Limbs. I shall hereafter speak of the characteristics of the Styles.
+
+Here ends chapter XXI of Bharata’s Nāṭyaśāstra, which treats of the Limbs of the Segments
+
+“anye tu, yaddhi nāṭakārthasya prakṛtibhūtamavamānotsāhābhyāṃ pratyaṅgaṃ parikortyate sa binduḥ | yathā rādhavābhyudaye keka?yāḥ pratyaṅkamutkīrtanam | veṇyāṃ ca kīrtyate draupadīkeśākarṣaṇam | utsāhe ca nāgānande jībhūtavāhanasya sarvāṅke kīrtanamiti | sa ca kāryasya samāptiṃ yāvay prarvatayitavyaḥ(?)” (159ff. 173ff.).
+
+There is a third view also; see NL. 183ff. But bindu literally means ‘semen’. Cf. “saraṇāṃ bindupātena jīvanaṃ bindudhāraṇāt”.
+</details>
+
 <details><summary>मूलम्</summary>
 
+4a  
 अनिष्ठुर[^p071_m_1]श्लक्ष्णपदं समवृत्तैरलङ्कृतम् ।
 
 [^p071_m_1]: **ड**--स्वल्प
@@ -6624,31 +6490,25 @@ There is a third view also; see NL. 183ff. But bindu literally means ‘semen’
 
 **समवृत्तैरि**त्यनेन वृत्तकृतवैचित्र्यं, **पुरुषभावाढ्य**मित्यनेन पात्रकृतमपि हेलाभावादि, एवं विशेषकृतं वैचित्र्यं  
 यत्र नाट्ये सौन्दर्यमस्तीति दर्शयन् गुणानामेवान्वयव्यतिरेकाभ्यां तत्र प्रभावं दर्शयति ।
-
-> **पाठान्तरम् (व्या, पु. 072, 4)**: दृशानितसौबकचक्र इति तालपत्रादर्शयोः ।
 </details>
 </details>
 
 <pb n="072"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १३१ पात्रम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पात्रं विभ्रष्ट-सङ्केतं सुव्यक्त-करणान् वितम् ।  
-प्राकृतैर् वचनैर्युक्तं विदुः सैन्धवकं बुधाः ॥ १३१ ॥
+पात्रं विभ्रष्ट-सङ्केतं सुव्यक्त-करणान्वितम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-[^p072_m_1]पात्रं विभ्रष्टसङ्केतं सुव्यक्तकरणान्वितम्[^p072_m_2] ।  
-[^p072_m_3]प्राकृतैर्वचनैर्युक्तं विदुः सैन्धवकं बुधाः ।। १३१ ।।
+[^p072_m_1]पात्रं विभ्रष्टसङ्केतं सुव्यक्तकरणान्वितम्[^p072_m_2] ।
 
 [^p072_m_1]: **ड**--पात्रं विस्मृत, **न**--रूपवाद्यादिसंयुक्तं
 
 [^p072_m_2]: **न**--आश्रयम्
-
-[^p072_m_3]: **य**--पाठ्यहीनं स्वभावोक्त्या
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -6679,6 +6539,26 @@ There is a third view also; see NL. 183ff. But bindu literally means ‘semen’
 
 जातावेकवचनम् ।
 
+> **पाठान्तरम् (व्या, पु. 072, 4)**: दृशानितसौबकचक्र इति तालपत्रादर्शयोः ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १३१ प्राकृतैर्</summary>
+
+प्राकृतैर् वचनैर्युक्तं विदुः सैन्धवकं बुधाः ॥ १३१ ॥* १३१a
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+[^p072_m_3]प्राकृतैर्वचनैर्युक्तं विदुः सैन्धवकं बुधाः ।। १३१ ।।* १३१a
+
+[^p072_m_3]: **य**--पाठ्यहीनं स्वभावोक्त्या
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
 तेन यत्र पात्राणि **प्राकृतैर्वचनैर्यु**क्तानि, अत एव  
 विभ्रष्टः संकेतविशेषः रसोचितः काक्व ध्याये कथितपूर्वः, स एष भ्रष्टात्मा भ्रंशं नीतः संकेतो यत्र, सुष्ठु व्यक्तिर्यतो  
 रसस्य तेनैव **करणेन** वीणावाद्यादिक्रिययान्वितं पात्रं **सैन्धवक**मिति विषयतद्वतोरभेदोपचारात् ।
@@ -6697,23 +6577,10 @@ There is a third view also; see NL. 183ff. But bindu literally means ‘semen’
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-* १३१a
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-* १३१a
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - १३२ १३२</summary>
 
 [रूप-वाद्यादि-संयुक्तं पाठ्येन च विवर्जितम् ।  
-नाट्यं हि तत् तु विज्ञेयं सैन्धवं नाट्यको-विदैः] ॥ १३२ ॥
+नाट्यं हि तत् तु विज्ञेयं सैन्धवं नाट्यको-विदैः] ॥ १३२ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -6721,22 +6588,9 @@ There is a third view also; see NL. 183ff. But bindu literally means ‘semen’
 <details><summary>मूलम्</summary>
 
 [^p072_m_4][रूपवाद्यादिसंयुक्तं पाठ्येन च विवर्जितम् ।  
-नाट्यं हि तत्तु विज्ञेयं सैन्धवं नाट्यकोविदैः] ।। १३२ ।।
+नाट्यं हि तत्तु विज्ञेयं सैन्धवं नाट्यकोविदैः] ।। १३२ ।।*
 
 [^p072_m_4]: **पा** दि मातृकासु पाठः *131a N reads: रूपनाट्यादिसंयुक्तमव्यक्तकरणाश्रयम् । धार्यं हीनस्वभावोत्त्या विदुः सेचनकं बुधाः ।।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
 </details>
 </details>
 
@@ -7081,9 +6935,7 @@ There is a third view also; see NL. 183ff. But bindu literally means ‘semen’
 स्वरसात्मनि हि [^p078_a_2]तद्वैचित्र्यांशः  
 प्रत्युत रसे सातिशयोपभोग इति शब्दतो **मुनेर**नुकारः[^p078_a_3] ।
 
-[^p078_a_2]: Kavi -- तद्वैचित्र्यै भूयसा मुनिना निरूपणं कृतम् । अतएव चालौकिको वैचित्र्यांशः
-
-    .....:
+[^p078_a_2]: Kavi -- तद्वैचित्र्यै भूयसा मुनिना निरूपणं कृतम् । अतएव चालौकिको वैचित्र्यांशः …
 
 [^p078_a_3]: Kavi -- मुनेरनुकारो, रसात्मा,
 
@@ -7147,7 +6999,6 @@ There is a third view also; see NL. 183ff. But bindu literally means ‘semen’
 <details><summary>मूलम्</summary>
 
 [^p078_m_1]एतेषां लास्यविधौ [^p078_m_2]विज्ञेयं लक्षणं प्रयोगज्ञैः ।  
-  
 तदिहैव तु यन्नोक्तं प्रसङ्गविनिवृत्तिहेतोस्तु[^p079_m_1] ।। १३८ ।।
 
 [^p078_m_1]: **ड.** एतद्वै
@@ -7403,7 +7254,7 @@ There is a third view also; see NL. 183ff. But bindu literally means ‘semen’
 <details open><summary>विश्वास-प्रस्तुतिः - १४८ १४८</summary>
 
 [1अनेक-शिल्प-जातानि नैक-कर्म-क्रियाणि2a च ।  
-तान्यशेषाणि रूपाणि कर्तव्यानि प्रयोक्तृभिः] ॥ १४८ ॥
+तान्यशेषाणि रूपाणि कर्तव्यानि प्रयोक्तृभिः] ॥ १४८ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -7411,26 +7262,13 @@ There is a third view also; see NL. 183ff. But bindu literally means ‘semen’
 <details><summary>मूलम्</summary>
 
 [1अनेकशिल्पजातानि [^p081_m_2]नैककर्मक्रियाणि2a च ।  
-[^p081_m_3]तान्यशेषाणि रूपाणि कर्तव्यानि प्रयोक्तृभिः] ।। १४८ ।।
+[^p081_m_3]तान्यशेषाणि रूपाणि कर्तव्यानि प्रयोक्तृभिः] ।। १४८ ।।*
 
 [^p081_m_2]: **ड**--ह्येककर्मकृतानि **च** --(**य**--रूप) 2aN. एकरूपकृतानि च
 
 [^p081_m_3]: **ड**--तानि शेषाणि
 
 > **पाठान्तरम् (पु. 081, 1)**: **ड**--यान्येव **य**--N यान्येक
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
 </details>
 </details>
 

@@ -303,9 +303,7 @@ title = "२७ सिद्ध्यध्यायः"
 
 [^p302_m_2]: **ट** --हासातिहासा
 
-[^p302_m_3]: **प**-हाहतेति च । भवेत्प्रवृद्धानन्दाया 3aN. पुलकैस्त्व थ रोमाञ्चैरभ्युत्थानाग्य्रसंभवैः चैल
-
-    ............:
+[^p302_m_3]: **प**-हाहतेति च । भवेत्प्रवृद्धानन्दाया 3aN. पुलकैस्त्व थ रोमाञ्चैरभ्युत्थानाग्य्रसंभवैः चैल …
 </details>
 </details>
 
@@ -696,10 +694,53 @@ title = "२७ सिद्ध्यध्यायः"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - २१ घातानतः परमहम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-घातानतः परमहं पर-युक्तान् संप्रवक्ष्यामि ।  
-[वैवर्ण्य चाचेष्टं विभ्रमितत्वं स्मृति-प्रमोहश् च ॥ २१ ॥
+घातानतः परमहं पर-युक्तान् संप्रवक्ष्यामि ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+घातानतः परमहं परयुक्तान् संप्रवक्ष्यामि ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २१ [वैवर्ण्य</summary>
+
+[वैवर्ण्य चाचेष्टं विभ्रमितत्वं स्मृति-प्रमोहश् च ॥ २१ ॥*
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+[वैवर्ण्य चाचेष्टं विभ्रमितत्वं स्मृतिप्रमोहश्च ।। २१ ।।*
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+एवं भेदात्क्रियते ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्य-वचनं च काव्यं तथाङ्ग-दोषो विहस्तत्वम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अन्यवचनं च काव्यं तथाङ्गदोषो विहस्तत्वम् ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २२ एते</summary>
+
+एते त्वात्म-समुत्था घाता ज्ञेया प्रयोगज्ञैः ॥ २२ ॥ ]*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -715,63 +756,7 @@ title = "२७ सिद्ध्यध्यायः"
 
 <details><summary>मूलम्</summary>
 
-घातानतः परमहं परयुक्तान् संप्रवक्ष्यामि ।  
-[वैवर्ण्य चाचेष्टं विभ्रमितत्वं स्मृतिप्रमोहश्च ।। २१ ।।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-एवं भेदात्क्रियते ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - २२ अन्यवचनं च</summary>
-
-अन्य-वचनं च काव्यं तथाङ्ग-दोषो विहस्तत्वम् ।  
-एते त्वात्म-समुत्था घाता ज्ञेया प्रयोगज्ञैः ॥ २२ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-22\. Blemishes created by an enemy[^mg27_20_20] are considered by the wise to be due to jealousy, hostility [to the party injured], or being partial [to the party’s enemy], or receiving bribe from the latter (*arthabheda*)[^mg27_21_21].
-
-[^mg27_20_20]: See above 20 note 2.
-
-[^mg27_21_21]: It seems that the leaders of actors did not scruple even to bribe individual spectators to gain their ends.
-</details>
-
-<details><summary>मूलम्</summary>
-
-अन्यवचनं च काव्यं तथाङ्गदोषो विहस्तत्वम् ।  
-एते त्वात्मसमुत्था घाता ज्ञेया प्रयोगज्ञैः ।। २२ ।।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-]*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-]*
+एते त्वात्मसमुत्था घाता ज्ञेया प्रयोगज्ञैः ।। २२ ।।]*
 </details>
 </details>
 
@@ -787,11 +772,11 @@ title = "२७ सिद्ध्यध्यायः"
 
 <details><summary>Manomohan Ghosh</summary>
 
-23\. Blemishes resulting from portents (*autpātika*) are those due to earthquake, storm, the falling of meteors and the like[^mg27_22_22].
+22\. Blemishes created by an enemy[^mg27_20_20] are considered by the wise to be due to jealousy, hostility [to the party injured], or being partial [to the party’s enemy], or receiving bribe from the latter (*arthabheda*)[^mg27_21_21].
 
-[^mg27_22_22]: It is possible that due to superstitious fear arising from an appearance of these natural phenomena confusion occurred during the performance.
+[^mg27_20_20]: See above 20 note 2.
 
-I shall now describe Blemishes arising from the actors themselves (*ātma-samuttha*).
+[^mg27_21_21]: It seems that the leaders of actors did not scruple even to bribe individual spectators to gain their ends.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -819,15 +804,11 @@ I shall now describe Blemishes arising from the actors themselves (*ātma-samutt
 
 <details><summary>Manomohan Ghosh</summary>
 
-24-25. Unnaturalness [in the acting], wrong movement [of the actors], unsuitability of a role [to an actor] (*vibhūmikatva*)[^mg27_23_23], loss of memory [of the actors], speaking other words[^mg27_24_24] (*anyavacana* i.e. those not in the play), [actor’s] cry of distress[^mg27_25_25], want of proper hand movements (*vihastatva*), falling off of the crown and other ornaments, detects in playing the drums, shyness in of speech, laughing too much and crying too much, are to be taken as obstruction to Success[^mg27_26_26].
+23\. Blemishes resulting from portents (*autpātika*) are those due to earthquake, storm, the falling of meteors and the like[^mg27_22_22].
 
-[^mg27_23_23]: Cf. Ag.
+[^mg27_22_22]: It is possible that due to superstitious fear arising from an appearance of these natural phenomena confusion occurred during the performance.
 
-[^mg27_24_24]: Cf. Ag.
-
-[^mg27_25_25]: Cf. Ag.
-
-[^mg27_26_26]: 25 a stands cencelled.
+I shall now describe Blemishes arising from the actors themselves (*ātma-samuttha*).
 </details>
 
 <details><summary>मूलम्</summary>
@@ -848,6 +829,19 @@ I shall now describe Blemishes arising from the actors themselves (*ātma-samutt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+24-25. Unnaturalness [in the acting], wrong movement [of the actors], unsuitability of a role [to an actor] (*vibhūmikatva*)[^mg27_23_23], loss of memory [of the actors], speaking other words[^mg27_24_24] (*anyavacana* i.e. those not in the play), [actor’s] cry of distress[^mg27_25_25], want of proper hand movements (*vihastatva*), falling off of the crown and other ornaments, detects in playing the drums, shyness in of speech, laughing too much and crying too much, are to be taken as obstruction to Success[^mg27_26_26].
+
+[^mg27_23_23]: Cf. Ag.
+
+[^mg27_24_24]: Cf. Ag.
+
+[^mg27_25_25]: Cf. Ag.
+
+[^mg27_26_26]: 25 a stands cencelled.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1269,27 +1263,18 @@ I shall now describe Blemishes arising from the actors themselves (*ātma-samutt
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ४० नालेख्यो</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नालेख्यो बहुदिनजः सर्व-गतो ऽव्यक्त-लक्षण-विशेषः ।  
-यस्त्वेकदिवस-जातस् स प्रत्यवरो ऽपि लेख्यस् स्यात् ॥ ४० ॥
+नालेख्यो बहुदिनजः सर्व-गतो ऽव्यक्त-लक्षण-विशेषः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Manomohan Ghosh</summary>
-
-40\. After the putting down of the Jarjara [by the Director] in a dramatic production, the Assessors (*prāśnika*) should always achieve in due manner the accuracy of timing and of recording [of Blemishes as well as goods points].
-</details>
-
 <details><summary>मूलम्</summary>
 
-[^p309_m_1]नालेख्यो बहुदिनजः सर्वगतोऽव्यक्तलक्षणविशेषः ।  
-यस्त्वेकदिवसजातस्स प्रत्यवरोऽपि[^p309_m_2] लेख्यस्स्यात् ।। ४० ।।
+[^p309_m_1]नालेख्यो बहुदिनजः सर्वगतोऽव्यक्तलक्षणविशेषः ।
 
 [^p309_m_1]: **प** --सिद्धिर्वा घातो वा सर्वगतोध्यक्ष लक्षणो बहुशः
-
-[^p309_m_2]: **प**--रोऽहि । **भ**-- सोल्पतरत्वान्न
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -1310,16 +1295,23 @@ I shall now describe Blemishes arising from the actors themselves (*ātma-samutt
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४० यस्त्वेकदिवसजातस्</summary>
 
-*
+यस्त्वेकदिवस-जातस् स प्रत्यवरो ऽपि लेख्यस् स्यात् ॥ ४० ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Manomohan Ghosh</summary>
+
+40\. After the putting down of the Jarjara [by the Director] in a dramatic production, the Assessors (*prāśnika*) should always achieve in due manner the accuracy of timing and of recording [of Blemishes as well as goods points].
+</details>
+
 <details><summary>मूलम्</summary>
 
-*
+यस्त्वेकदिवसजातस्स प्रत्यवरोऽपि[^p309_m_2] लेख्यस्स्यात् ।। ४० ।।*
+
+[^p309_m_2]: **प**--रोऽहि । **भ**-- सोल्पतरत्वान्न
 </details>
 </details>
 
@@ -2870,7 +2862,7 @@ I shall now describe Blemishes arising from the actors themselves (*ātma-samutt
 
 <details open><summary>विश्वास-प्रस्तुतिः - १०४ एतद् उक्तम्</summary>
 
-एतद् उक्तं द्विज-श्रेष्ठाः सिद्धीनां लक्षणं मया ।  
+एतद् उक्तं द्विजश्रेष्ठाः सिद्धीनां लक्षणं मया ।  
 अत ऊर्ध्वं प्रवक्ष्याम्यातोद्यानां1aच विकल्पनम् ॥ १०४ ॥
 </details>
 

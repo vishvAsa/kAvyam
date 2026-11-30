@@ -863,6 +863,14 @@ paśya vilāsini kuñjaram etaṃ dodhaka-vṛttam ayaṃ prakaroti \|\|
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Manomohan Ghosh</summary>
+
+32\. tvaṃ durṇirīkṣyā durita-svabhāvā duḥkhaika-sādhyā kaṭhinaika-bhāvā \|  
+sarvāsv-avasthāsu ca kāma-tantre yogyāsi kiṃ vā bahunendravajrā \|\|
+
+*Tr*. You are hard to be looked at, have a troublesome nature, are difficult to be won over, and you have an unmixed (lit, one) hard feeling, and in the practice of love, you are unfit (*ayogyā*) at every stage; and in short you are [like] the thunder-bolt of Indra.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [त्रीण्यादौ यदि हि गुरूणि स्यु--  
@@ -874,29 +882,9 @@ paśya vilāsini kuñjaram etaṃ dodhaka-vṛttam ayaṃ prakaroti \|\|
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३३ यथा अस्मिंस्ते</summary>
 
-यथा-
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-32\. tvaṃ durṇirīkṣyā durita-svabhāvā duḥkhaika-sādhyā kaṭhinaika-bhāvā \|  
-sarvāsv-avasthāsu ca kāma-tantre yogyāsi kiṃ vā bahunendravajrā \|\|
-
-*Tr*. You are hard to be looked at, have a troublesome nature, are difficult to be won over, and you have an unmixed (lit, one) hard feeling, and in the practice of love, you are unfit (*ayogyā*) at every stage; and in short you are [like] the thunder-bolt of Indra.
-</details>
-
-<details><summary>मूलम्</summary>
-
-यथा-
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ३३ अस्मिंस्ते</summary>
-
+यथा-  
 अस्मिंस्ते शिरसि तदा कान्ते वैडूर्य-स्फटिक-सुवर्णाढ्ये ।  
 शोभां स्वां न वहति तां बद्धा सुश्लिष्टा कुवलयमालेयम् ॥ ३३
 </details>
@@ -910,6 +898,8 @@ sarvāsv-avasthāsu ca kāma-tantre yogyāsi kiṃ vā bahunendravajrā \|\|
 
 <details><summary>मूलम्</summary>
 
+यथा-  
+  
 अस्मिंस्ते [^p256_m_8]शिरसि तदा कान्ते वैडूर्यस्फटिकसुवर्णाढ्ये ।  
 शोभां स्वां न वहति तां बद्धा सुश्लिष्टा कुवलयमालेयम् ॥ ३३
 
@@ -959,6 +949,11 @@ amī guṇā rūpa-guṇānurūpā bhavanti te kiṃ tvam upendra-vajrā \|\|
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Manomohan Ghosh</summary>
+
+33\. [The metre with] the feet of eleven syllables of which the first, the third, the seventh, the ninth and the last are heavy [and the rest light] is called Rathoddhatā. Example:
+</details>
+
 <details><summary>मूलम्</summary>
 
 [र्जौ त्रिकौ हि पादगौ तु यस्या  
@@ -976,26 +971,9 @@ amī guṇā rūpa-guṇānurūpā bhavanti te kiṃ tvam upendra-vajrā \|\|
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३६ यथा1b नैव</summary>
 
-यथा1b--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-33\. [The metre with] the feet of eleven syllables of which the first, the third, the seventh, the ninth and the last are heavy [and the rest light] is called Rathoddhatā. Example:
-</details>
-
-<details><summary>मूलम्</summary>
-
-यथा1b--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ३६ नैव ते</summary>
-
+यथा1b--  
 नैव ते ऽस्ति संगमो मनुष्यैर् नापि काम-भोग-चिह्नम् अन्यत् ।  
 गर्भिणीव दृश्यसे ह्यनार्ये किं मयूर-सारिणी त्वम् एवम् ॥ ३६
 </details>
@@ -1014,17 +992,15 @@ yat palāyana-parāyaṇasya te yāti dhūlir adhunā rathoddhatā \|\|
 
 <details><summary>मूलम्</summary>
 
+यथा1b--  
+  
+  
 नैव तेऽस्ति संगमो मनुष्यैर्नापि कामभोगचिह्नमन्यत् ।  
 [^p257_m_2]गर्भिणीव दृश्यसे ह्यनार्ये किं मयूरसारिणी त्वमेवम्[^p257_m_3] ॥ ३६
 
 [^p257_m_2]: **ब**--गर्भिणीति **द**--गर्भिणी च **भ**--गर्भिणी च जायसे
 
 [^p257_m_3]: **ड**-- त्वमेव
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-मयूरवद्व्याकोचमस्याः, मयूरीभिर्वा (सारी) गतिविशेषो भवतीत्याहुः ।
 </details>
 </details>
 
@@ -1046,34 +1022,17 @@ yat palāyana-parāyaṇasya te yāti dhūlir adhunā rathoddhatā \|\|
 आद्यं चतुर्थमन्त्यं च सप्तमं दशमं तथा ।  
 गुरूणि त्रैष्टुभे पादे यत्र स्युर्दोधकं तु तत् ॥ ३७
 </details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+मयूरवद्व्याकोचमस्याः, मयूरीभिर्वा (सारी) गतिविशेषो भवतीत्याहुः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 [भौ तु भगाविति यस्य गणाः स्युः स्याच् च यतिस्त्रिचतुर्भिरथ त्रैष्टुभम् एव हि तत्-खलु  
 नाम्ना दोधक-वृत्तम् इति प्रवदन्ति ॥]
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-[भौ तु भगाविति यस्य गणाः स्युः [^p257_m_4]स्याच्चयतिस्त्रिचतुर्भिरथ त्रैष्टुभमेव हि तत्खलु  
-नाम्ना दोधकवृत्तमिति प्रवदन्ति ॥]
-
-[^p257_m_4]: **द** N--पाठवशाच्च गतिस्खलिता स्यात्
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-मन्दं मन्दं दोधकेन  
-गीयमानं वृत्तं दोधकवृत्तम् ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यथा-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1088,12 +1047,16 @@ yat palāyana-parāyaṇasya te yāti dhūlir adhunā rathoddhatā \|\|
 
 <details><summary>मूलम्</summary>
 
-यथा-
+[भौ तु भगाविति यस्य गणाः स्युः [^p257_m_4]स्याच्चयतिस्त्रिचतुर्भिरथ त्रैष्टुभमेव हि तत्खलु  
+नाम्ना दोधकवृत्तमिति प्रवदन्ति ॥]
+
+[^p257_m_4]: **द** N--पाठवशाच्च गतिस्खलिता स्यात्
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ३९ प्रस्खलिताग्रपदप्रविचारम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३९ यथा</summary>
 
+यथा-  
 प्रस्खलिताग्रपद-प्रविचारं  
 मत्त-विघूर्णित-गात्र-विलासम्  
 पश्य विलासिनि कुञ्जरमेतं  
@@ -1109,6 +1072,9 @@ yat palāyana-parāyaṇasya te yāti dhūlir adhunā rathoddhatā \|\|
 
 <details><summary>मूलम्</summary>
 
+यथा-  
+  
+  
 [^p257_m_5]प्रस्खलिताग्रपदप्रविचारं  
 मत्तविघूर्णितगात्रविलासम्[^p257_m_6]  
 पश्य विलासिनि कुञ्जरमेतं  
@@ -1119,6 +1085,12 @@ yat palāyana-parāyaṇasya te yāti dhūlir adhunā rathoddhatā \|\|
 [^p257_m_6]: **ड**--विनम्रम्
 
 [^p257_m_7]: **ड**-- वृत्तगतिं ।
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+मन्दं मन्दं दोधकेन  
+गीयमानं वृत्तं दोधकवृत्तम् ।
 </details>
 </details>
 
@@ -1340,21 +1312,9 @@ kāmasyāpīdaṃ kāmam āhartu-kāmaṃ kāntyā tvaṃ kānte candra-lekheva 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४७ यथा किम्</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ४७ किं त्वया</summary>
-
+यथा--  
 किं त्वया सुभट दूर-वर्जितं  
 नात्मनो न सुहृदां प्रियं कृतम् ।  
 यत् पलायन-परायणस्य ते  
@@ -1370,6 +1330,8 @@ kāmasyāpīdaṃ kāmam āhartu-kāmaṃ kāntyā tvaṃ kānte candra-lekheva 
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
 किं त्वया[^p259_m_4] सुभट दूरवर्जितं[^p259_m_5]  
 नात्मनो न [^p259_m_6]सुहृदां प्रियं कृतम् ।  
 यत्पलायनपरायणस्य ते  
@@ -1444,21 +1406,9 @@ yadi kasya cid yuvatir asti sukhā pramitākṣarā sa hi pumān jayati \|\|
 
 <pb n="260"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५० यथा1a अद्य</summary>
 
-यथा1a--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा1a--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ५० अद्य मे</summary>
-
+यथा1a--  
 अद्य मे सफलम् आयत-नेत्रे  
 जीवितं मदन-संश्रय-भावम् ।  
 आगतासि भवनं मम यस्मा--  
@@ -1477,6 +1427,9 @@ tathā ca paśyāmy-aham adya sā dhruvaṃ kṣaṇena vaṃśastha-gatiṃ kar
 
 <details><summary>मूलम्</summary>
 
+यथा1a--  
+  
+  
 अद्य मे सफलमायतनेत्रे  
 जीवितं मदनसंश्रयभावम्[^p260_m_1] ।  
 आगतासि [^p260_m_2]भवनं मम [^p260_m_3]यस्मा--  
@@ -1595,6 +1548,16 @@ varatanuḥ pratata-pluta-sarpaṇair anukaroti gatair hariṇa-plutam \|\|
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Manomohan Ghosh</summary>
+
+54\. karaja-pada-vibhūṣita yathā tvaṃ sudati daśana-vikṣatādharā ca \|  
+gatir api caraṇāvalagna-mandā tvam asi mṛga-samākṣi kāmadattā \|\|
+
+*Tr*. O fair lady[^mg16_26_26], you have been adorned with the marks of nails, your lips have been bitten by teeth, and your gait also is faltering and slow. It seems, O deer-eyed one, that you have given [yourself up] to [the enjoyment of] love.
+
+[^mg16_26_26]: Sudati—O fair-toothed one.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [यदि सोऽत्र भवेत्तु समुद्रसम--  
@@ -1608,31 +1571,9 @@ varatanuḥ pratata-pluta-sarpaṇair anukaroti gatair hariṇa-plutam \|\|
 
 <pb n="261"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५५ यथा किम्</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-54\. karaja-pada-vibhūṣita yathā tvaṃ sudati daśana-vikṣatādharā ca \|  
-gatir api caraṇāvalagna-mandā tvam asi mṛga-samākṣi kāmadattā \|\|
-
-*Tr*. O fair lady[^mg16_26_26], you have been adorned with the marks of nails, your lips have been bitten by teeth, and your gait also is faltering and slow. It seems, O deer-eyed one, that you have given [yourself up] to [the enjoyment of] love.
-
-[^mg16_26_26]: Sudati—O fair-toothed one.
-</details>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ५५ किम् इदम्</summary>
-
+यथा--  
 किम् इदं कपटाश्रय-दुर्विषहं  
 बहु-शाठ्यम् अथोल्बण-रूक्ष-कथम् ।  
 स्वजन-प्रिय-सज्जन-भेद-करं  
@@ -1650,6 +1591,8 @@ gatir api caraṇāvalagna-mandā tvam asi mṛga-samākṣi kāmadattā \|\|
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
 किमिदं कपटाश्रयदुर्विषहं  
 [^p261_m_1]बहुशाठ्यमथोल्बणरूक्षकथम्[^p261_m_2] ।  
 [^p261_m_3]स्वजनप्रियसज्जनभेदकरं  
@@ -1698,38 +1641,6 @@ mameyaṃ matir sarvaṃ lokam ālokya jagaty-aprameyāsi sṛṣṭā vidhātr�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
-
-[र्यौ त्रिकौ तथान्यौ यदि खलु पादे  
-षड्भिरेव वर्णैर्यदि च यतिः स्यात् ।  
-नित्यसंनिविष्टा जगतिविधाने  
-नामतः प्रसिद्धा कुमुदनिभा सा ॥] ५७
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यथा-
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा-
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ५८ मन्मथेन विद्धा</summary>
-
-मन्मथेन विद्धा सललित-भावा  
-नृत्त-गीत-योगा प्रविक-सिताक्षी ।  
-निन्द्यमद्या किं त्वं विगलित-शोभा  
-चन्द्र-पाद-युक्ता कुमुदवती च ॥ ५८
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
 <details><summary>Manomohan Ghosh</summary>
 
 57\. [The metre with] the feet of twelve syllables of which the second, the fifth, the eighth and the eleventh are light [and the rest heavy], is called Padminī[^mg16_28_28]. Example:
@@ -1739,25 +1650,20 @@ mameyaṃ matir sarvaṃ lokam ālokya jagaty-aprameyāsi sṛṣṭā vidhātr�
 
 <details><summary>मूलम्</summary>
 
-[^p261_m_5]मन्मथेन विद्धा सललितभावा  
-नृत्तगीतयोगा प्रविकसिताक्षी ।  
-निन्द्यमद्या किं त्वं विगलितशोभा  
-चन्द्रपादयुक्ता कुमुदवती च ॥ ५८
-
-[^p261_m_5]: **ब** N --कामबाणविद्धा किमसि नतभ्रु शीतपाद्दग्धा नवनलिनीव (मृदुकमलिनीव--**ड**) पाण्डुवक्र शोभा कथमसि जाता (कथमपि--**न**) अग्रतः सखीनां कुमुदनिभा त्वम् ।
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-(मन्मथेनेति) नृत्तगीतयुक्ता न भवसीति संबन्धः ।
+[र्यौ त्रिकौ तथान्यौ यदि खलु पादे  
+षड्भिरेव वर्णैर्यदि च यतिः स्यात् ।  
+नित्यसंनिविष्टा जगतिविधाने  
+नामतः प्रसिद्धा कुमुदनिभा सा ॥] ५७
 </details>
 </details>
 
-<pb n="262"/>
+<details open><summary>विश्वास-प्रस्तुतिः - ५८ यथा मन्मथेन</summary>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-मतान्तरे-
+यथा-  
+मन्मथेन विद्धा सललित-भावा  
+नृत्त-गीत-योगा प्रविक-सिताक्षी ।  
+निन्द्यमद्या किं त्वं विगलित-शोभा  
+चन्द्र-पाद-युक्ता कुमुदवती च ॥ ५८
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1774,12 +1680,27 @@ keśa-patrac-chadā cakravāka-stanī padminīva priye bhāsī me sarvadā \|\|
 
 <details><summary>मूलम्</summary>
 
-मतान्तरे-
+यथा-  
+  
+[^p261_m_5]मन्मथेन विद्धा सललितभावा  
+नृत्तगीतयोगा प्रविकसिताक्षी ।  
+निन्द्यमद्या किं त्वं विगलितशोभा  
+चन्द्रपादयुक्ता कुमुदवती च ॥ ५८
+
+[^p261_m_5]: **ब** N --कामबाणविद्धा किमसि नतभ्रु शीतपाद्दग्धा नवनलिनीव (मृदुकमलिनीव--**ड**) पाण्डुवक्र शोभा कथमसि जाता (कथमपि--**न**) अग्रतः सखीनां कुमुदनिभा त्वम् ।
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+(मन्मथेनेति) नृत्तगीतयुक्ता न भवसीति संबन्धः ।
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ५९ यदि खलु</summary>
+<pb n="262"/>
 
+<details open><summary>विश्वास-प्रस्तुतिः - ५९ मतान्तरे यदि</summary>
+
+मतान्तरे-  
 यदि खलु पादे न्यौ त्रिकौ यथा र्यौ  
 यतिर् अपि वर्णैः षड्भिरेव चेत् स्यात् ।  
 जगति-विधाने नित्य-संनिविष्टा  
@@ -1797,6 +1718,8 @@ keśa-patrac-chadā cakravāka-stanī padminīva priye bhāsī me sarvadā \|\|
 
 <details><summary>मूलम्</summary>
 
+मतान्तरे-  
+  
 [^p262_m_1]यदि खलु पादे न्यौ त्रिकौ यथा र्यौ  
 यतिरपि वर्णैः षड्भिरेव चेत्स्यात् ।  
 जगतिविधाने नित्यसंनिविष्टा  
@@ -1806,23 +1729,11 @@ keśa-patrac-chadā cakravāka-stanī padminīva priye bhāsī me sarvadā \|\|
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६० यथा कुमुदनिभा</summary>
 
-यथा-
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा-
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ६० कुमुदनिभा त्वम्</summary>
-
+यथा-  
 कुमुद-निभा त्वं काम-बाण-विद्धा  
-किमसि नतभ्रूः शीत-वात-दग्धा ।  
+किम् असि नतभ्रूः शीतवातदग्धा ।  
 मृदुनलिनीवा-पाण्डु-वक्त्र-शोभा  
 कथम् अपि जाता ह्यग्रतः सखीनाम् ॥ ६०
 </details>
@@ -1841,6 +1752,8 @@ samada-gati-vilāsaiḥ kāminīnāṃ kathayati paṭu-vṛttaṃ madhu-māsa�
 
 <details><summary>मूलम्</summary>
 
+यथा-  
+  
 कुमुदनिभा त्वं कामबाणविद्धा  
 किमसि नतभ्रूः शीतवातदग्धा ।  
 मृदुनलिनीवापाण्डुवक्त्रशोभा  
@@ -1929,23 +1842,11 @@ acintayanty-abhinava-varṣa-vidyutas tvam āgatā sutanu yathā prabhāvatī \|
 
 <pb n="263"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६४ यथा स्मितभाषिणी</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ६४ स्मितभाषिणी</summary>
-
+यथा--  
 स्मितभाषिणी ह्यचपलापरुषा  
-निभृतापवाद-विमुखी सततम् ।  
+निभृतापवादविमुखी सततम् ।  
 अपि कस्यचिद् युवतिर् अस्ति सुखा  
 प्रमिताक्षरा स हि पुमान् जयति ॥ ६४
 </details>
@@ -1962,6 +1863,8 @@ nānāṅgair harasi manāṃsi kāmukānāṃ suvyaktam hy-atijagatī praharṣ
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
 [^p263_m_1]स्मितभाषिणी ह्यचपलापरुषा  
 [^p263_m_2]निभृतापवादविमुखी सततम्[^p263_m_3] ।  
 अपि कस्यचिद्युवतिरस्ति सुखा  
@@ -2095,23 +1998,9 @@ nāgāvataṃsaka-vibhūṣita-karṇa-pāśā sāksād vasanta-tilakeva vibhāt
 
 <pb n="264"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६९ यथा</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-
-> **पाठान्तरम् (पु. 264, *)**: **मधुसूदनी;** भवत्पारुष्यं वाक्यं तदीयया--Kavi
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ६९ परुषवाक्यकशाभिहता</summary>
-
+यथा--  
 परुषवाक्यक-शाभिहता त्वया  
 भय-विलोकन-पार्श्व2aनिरीक्षणा ।  
 वर-तनुः प्रततप्लुतसर्पणै--  
@@ -2127,6 +2016,9 @@ nāgāvataṃsaka-vibhūṣita-karṇa-pāśā sāksād vasanta-tilakeva vibhāt
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
+  
 परुषवाक्य[^p264_m_1]कशाभिहता त्वया  
 भयविलोकनपार्श्व2aनिरीक्षणा[^p264_m_2] ।  
 वरतनुः प्रततप्लुतसर्पणै--  
@@ -2137,6 +2029,8 @@ nāgāvataṃsaka-vibhūṣita-karṇa-pāśā sāksād vasanta-tilakeva vibhāt
 [^p264_m_2]: **भ**--निरीक्षणपार्श्वविलोकनैः 2a: N: निरीक्षणैः
 
 [^p264_m_3]: **भ**--प्रकृरुते प्रगतं हरिणप्लुता 3 a: N:गतं हरिणप्लुतां
+
+> **पाठान्तरम् (पु. 264, *)**: **मधुसूदनी;** भवत्पारुष्यं वाक्यं तदीयया--Kavi
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -2256,7 +2150,6 @@ hā hā kaṣṭaṃ kim idam-iti no vedmi mūḍho vyaktaṃ krodhāc-charabha-
 
 न ते काचिदन्या समा दृश्यते स्त्री  
 13नृलोके विशिष्टा गुणैरद्वितीयैः ।  
-  
 त्रिलोक्यां गुणाग्र्यान् समाहृत्य सर्वान्  
 जगत्यप्रमेयासि सृष्टा1a विधात्रा ।। ७३
 </details>
@@ -2289,8 +2182,7 @@ kim-iha bahubhir-uktair yā mamaiṣā hṛdisthā tvam-asi madhura-vākyā devi
 
 [रास्त्रिकाः सागराख्या निविष्टा यदा  
 स्यात् त्रिके च त्रिके युक्त-रूपा यतिः ।  
-सन्निविष्टा जगत्यास्ततस्सा बुधै-  
-र्नामतश्चापि संकीर्त्यते पद्मिनी॥] ७५
+सन्निविष्टा जगत्यास्ततस्सा बुधैर् नामतश्चापि संकीर्त्यते पद्मिनी॥] ७५
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2420,6 +2312,11 @@ aho ślāghyaṃ vṛttaṃ pravara-lalitaṃ kāma ceṣṭam \|\|
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Manomohan Ghosh</summary>
+
+79\. [The metre with] the feet of seventeen syllables of which the second, the third, the fourth, the fifth, and sixth, the twelfth, the thirteenth and the last are heavy [and the rest light], is called Śikhariṇī. Example:
+</details>
+
 <details><summary>मूलम्</summary>
 
 भवति च जगतीस्थः सर्वदासौ1a  
@@ -2431,26 +2328,9 @@ aho ślāghyaṃ vṛttaṃ pravara-lalitaṃ kāma ceṣṭam \|\|
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ८० यथा</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-79\. [The metre with] the feet of seventeen syllables of which the second, the third, the fourth, the fifth, and sixth, the twelfth, the thirteenth and the last are heavy [and the rest light], is called Śikhariṇī. Example:
-</details>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ८० उपवनसलिलानाम्</summary>
-
+यथा--  
 उपवन-सलिलानां बालपद्मै--  
 र्भ्रमर-पर-शृताना2 कण्ठनादैः ।  
 ,4aमद्-अनमदविलासैः5 कामिनीनां  
@@ -2471,6 +2351,8 @@ stanābhyāṃ tuṅgābhyāṃ śikhariṇi-nibhā bhāsidayite \|\|
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
 [^p266_m_star]उपवनसलिलानां बालपद्मै--  
 र्भ्रमरपरशृताना2 कण्ठनादैः[^p266_m_3] ।  
 [^p266_m_4],4aमदनमदविलासैः5 कामिनीनां  
@@ -2513,21 +2395,9 @@ stanābhyāṃ tuṅgābhyāṃ śikhariṇi-nibhā bhāsidayite \|\|
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ८२ यथा कथम्</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ८२ कथं न्विदम्</summary>
-
+यथा--  
 कथं न्विदं कमल-विशाल-लोचने  
 गृहं घनैः पिहित-करे दिवाकरे ।  
 अचिन्त्ययन्त्यभिनववर्षविद्युत--  
@@ -2548,6 +2418,8 @@ vrṣabha-lalitaṃ citraṃ vṛttaṃ karoti ca śāḍvale \|\|
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
 [^p266_m_9]कथं न्विदं कमलविशाललोचने  
 गृहं घनैः [^p266_m_10]पिहितकरे दिवाकरे ।  
 [^p266_m_11]अचिन्त्ययन्त्यभिनववर्षविद्युत--  
@@ -2589,21 +2461,9 @@ vrṣabha-lalitaṃ citraṃ vṛttaṃ karoti ca śāḍvale \|\|
 
 <pb n="267"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ८४ यथा</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ८४ भावस्थैर्मधुर्</summary>
-
+यथा--  
 भावस्थैर्मधुर् अकथैः सुभाषितैस्त्वं  
 साटोपस्खलित-विलम्बितैर् गतैश् च ।  
 शोभाढ्यैर् हरसि मनांसि कामुकानां  
@@ -2624,6 +2484,9 @@ vyaktaṃ kānte kamala-nilayā śrīdharevāti bhāsi \|\|
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
+  
 भावस्थैर्मधुरकथैः[^p267_m_1] सुभाषितैस्त्वं  
 साटोपस्खलितविलम्बितैर्गतैश्च ।  
 [^p267_m_2]शोभाढ्यैर्हरसि मनांसि कामुकानां[^p267_m_3]  
@@ -2663,22 +2526,10 @@ Example:
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ८६ यथा</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ८६ विद्युन्नद्धाः</summary>
-
-विद्युन्नद्धाः सेन्द्र-धनूरञ्जित-देहा  
+यथा--  
+विद्य्-उन्नद्धाः सेन्द्र-धनूरञ्जित-देहा  
 वा तोद्धूताः श्वेत-बलाका-कृत-शोभाः ।  
 एते मेघा गर्जित-नादोज्ज्वल-चिह्नाः  
 प्रावृटकालं मत्त-मयूराः कथयन्ति ॥ ८६
@@ -2698,6 +2549,8 @@ sundari vaṃśa-patra-patitaṃ punar-api kurute \|\|
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
 विद्युन्नद्धाः [^p267_m_6]सेन्द्रधनूरञ्जितदेहा  
 वातोद्धूताः श्वेतबलाकाकृतशोभाः[^p267_m_7] ।  
 एते मेघा गर्जितनादोज्ज्वलचिह्नाः[^p267_m_8]  
@@ -2765,7 +2618,6 @@ madena vivaśā vilambita-gatiḥ kṛtā tvaṃ priye \|\|
 
 चित्रैर्वसन्तकुसमैः [^p267_m_10]कृतकेशहस्ता  
 स्रग्दाममाल्यरचनासुविभूषिताङ्गी ।  
-  
 [^p268_m_1]नानावतंसकविभूषितकर्णपाशा  
 साक्षाद्वसन्ततिलकेव विभाति नारी ।। ८८
 
@@ -2952,19 +2804,7 @@ vṛttaṃ te ripu-ghāti bhāti samare śārdūla-vikrīḍitam \|\|
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
+यथा--  
 न खलु तव कदाचित् क्रोध-ताम्रायता-क्षं  
 भ्रु-कुटि-वलित-भङ्गं दृष्ट-पूर्वं मयास्यम् ।
 </details>
@@ -2973,6 +2813,9 @@ vṛttaṃ te ripu-ghāti bhāti samare śārdūla-vikrīḍitam \|\|
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
+  
 न खलु [^p269_m_1]तव कदाचित्क्रोधताम्रायताक्षं  
 भ्रुकुटिवलितभङ्गं[^p269_m_2] दृष्टपूर्वं [^p269_m_3]मयास्यम् ।
 
@@ -3052,20 +2895,8 @@ vṛttaṃ te ripu-ghāti bhāti samare śārdūla-vikrīḍitam \|\|
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथा9a--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा9a--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-तोय-धरैः सुधीरघन-पटु-पटहरवैः  
+यथा9a--  
+तोय-धरैः सुधीरघन-पटुपटहरवैः  
 सर्जक-दम्बनीपकुटजकुसुमसुरभिः ।
 </details>
 
@@ -3073,6 +2904,8 @@ vṛttaṃ te ripu-ghāti bhāti samare śārdūla-vikrīḍitam \|\|
 
 <details><summary>मूलम्</summary>
 
+यथा9a--  
+  
 तोयधरैः सुधीरघनपटुपटहरवैः[^p269_m_10]  
 सर्जकदम्बनीपकुटजकुसुमसुरभिः ।
 
@@ -3161,19 +2994,7 @@ sarvasmin martya-loke varatanu vihitāsyekā suvadanā \|\|
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
+यथा--  
 नखालीढं गात्रं दश-नख-चितं चोष्ठगण्डं  
 शिरः पुष्पोन् मिश्रं प्रविलुलित केशालकन्तम् ।
 </details>
@@ -3192,6 +3013,8 @@ vāsantaiḥ puṣpa-vṛndair naravara vasudhā sragdarevādya bhāti \|\|
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
 नखालीढं गात्रं दशनखचितं [^p270_m_1]चोष्ठगण्डं  
 शिरः पुष्पोन्मिश्रं प्रविलुलित [^p270_m_2]केशालकन्तम् ।
 
@@ -3263,19 +3086,7 @@ vāsantaiḥ puṣpa-vṛndair naravara vasudhā sragdarevādya bhāti \|\|
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
+यथा--  
 महानद्या भोगं पुलिनम् इव ते भाति जघनं  
 तथास्यं नेत्राभ्यां भ्रमर-सहितं पङ्कजम् इव ।
 </details>
@@ -3284,6 +3095,8 @@ vāsantaiḥ puṣpa-vṛndair naravara vasudhā sragdarevādya bhāti \|\|
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
 महानद्या भोगं[^p270_m_7] पुलिनमिव ते भाति जघनं  
 तथास्यं नेत्राभ्यां[^p270_m_8] भ्रमरसहितं पङ्कजमिव ।
 
@@ -3374,19 +3187,7 @@ kṛtam abhivīkṣya saṃyuga-mukhe samīpsita-guṇam tvayāśvalalitam \|\|
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
+यथा--  
 जल-धररवं श्रुत्वा श्रुत्वा मदोच्छ्रय-दर्पितो  
 विलिखति महीं शृङ्गाक्षेपैर् वृषः प्रतिनर्द्य च ।
 </details>
@@ -3395,6 +3196,8 @@ kṛtam abhivīkṣya saṃyuga-mukhe samīpsita-guṇam tvayāśvalalitam \|\|
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
 [^p271_m_4]जलधररवं श्रुत्वा [^p271_m_5]श्रुत्वा मदोच्छ्रयदर्पितो  
 विलिखति महीं [^p271_m_6]शृङ्गाक्षेपैर्वृषः प्रतिनर्द्य च ।
 
@@ -3572,27 +3375,18 @@ nityam asau te daitya-gaṇāriḥ pradahatu makham iva ripu-gaṇam akhilam \|\
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथा---
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा---
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
+यथा---  
 एष गजो ऽद्रिमस्तक-तटे कलभ-परिवृतः  
-क्रीडति वृक्ष-गुल्मगहने कुसुम-भर-नते।
+क्रीडति वृक्ष-गुल्म-गहने कुसुम-भर-नते।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
+यथा---  
+  
+  
 एष गजोऽद्रिमस्तकतटे [^p272_m_5]कलभपरिवृतः  
 क्रीडति वृक्षगुल्मगहने कुसुमभरनते।
 
@@ -3768,19 +3562,7 @@ pṛṣṭhe nyastaṃ devendreṇa pravaramaṇi-gaṇaka-valayaṃ bhujaṅga-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
+यथा--  
 नाना-रत्नाढ्यैर् बहुभिर् अधिकं भूषणैरङ्गसंस्थै--  
 र्नानागन्धाढ्यै4aर्मदन-जननैर् अङ्गरागैश् च हृद्यैः ।
 </details>
@@ -3789,6 +3571,8 @@ pṛṣṭhe nyastaṃ devendreṇa pravaramaṇi-gaṇaka-valayaṃ bhujaṅga-
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
 नानारत्नाढ्यैर्बहुभिरधिकं भूषणैरङ्गसंस्थै--  
 र्नानागन्धाढ्यै4aर्मदनजननैरङ्गरागैश्च हृद्यैः[^p273_m_5] ।
 
@@ -3863,23 +3647,11 @@ pṛṣṭhe nyastaṃ devendreṇa pravaramaṇi-gaṇaka-valayaṃ bhujaṅga-
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-(म्सौ ज्सौ तौ गुरु च प्रयोग-नियता यस्मिन्निविष्टास् त्रिका
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-(म्सौ ज्सौ तौ गुरु च प्रयोगनियता यस्मिन्निविष्टास्त्रिका
-</details>
-</details>
-
 <pb n="274"/>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
+(म्सौ ज्सौ तौ गुरु च प्रयोग-नियता यस्मिन्निविष्टास् त्रिका  
 आद्या चान्त्ययतिश् चतुस्-त्रिक-युता ज्ञेयापरा सप्तभिः ।
 </details>
 
@@ -3887,6 +3659,7 @@ pṛṣṭhe nyastaṃ devendreṇa pravaramaṇi-gaṇaka-valayaṃ bhujaṅga-
 
 <details><summary>मूलम्</summary>
 
+(म्सौ ज्सौ तौ गुरु च प्रयोगनियता यस्मिन्निविष्टास्त्रिका  
 आद्या चान्त्ययतिश्चतुस्त्रिकयुता ज्ञेयापरा सप्तभिः ।
 </details>
 </details>
@@ -3908,20 +3681,8 @@ pṛṣṭhe nyastaṃ devendreṇa pravaramaṇi-gaṇaka-valayaṃ bhujaṅga-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-नाना-शस्त्रताघ्नितोम-रहताः प्रभ्रष्ट-सर्वायुधाः  
+यथा--  
+नाना-शस्त्रताघ्नितोमरहताः प्रभ्रष्ट-सर्वायुधाः  
 1bनिर्बिन्नोदर-पाद-बाहु-वदना निर्णाशिताः शत्रवः ।
 </details>
 
@@ -3934,6 +3695,8 @@ pṛṣṭhe nyastaṃ devendreṇa pravaramaṇi-gaṇaka-valayaṃ bhujaṅga-
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
 नानाशस्त्रताघ्नितोमरहताः प्रभ्रष्टसर्वायुधाः  
 1bनिर्बिन्नोदरपादबाहुवदना[^p274_m_1] निर्णाशिताः शत्रवः ।
 
@@ -4060,19 +3823,7 @@ sarvathā sarva-viṣamā pathyā na bhavasi priye \|\|
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
+यथा--  
 नेत्रे लीलालसान्ते कमल-दल-निभे भ्रूचापविनते  
 गण्डोष्ठं पीनमध्यं सम-सहित-घनाः स्निग्धाश् च दशनाः ।
 </details>
@@ -4089,6 +3840,8 @@ tvaṃ jaḍe kena mohītā vipatītā na pathyāsi \|\|
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
 नेत्रे [^p275_m_1]लीलालसान्ते कमलदलनिभे भ्रूचापविनते[^p275_m_2]  
 गण्डोष्ठं पीनमध्यं समसहितघनाः स्निग्धाश्च दशनाः ।
 
@@ -4724,25 +4477,13 @@ madhukara-parigīyamāna-vṛkṣaṃ varatanu paśya vanaṃ supuṣpitāgram \
 
 <pb n="279"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४७ यथा यः</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १४७ यः किल</summary>
-
+यथा--  
 यः किल दाक्षं विद्रुत-सोमं क्रतुवरमचमसमपगत-कलशं  
 पातित-यूपं क्षिप्त-चषालं विचयनमसमिधमपशुकचरुकम् ।  
 कार्मुकमुक्तेनाशु चकार व्यपगत-सुर-गण4 पितृ-गणमिषुणा  
-नित्यम् असौ ते दैत्य-गणारिः प्रदहतु मखम् इव रिपुगणम् अखिलम् ॥ १४७
+नित्यम् असौ ते दैत्यगणारिः प्रदहतु मखम् इव रिपुगणम् अखिलम् ॥ १४७
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -4756,6 +4497,8 @@ madhukara-parigīyamāna-vṛkṣaṃ varatanu paśya vanaṃ supuṣpitāgram \
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
 यः किल दाक्षं [^p279_m_1]विद्रुतसोमं[^p279_m_2] क्रतुवरमचमसमपगतकलशं  
 पातितयूपं क्षिप्तचषालं विचयनमसमिध[^p279_m_3]मपशुकचरुकम् ।  
 कार्मुकमुक्तेनाशु चकार व्यपगतसुरगण4 पितृगणमिषुणा  
@@ -4777,7 +4520,7 @@ madhukara-parigīyamāna-vṛkṣaṃ varatanu paśya vanaṃ supuṣpitāgram \
 कलिरुचिर् अनुदिनम् अनुनय-कठिना  
 दीर्घतराभिः स्थूल-सिराभिः  
 परिवृतवपुरतिशय-कुटिल-गतिः ।  
-आयत-जङ्घा निम्नक-पोला  
+आयत-जङ्घा निम्न-कपोला  
 लघुतर-कुच-युग-परिगत-हृदया  
 सा परिहार्या क्रौञ्च-पदा स्त्री  
 ध्रुवम् इह निरवधि सुखम् अभिलषता ॥] १४८
@@ -4846,7 +4589,6 @@ kva yāsyasi varoru surata-kāle viṣamā kiṃ vānavāsikā tvam \|\|
 <details><summary>मूलम्</summary>
 
 [^p279_m_7]एतानि 7aगुरुसंख्यानि शेषाणि च लघून्यथ ।  
-  
 षड्विंशत्यक्षरे पादे तद्भुजङ्गविजृम्भितम् ।। १५०
 
 [^p279_m_7]: **च**--एतानि गुरुसंज्ञानि पादे षड्विंशकाक्षरे । यत्र नाम्ना तथा ज्ञेयं तद्भुजङ्गविजृम्भितम् ।। 7 a: N: अष्टादशसंख्यानि सप्तमे च सदा यति । अक्षराणि भवेदत्र तदभुजङ्गविजृम्भितम् ।।
@@ -4882,19 +4624,7 @@ kva yāsyasi varoru surata-kāle viṣamā kiṃ vānavāsikā tvam \|\|
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
+यथा--  
 रूपोपेतां देवैः सृष्टां समदगज--  
 विलसितगतिं निरीक्ष्य तिलोत्तमां  
 प्रादक्षिण्यात् प्राप्तां द्रष्टुं बहुवदन--  
@@ -4905,6 +4635,8 @@ kva yāsyasi varoru surata-kāle viṣamā kiṃ vānavāsikā tvam \|\|
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
 [^p280_m_1]रूपोपेतां देवैः सृष्टां समदगज--  
 विलसितगतिं निरीक्ष्य तिलोत्तमां  
 प्रादक्षिण्यात्प्राप्तां द्रष्टुं बहुवदन--  
@@ -4973,19 +4705,7 @@ kva yāsyasi varoru surata-kāle viṣamā kiṃ vānavāsikā tvam \|\|
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
+यथा--  
 मुदित-जन-पदाकुला स्फीत-सस्याकरा  
 भूत-धात्री भवन्तं समभ्य्-अर्चति  
 द्विरद-कर-विलुप्त-हिन्तालतालीवनास्त्वां  
@@ -4996,6 +4716,9 @@ kva yāsyasi varoru surata-kāle viṣamā kiṃ vānavāsikā tvam \|\|
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
+  
 मुदितजनपदाकुला स्फीतसस्याकरा  
 भूतधात्री भवन्तं समभ्यर्चति[^p281_m_2]  
 द्विरदकरविलुप्तहिन्तालतालीवनास्त्वां  
@@ -5203,6 +4926,14 @@ kva yāsyasi varoru surata-kāle viṣamā kiṃ vānavāsikā tvam \|\|
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Manomohan Ghosh</summary>
+
+161\. rakta-mṛdu-padma-netrāsita-dīrgha-bahula-mṛdu-[kuñcita]-keśī \|  
+kasya tu pṛthu-mṛdu-jaghanā tanu-bāhvaṃsodarā’ pathyā \|\|
+
+*Tr*. To whom is disagreeable a woman with lovely and lotus-like soft eyes, copious long, black and [curled] hairs, large and soft hip, slim arms and abdomen?
+</details>
+
 <details><summary>मूलम्</summary>
 
 [6नैधनेऽन्यतरस्यां वै प्रथमे पाद इष्यते ।  
@@ -5220,10 +4951,7 @@ kva yāsyasi varoru surata-kāle viṣamā kiṃ vānavāsikā tvam \|\|
 
 <details><summary>Manomohan Ghosh</summary>
 
-161\. rakta-mṛdu-padma-netrāsita-dīrgha-bahula-mṛdu-[kuñcita]-keśī \|  
-kasya tu pṛthu-mṛdu-jaghanā tanu-bāhvaṃsodarā’ pathyā \|\|
-
-*Tr*. To whom is disagreeable a woman with lovely and lotus-like soft eyes, copious long, black and [curled] hairs, large and soft hip, slim arms and abdomen?
+162\. The Āryā which has twelve Mātrās in its first and the third feet, is called Pathyā, and other (Āryās) which have been defined before are Vipulā.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5237,26 +4965,9 @@ kasya tu pṛthu-mṛdu-jaghanā tanu-bāhvaṃsodarā’ pathyā \|\|
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६३ यथा</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-162\. The Āryā which has twelve Mātrās in its first and the third feet, is called Pathyā, and other (Āryās) which have been defined before are Vipulā.
-</details>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १६३ प्रियदैवतमित्रासि</summary>
-
+यथा--  
 प्रिय-दैवतमित्रासि प्रियसंबन्धिबान्धवा ।  
 प्रिय-दानरता पथ्या दयिते त्वं प्रियासि मे ॥ १६३
 </details>
@@ -5273,6 +4984,9 @@ kasya tu pṛthu-mṛdu-jaghanā tanu-bāhvaṃsodarā’ pathyā \|\|
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
+  
 प्रियदैवतमित्रासि प्रियसंबन्धिबान्धवा ।  
 प्रियदानरता पथ्या दयिते त्वं प्रियासि मे ।। १६३
 </details>
@@ -5304,21 +5018,9 @@ kasya tu pṛthu-mṛdu-jaghanā tanu-bāhvaṃsodarā’ pathyā \|\|
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६५ यथा नैवाचारो</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १६५ नैवाचारो न</summary>
-
+यथा--  
 नैवाचारो न ते मित्रं न संबन्धिगुणाप्रिया ।  
 सर्वथा सर्व-विषमा पथ्या न भवसि प्रिये ॥ १६५
 </details>
@@ -5332,6 +5034,9 @@ kasya tu pṛthu-mṛdu-jaghanā tanu-bāhvaṃsodarā’ pathyā \|\|
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
+  
 [^p283_m_3]नैवाचारो न ते मित्रं न संबन्धिगुणाप्रिया ।  
 सर्वथा सर्वविषमा पथ्या न भवसि प्रिये ।। १६५
 
@@ -5413,21 +5118,9 @@ Example:
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६९ यथा न</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १६९ न खल्व्</summary>
-
+यथा--  
 न खल्व् अस्याः प्रियतमः श्रोतव्यं व्याहृतं सख्या ।  
 नारदस्य प्रतिकृतिः कथ्यते चपला हीयम्6 ॥ १६९
 </details>
@@ -5446,6 +5139,9 @@ yā nāti-māṃsa-yuktā surā-priyā sarvataś-capalā \|\|
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
+  
 न खल्वस्याः प्रियतमः श्रोतव्यं व्याहृतं सख्या ।  
 नारदस्य प्रतिकृतिः कथ्यते चपला हीयम्6 ।। १६९
 </details>
@@ -5501,23 +5197,11 @@ yā nāti-māṃsa-yuktā surā-priyā sarvataś-capalā \|\|
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७२ यथा गङ्गेव</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १७२ गङ्गेव मेघोपगमे</summary>
-
+यथा--  
 गङ्गेव मेघोपगमे आप्लावितवसुन्धरा ।  
-कूल-वृक्षानारुजन्ती स्रवन्ती विपुलाचलात् ॥ १७२
+कूल-वृक्षान् आरुजन्ती स्रवन्ती विपुलाचलात् ॥ १७२
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -5531,6 +5215,9 @@ Here ends Chapter XVI. of Bharata’s Nāṭyaśāstra which treats of the Metri
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
+  
 गङ्गेव मेघोपगमे आप्लावितवसुन्धरा ।  
 कूलवृक्षानारुजन्ती स्रवन्ती विपुलाचलात् ।। १७२
 </details>
@@ -5605,21 +5292,9 @@ Here ends Chapter XVI. of Bharata’s Nāṭyaśāstra which treats of the Metri
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७७ यथा</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १७७ दन्तक्षताधरम्</summary>
-
+यथा--  
 दन्त-क्षताधरं सुभ्रु जागर-ग्लान-नेत्रान्तम् ।  
 रति-संभोग-खिन्नं ते दर्शनीयतरं वक्त्रम् ॥ १७७
 </details>
@@ -5628,6 +5303,9 @@ Here ends Chapter XVI. of Bharata’s Nāṭyaśāstra which treats of the Metri
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
+  
 दन्तक्षताधरं सुभ्रु जागरग्लाननेत्रान्तम्[^p284_m_6] ।  
 [^p284_m_7]रतिसंभोगखिन्नं ते दर्शनीयतरं वक्त्रम् ।। १७७
 
@@ -5705,22 +5383,10 @@ Here ends Chapter XVI. of Bharata’s Nāṭyaśāstra which treats of the Metri
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८२ यथा</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १८२ 3bस्फुरिताधरम्</summary>
-
-3bस्फुरिताधरं चकित-नेत्रं रक्त-कपोलम् अम्बुजदलाक्षम् ।  
+यथा--  
+3bस्फुरिताधरं चकित-नेत्रं रक्त-कपोलमम्बुजदलाक्षम् ।  
 किम् इदं रुषापहृत-शोभं केतुमतीसमं वद मुखं ते ॥ १८२
 </details>
 
@@ -5728,6 +5394,8 @@ Here ends Chapter XVI. of Bharata’s Nāṭyaśāstra which treats of the Metri
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
 3bस्फुरिताधरं [^p285_m_4]चकितनेत्रं रक्तकपोलमम्बुजदलाक्षम् ।  
 किमिदं रुषापहृतशोभं [^p285_m_5]केतुमतीसमं वद मुखं ते ।। १८२
 
@@ -5773,21 +5441,9 @@ Here ends Chapter XVI. of Bharata’s Nāṭyaśāstra which treats of the Metri
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८५ यथा सुतनु</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १८५ सुतनु</summary>
-
+यथा--  
 सुतनु जल-परीत-लोचनं जलदनिरुद्धमिवेन्दु-मण्डलम् ।  
 किम् इदम् अपर-वक्त्रम् एव ते शशिवदने ऽद्य मुखं पराङ्मुखम् ॥ १८५
 </details>
@@ -5796,6 +5452,8 @@ Here ends Chapter XVI. of Bharata’s Nāṭyaśāstra which treats of the Metri
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
 सुतनु जलपरीतलोचनं जलदनिरुद्धमिवेन्दुमण्डलम् ।  
 किमिदमपरवक्त्रमेव ते शशिवदनेऽद्य मुखं पराङ्मुखम् ।। १८५
 </details>
@@ -5820,21 +5478,9 @@ Here ends Chapter XVI. of Bharata’s Nāṭyaśāstra which treats of the Metri
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८७ यथा</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १८७ पवनबलविधूतचारुशाखम्</summary>
-
+यथा--  
 पवन-बल-विधूत-चारु-शाखं  
 प्रमुदित-कोकिल-कण्ठनादरम्यम् ।  
 मधुकर-परिगीयमान-शब्दं  
@@ -5845,6 +5491,8 @@ Here ends Chapter XVI. of Bharata’s Nāṭyaśāstra which treats of the Metri
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
 [^p286_m_2]पवनबलविधूतचारुशाखं  
 प्रमुदितकोकिलकण्ठनादरम्यम् ।  
 मधुकरपरिगीयमानशब्दं[^p286_m_3]  
@@ -5871,29 +5519,19 @@ Here ends Chapter XVI. of Bharata’s Nāṭyaśāstra which treats of the Metri
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८९ यथा तव</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १८९ तव</summary>
-
+यथा--  
 तव रोमराजिरतिभाति सुतनु मदनस्य मञ्जरी ।  
-नाभिकमल-विवरोत्पतिता भ्रमरावलीव कुसुमात् समुद्गता ॥ १८९
+नाभि-कमल-विवरोत्पतिता भ्रमरावलीव कुसुमात् समुद्गता ॥ १८९
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
 तव रोमराजिरतिभाति सुतनु मदनस्य मञ्जरी ।  
 नाभिकमलविवरोत्पतिता भ्रमरावलीव कुसुमात्समुद्गता ।। १८९
 </details>
@@ -5916,26 +5554,16 @@ Here ends Chapter XVI. of Bharata’s Nāṭyaśāstra which treats of the Metri
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथा--
+यथा--  
+ललिताकुल-भ्रमित–चारु-वसन–कर–चारु-पल्लवा ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-ललिताकुल-भ्रमित–चारु-वसन-कर-चारु-पल्लवा ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
+यथा--  
+  
 ललिताकुलभ्रमितचारुवसनकरचारुपल्लवा[^p286_m_4] ।
 
 [^p286_m_4]: **ड** N--वसनकरपल्लवा हि मे ।
@@ -5970,7 +5598,6 @@ Here ends Chapter XVI. of Bharata’s Nāṭyaśāstra which treats of the Metri
 <details><summary>मूलम्</summary>
 
 एवमेतानि वृत्तानि समानि विषमाणि च ।  
-  
 नाटकाद्येषु काव्येषु प्रयोक्तव्यानि 1aसूरिभिः ।। १९२
 </details>
 </details>
@@ -6374,16 +6001,21 @@ Here ends Chapter XVI. of Bharata’s Nāṭyaśāstra which treats of the Metri
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१३ पथ्या यथा</summary>
 
-पथ्या यथा--
+पथ्या यथा--  
+रक्तमृदुपद्म-नेत्रा सित-दीर्घ-बहुलमृदुकेशी ।  
+कस्य तु पृथु-मृदु जघना तनु-बाह्वंसोदरी पथ्या ॥ २१३
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-पथ्या यथा--
+पथ्या यथा--  
+  
+रक्तमृदुपद्मनेत्रा सितदीर्घबहुलमृदुकेशी ।  
+कस्य तु पृथुमृदुजघना तनुबाह्वंसोदरी पथ्या ।। २१३
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -6393,44 +6025,12 @@ Here ends Chapter XVI. of Bharata’s Nāṭyaśāstra which treats of the Metri
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - २१३ रक्तमृदुपद्मनेत्रा</summary>
-
-रक्तमृदुपद्म-नेत्रा सित-दीर्घ-बहुलमृदुकेशी ।  
-कस्य तु पृथु-मृदु जघना तनु-बाह्वंसोदरी पथ्या ॥ २१३
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-रक्तमृदुपद्मनेत्रा सितदीर्घबहुलमृदुकेशी ।  
-कस्य तु पृथुमृदुजघना तनुबाह्वंसोदरी पथ्या ।। २१३
-</details>
-</details>
-
 <pb n="290"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१४ विपुला यथा</summary>
 
-विपुला यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-विपुला यथा--
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-आर्याणां भेदं दर्शयितुं तत्प्रस्तारमित्याह ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - २१४ विपुलजघनवदनस्</summary>
-
-विपुल-जघन-वदनस् तन-नयनैस्ताम्राधरोष्ठकर-चरणैः ।  
+विपुला यथा--  
+विपुल-जघन-वदनस् तन-नयनैस् ताम्राधरोष्ठ-कर-चरणैः ।  
 आयत-नासा-गण्डैर् ललाटकर्णैः शुभा कन्या ॥ २१४
 </details>
 
@@ -6438,6 +6038,8 @@ Here ends Chapter XVI. of Bharata’s Nāṭyaśāstra which treats of the Metri
 
 <details><summary>मूलम्</summary>
 
+विपुला यथा--  
+  
 विपुलजघनवदनस्तननयनैस्ताम्राधरोष्ठकरचरणैः ।  
 आयतनासागण्डैर्ललाटकर्णैः शुभा कन्या ।। २१४
 </details>
@@ -6490,23 +6092,16 @@ Here ends Chapter XVI. of Bharata’s Nāṭyaśāstra which treats of the Metri
 
 [^p290_m_2]: **न**--पश्चिमार्धं भवेद्यत्र जघने चपला तु सा
 </details>
-</details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>अभिनवगुप्तः</summary>
 
-मुख-चपला यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-मुखचपला यथा--
+आर्याणां भेदं दर्शयितुं तत्प्रस्तारमित्याह ।
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - २१८ आर्यामुखे तु</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१८ मुखचपला यथा</summary>
 
+मुख-चपला यथा--  
 आर्यामुखे तु चपला तथापि चार्या न मे यतः सा तु ।  
 दक्षा गृह-कृत्येषु तथा दुःखे भवति दुःखार्ता ॥ २१८
 </details>
@@ -6515,6 +6110,8 @@ Here ends Chapter XVI. of Bharata’s Nāṭyaśāstra which treats of the Metri
 
 <details><summary>मूलम्</summary>
 
+मुखचपला यथा--  
+  
 आर्यामुखे तु चपला तथापि चार्या न मे यतः सा तु ।  
 दक्षा गृहकृत्येषु तथा दुःखे भवति दुःखार्ता ।। २१८
 </details>
@@ -6522,26 +6119,16 @@ Here ends Chapter XVI. of Bharata’s Nāṭyaśāstra which treats of the Metri
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जघन-चपला यथा--
+जघन-चपला यथा--  
+वरमृगनयने च पलासि वरोरु शशाङ्क-दर्पणा-निभास्ये ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-जघनचपला यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-वर-मृगनयने च पलासि वरोरु शशाङ्क-दर्पणानिभास्ये ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
+जघनचपला यथा--  
+  
 वरमृगनयने चपलासि वरोरु शशाङ्कदर्पणानिभास्ये ।
 </details>
 </details>

@@ -184,15 +184,18 @@ title = "३४ १ वाद्याध्यायः"
 </details>
 </details>
 
+<pb n="471"/>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-केचिद् एक-वक्त्रजं केचित् त्रिवक्त्रजं केचिन्निर्वक्त्रजम् इति ।  
+केचिद् एकवक्त्रजं केचित् त्रिवक्त्रजं केचिन्निर्वक्त्रजम् इति ।  
 यथा रेफः सर्व-वक्त्रेषु ।  
 दका(र)धकारावालिङ्ग्य-वामके ।  
 आलिङ्ग्य दक्षिणे मकारः ।  
 वामोध्ववो(र्ध्वो वा) गकारः ।  
 क्वचिद् आलिङ्गे ऽपि लाघ-वार्थं धकारः कर्तव्यः ।  
-एवं तत्र प्रतिषेधो न कार्य इति नु(नो)त्तुं
+एवं तत्र प्रतिषेधो न कार्य इति नु(नो)त्तुं  
+स्वर-व्यञ्जन-संयोगः पञ्च-पाणिः प्रगतानां समपाणिर् अर्धपाणिर् अर्धार्धपाणिः प्रदेशिनी चेति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -201,21 +204,7 @@ title = "३४ १ वाद्याध्यायः"
 
 केचिदेकवक्त्रजं केचित् त्रिवक्त्रजं केचिन्निर्वक्त्रजमिति । यथा रेफः सर्ववक्त्रेषु ।  
 दका(र)धकारावालिङ्ग्यवामके । आलिङ्ग्य दक्षिणे मकारः । वामोध्ववो(र्ध्वो वा) गकारः ।  
-क्वचिदालिङ्गेऽपि लाघवार्थं धकारः कर्तव्यः । एवं तत्र प्रतिषेधो न कार्य इति नु(नो)त्तुं
-</details>
-</details>
-
-<pb n="471"/>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-स्वरव्यञ्जन-संयोगः पञ्च-पाणिः प्रगतानां सम-पाणिर् अर्ध-पाणिर् अर्धार्ध-पाणिः प्रदेशिनी चेति ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
+क्वचिदालिङ्गेऽपि लाघवार्थं धकारः कर्तव्यः । एवं तत्र प्रतिषेधो न कार्य इति नु(नो)त्तुं  
 स्वरव्यञ्जनसंयोगः[^p471_m_1] पञ्चपाणिः [^p471_m_2]प्रगतानां समपाणिर[^p471_m_3]र्धपाणिरर्धार्धपाणिः प्रदेशिनी चेति ।
 
 [^p471_m_1]: संयोगजः
@@ -254,8 +243,7 @@ title = "३४ १ वाद्याध्यायः"
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दकार-  
-पकारा अक्षता र्धगृहीताः ।
+दकार-पकारा अक्षता र्धगृहीताः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -274,8 +262,7 @@ title = "३४ १ वाद्याध्यायः"
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अर्ध-पाणि-प्रहताश् च कार(क)कारख-कार-गकारडकाराः ।  
-पार्श्वपाणि-  
-प्रहता निगृहीताश् च तकारथकारह-काराः ।
+पार्श्व-पाणि-प्रहता निगृहीताश् च तकारथकारह-काराः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -291,8 +278,7 @@ title = "३४ १ वाद्याध्यायः"
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अर्धार्ध-पाणि-प्रहताश् च प्रदेशिन्या हताश् चालिङ्गे मकार-  
-डक़ारणकाराः ।
+अर्धार्ध-पाणि-प्रहताश् च प्रदेशिन्या हताश् चालिङ्गे मकारडक़ारणकाराः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -340,7 +326,7 @@ title = "३४ १ वाद्याध्यायः"
 
 मुक्ताश्च  
 [^p471_m_9]क्रुद्ध(द्धा)इत्यर्धपाणि[^p471_m_10] प्र (ह)तोऽ (ता अ)र्धनिगृहीताश्च । एवमेतेष्वक्षरेषु प्रयोगवशेन कार्यं  
-प्रहतम् ।। ९ ।
+प्रहतम् ।। ९ ।।
 
 [^p471_m_9]: क्रुत्सर्ध
 
@@ -348,21 +334,9 @@ title = "३४ १ वाद्याध्यायः"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० कुतः षोडशैव</summary>
 
-कुतः ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-। कुतः ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १० षोडशैव तु</summary>
-
+कुतः ।  
 षोडशैव तु दृष्टानि वाद्य-जान्य-क्षराणि तु ।  
 अनेनैव तु योगेन योंज्यं वा(क्)करणं बुधैः ॥ १० ॥
 </details>
@@ -378,6 +352,8 @@ title = "३४ १ वाद्याध्यायः"
 
 <details><summary>मूलम्</summary>
 
+कुतः ।  
+  
 षोडशैव तु दृष्टानि वाद्यजान्यक्षराणि तु ।  
 अनेनैव तु योगेन योंज्यं वा(क्)करणं बुधैः ।। १० ।।
 </details>
@@ -449,39 +425,21 @@ title = "३४ १ वाद्याध्यायः"
 <details open><summary>विश्वास-प्रस्तुतिः - १३ ऊर्ध्वाङ्गदक्षिणोत्क्षिप्तप्रहस्तो</summary>
 
 ऊर्ध्वाङ्ग-दक्षिणोत्क्षिप्त-प्रहस्तो वितस्तमार्गः ।  
-आलिङ्ग-करण-बहुलः सर्व-पुष्कर-प्रहतो गो-मुख-मार्गः ॥ १३ ॥
+आलिङ्ग-करण-बहुलः सर्व-पुष्कर-प्रहतो गो-मुख-मार्गः ॥  
+१३ ॥  
+इति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-13\. He also made other drums such as Jhallarī,[^mg33_12_12] Paṭaha[^mg33_13_13] etc., and covered them with hide.
-
-[^mg33_12_12]: This seems to be very small drum without any complexity. Cf. SR. 1135-1137.
-
-[^mg33_13_13]: It seems to be different from the one mentioned by SR. VI 802-808. See also 27 below.
-</details>
 
 <details><summary>मूलम्</summary>
 
 ऊर्ध्वाङ्गदक्षिणोत्क्षिप्तप्रहस्तो[^p471_m_11] वितस्तमार्गः ।  
-आलिङ्गकरणबहुलः सर्वपुष्करप्रहतो गोमुखमार्गः ।। १३ ।।
+आलिङ्गकरणबहुलः सर्वपुष्करप्रहतो गोमुखमार्गः ।। १३ ।।  
+  
+इति ।
 
 [^p471_m_11]: प्रहतो
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-इति ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-इति ।
 </details>
 </details>
 
@@ -594,8 +552,7 @@ title = "३४ १ वाद्याध्यायः"
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अङ्गुलि-प्रचालना-वर्तितो  नकारो मुक्तश् च स एव स्वस्तिकोनो ध्वां कुकयोरर्ध-  
-निगृहीतः ।
+अङ्गुलि-प्रचालना-वर्तितो  नकारो मुक्तश् च स एव स्वस्तिकोनो ध्वां कुकयोर् अर्ध-निगृहीतः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -698,6 +655,15 @@ title = "३४ १ वाद्याध्यायः"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+13\. He also made other drums such as Jhallarī,[^mg33_12_12] Paṭaha[^mg33_13_13] etc., and covered them with hide.
+
+[^mg33_12_12]: This seems to be very small drum without any complexity. Cf. SR. 1135-1137.
+
+[^mg33_13_13]: It seems to be different from the one mentioned by SR. VI 802-808. See also 27 below.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2874,21 +2840,9 @@ I shall now similarly speak of the syllabic strokes of the Dardura.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ८७ तत्र एकाक्षरम्</summary>
 
-तत्र ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-तत्र ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ८७ एकाक्षरम्</summary>
-
+तत्र ।  
 एकाक्षरं द्वय-क्षरं वा यद् वाक्यं(द्यं) सार्व-मार्गिकम् ।  
 भवेत् करणयोगे तु सा शुद्धा नामतो यथा ॥ ८७ ॥
 </details>
@@ -2902,6 +2856,7 @@ I shall now similarly speak of the syllabic strokes of the Dardura.
 
 <details><summary>मूलम्</summary>
 
+तत्र ।  
 एकाक्षरं द्वयक्षरं वा यद् वाक्यं(द्यं) सार्वमार्गिकम् ।  
 भवेत् करणयोगे तु सा शुद्धा नामतो यथा ।। ८७ ।।
 </details>
@@ -3177,11 +3132,6 @@ The three Pāṇis are Sama Pāṇi, Ardha Pāṇi and Upari Pāṇi, the three 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Manomohan Ghosh</summary>
-
-96\. When the Yati is Srotogatā, the tempo is medium and there is Sama Pāṇi, the playing is called Viddha.
-</details>
-
 <details><summary>मूलम्</summary>
 
 गुरुयुग्मं लघुयुग्मं तथैव च [^p481_m_9]गुरुलघुनी चैव लघुश्चैव ।  
@@ -3208,6 +3158,11 @@ The three Pāṇis are Sama Pāṇi, Ardha Pāṇi and Upari Pāṇi, the three 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+96\. When the Yati is Srotogatā, the tempo is medium and there is Sama Pāṇi, the playing is called Viddha.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4477,21 +4432,9 @@ Pārṣṇi-samastā Jāti should be played on the face of Ūrdhvāṅkika and D
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५२ तत्र रचितादिभिः</summary>
 
-तत्र ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-तत्र ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १५२ रचितादिभिः</summary>
-
+तत्र ।  
 रचितादिभिः प्रयुक्तं चित्रौः करणैर् अनेक-विध-हस्तैः ।  
 त्रिलयं त्रि-पाणि-युक्तं चित्रं वाद्यं बुधैर् ज्ञेयम् ॥ १५२ ॥
 </details>
@@ -4505,6 +4448,8 @@ Pārṣṇi-samastā Jāti should be played on the face of Ūrdhvāṅkika and D
 
 <details><summary>मूलम्</summary>
 
+तत्र ।  
+  
 [^p487_m_5]रचितादिभिः प्रयुक्तं चित्रौः करणैरनेकविधहस्तैः ।  
 त्रिलयं त्रिपाणियुक्तं चित्रं वाद्यं बुधैर्ज्ञेयम् ।। १५२ ।।
 
@@ -4859,7 +4804,6 @@ And when the same is added to the playing of Dardura and Paṇava, it is called 
 <details><summary>मूलम्</summary>
 
 कृत्वोपरिगतं वाद्यं पणवो1 (वो)दर्दरोऽपि हि ।  
-  
 [^p489_m_1]यत्रोदीक्षेत मुखान्[^p489_m_3] समलेखस्तु स स्मृतः ।। १६९ ।।
 
 [^p489_m_1]: वो
@@ -6190,30 +6134,18 @@ I shall now speak of the manner of beginning the playing of drums.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-वाद्य्-अविरामे वाद्यं साधन-कृते विरामे च वस्त्रा-
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-वाद्यविरामे वाद्यं साधनकृते विरामे च वस्त्रा-
-</details>
-</details>
-
 <pb n="494"/>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हरण-विनिपाते संयम् अनकाले ।
+वाद्य्-अविरामे वाद्यं साधन-कृते विरामे च वस्त्राहरण-विनिपाते संयमन-काले ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
+वाद्यविरामे वाद्यं साधनकृते विरामे च वस्त्रा-  
 हरणविनिपाते संयमनकाले ।
 </details>
 </details>
@@ -6396,23 +6328,11 @@ I shall now speak of the manner of beginning the playing of drums.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९९ भवति चात्र</summary>
 
-भवति चात्र श्लोकः ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-भवति चात्र श्लोकः ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १९९ अतालकमतालज्ञमशास्त्रज्ञमवादकम्</summary>
-
+भवति चात्र श्लोकः ।  
 अतालकमताल-ज्ञमशास्त्रज्ञमवादकम् ।  
-चर्म-घातकमित्य् एवं प्रवदन्ति मनीषिणः ॥ १९९ ॥
+चर्म-घातकमित्येवं प्रवदन्ति मनीषिणः ॥ १९९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -6426,6 +6346,8 @@ I shall now speak of the manner of beginning the playing of drums.
 
 <details><summary>मूलम्</summary>
 
+भवति चात्र श्लोकः ।  
+  
 अतालकमतालज्ञमशास्त्रज्ञमवादकम्[^p494_m_10] ।  
 चर्मघातकमित्येवं प्रवदन्ति मनीषिणः ।। १९९ ।।
 
@@ -6952,7 +6874,7 @@ By the second Sāman he pleases the Munis (sages) and by the wide and great thir
 <details open><summary>विश्वास-प्रस्तुतिः - २२४ ऋङ्मयत्वान्</summary>
 
 ऋङ्मयत्वान् मृद्-अङ्गं तु भाण्डो भाण्डाकृतीनि च ।  
-मुर-जं शुद्धि-करणादातोद्यं तोदनात् तथा ॥ २२४ ॥
+मुरजं शुद्धि-करणादातोद्यं तोदनात् तथा ॥ २२४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -7278,7 +7200,6 @@ It should also be played—
 <details><summary>मूलम्</summary>
 
 तर्जन्यङ्गुष्ठयोगेन 8सदेशाद्रुतिभिस्ततः ।  
-  
 9पर्यायपतनज्ञेया कर्करी10 हस्तयोर्द्वयोः ।। २३४ ।।
 </details>
 </details>
@@ -7505,63 +7426,21 @@ On this there are the following couplets:
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रतिग्रहीता सिद्धीनाम् अगदो निश्चलो निपुणः ।  
-शीघ्रो लघु-हस्तो विधान-विद् वादनान्तरे वेदी ।
+प्रतिग्रहीता सिद्धीनाम् अगदो निश्चलो निपुणः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-प्रतिग्रहीता सिद्धीनामगदो निश्चलो निपुणः ।  
-शीघ्रो लघुहस्तो विधानविद् वादनान्तरे वेदी[^p498_m_3] ।
-
-[^p498_m_3]: रेवेदी च दर्दरी
+प्रतिग्रहीता सिद्धीनामगदो निश्चलो निपुणः ।
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २४३ शीघ्रो लघुहस्तो</summary>
 
-..:
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-..:
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-..:
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-..:
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-..:
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-..:
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - २४३ दर्दरी च</summary>
-
-..: दर्दरी च प्रशस्यते ॥ २४३ ॥
+शीघ्रो लघु-हस्तो विधान-विद् वादनान्तरे वेदी ।  
+… दर्दरी च प्रशस्यते ॥ २४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -7573,7 +7452,10 @@ On this there are the following couplets:
 
 <details><summary>मूलम्</summary>
 
-..: दर्दरी च प्रशस्यते ।। २४३ ।।
+शीघ्रो लघुहस्तो विधानविद् वादनान्तरे वेदी[^p498_m_3] ।  
+… दर्दरी च प्रशस्यते ।। २४३ ।।
+
+[^p498_m_3]: रेवेदी च दर्दरी
 </details>
 </details>
 
@@ -7706,6 +7588,6 @@ On this there are the following couplets:
 
 <details><summary>मूलम्</summary>
 
-इति भारतीये नाट्यशास्त्रे वाद्याध्यायो नाम चतुर्स्त्रिंशोऽध्यायः ।
+इति भारतीये नाट्यशास्त्रे वाद्याध्यायो नाम चतुर्स्त्रिंशोऽध्यायः ।।
 </details>
 </details>

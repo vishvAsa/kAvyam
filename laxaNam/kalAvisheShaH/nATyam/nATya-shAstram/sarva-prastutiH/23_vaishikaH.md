@@ -24,29 +24,19 @@ title = "२३ वैशिकः"
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्रयो विंशो ऽध्यायः
+त्रयो विंशो ऽध्यायः (वैशिकः)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-त्रयोविंशोऽध्यायः[^p000_m_1]
+त्रयोविंशोऽध्यायः[^p000_m_1]  
+  
+  
+(वैशिकः)
 
 [^p000_m_1]: **भ** --द्वाविशः, य चतुर्विशः, **जा**दि**षा**न्तेषु--पञ्चविंशः N -- चतुर्विंशोऽध्यायः
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-(वैशिकः)
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-(वैशिकः)
 </details>
 </details>
 
@@ -239,22 +229,33 @@ title = "२३ वैशिकः"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ७ स्त्रीलुब्धः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्त्री-लुब्धः संविभागी च शुद्ध-धानो दृढ-स्मृतिः ।  
-गम्यासु चाप्यविस्त्रम्भी मानी चेति हि वैशिकः ॥ ७ ॥
+स्त्री-लुब्धः संविभागी च शुद्ध-धानो दृढ-स्मृतिः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-[^p233_m_10]स्त्रीलुब्धः संविभागी च शुद्धधानो दृढस्मृतिः[^p233_m_11] ।  
-गम्यासु चाप्यविस्त्रम्भी मानी चेति[^p233_m_12] [^p233_m_13]हि वैशिकः ॥ ७ ॥
+[^p233_m_10]स्त्रीलुब्धः संविभागी च शुद्धधानो दृढस्मृतिः[^p233_m_11] ।
 
 [^p233_m_10]: **च** -- N अलुब्धः
 
 [^p233_m_11]: **ढ** -- व्रतः
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ७ गम्यासु</summary>
+
+गम्यासु चाप्यविस्त्रम्भी मानी चेति हि वैशिकः ॥ ७ ॥*
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+गम्यासु चाप्यविस्त्रम्भी मानी चेति[^p233_m_12] [^p233_m_13]हि वैशिकः ॥ ७ ॥*
 
 [^p233_m_12]: **च** -- चैव
 
@@ -265,19 +266,6 @@ title = "२३ वैशिकः"
 
 **गम्यासु चाप्यविस्रम्भीति** सहसैव  
 नाभियुक्तः, अपि तु स्फुटभावमन्वेष्यति ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
 </details>
 </details>
 
@@ -367,20 +355,38 @@ title = "२३ वैशिकः"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १० धात्री</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धात्री 2aपाषण्डिनी चैव तथा रङ्गोपजीविनी ।  
-प्रोत्साहने ऽथ कुशला मधुर-कथा दक्षिणाथ कालज्ञा ॥ १० ॥
+धात्री 2aपाषण्डिनी चैव तथा रङ्गोपजीविनी ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-धात्री 2aपाषण्डिनी चैव तथा रङ्गोपजीविनी[^p234_m_3] ।  
-प्रोत्साहनेऽथ[^p234_m_4] कुशला[^p234_m_5] मधुरकथा दक्षिणाथ[^p234_m_6] कालज्ञा ॥ १० ॥
+धात्री 2aपाषण्डिनी चैव तथा रङ्गोपजीविनी[^p234_m_3] ।
 
 [^p234_m_3]: **ढ**--दूत्यस्त्वीक्षणिकास्तथा
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+पाषण्डिनी व्रतिनी ।
+
+रङ्गोपजीविनी रजकस्त्री चारणस्त्री ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १० प्रोत्साहने ऽथ</summary>
+
+प्रोत्साहने ऽथ कुशला मधुर-कथा दक्षिणाथ कालज्ञा ॥ १० ॥*
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+प्रोत्साहनेऽथ[^p234_m_4] कुशला[^p234_m_5] मधुरकथा दक्षिणाथ[^p234_m_6] कालज्ञा ॥ १० ॥*
 
 [^p234_m_4]: **च** N -- नेषु
 
@@ -391,10 +397,6 @@ title = "२३ वैशिकः"
 
 <details><summary>अभिनवगुप्तः</summary>
 
-पाषण्डिनी व्रतिनी ।
-
-रङ्गोपजीविनी रजकस्त्री चारणस्त्री ।
-
 **प्रोत्साहने कुशले**त्यादीनि  
 सर्वासां विशेषणानि ।
 
@@ -402,19 +404,6 @@ title = "२३ वैशिकः"
 
 प्रोत्साहयति नायिका तु नायकस्तया  
 प्रोत्साहयति संमुखीकारयतीत्यर्थः ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
 </details>
 </details>
 
@@ -735,20 +724,31 @@ title = "२३ वैशिकः"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - २१ तुष्यत्यस्य</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तुष्यत्यस्य कथाभि9aस्तु सस्नेहं च निरीक्षते ।  
-सुप्ते तु पश्चात् स्वपिति चुम्बिता प्रतिचुम्बति ॥ २१ ॥
+तुष्यत्यस्य कथाभि9aस्तु सस्नेहं च निरीक्षते ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-तुष्यत्यस्य कथाभि9aस्तु[^p236_m_9] सस्नेहं च निरीक्षते ।  
-सुप्ते [^p236_m_10]तु पश्चात् स्वपिति [^p236_m_11]चुम्बिता प्रतिचुम्बति ॥ २१ ॥
+तुष्यत्यस्य कथाभि9aस्तु[^p236_m_9] सस्नेहं च निरीक्षते ।
 
 [^p236_m_9]: **प**--अन्यकथाभिश्च
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २१ सुप्ते तु</summary>
+
+सुप्ते तु पश्चात् स्वप् इति चुम्बिता प्रतिचुम्बति ॥ २१ ॥*
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+सुप्ते [^p236_m_10]तु पश्चात् स्वपिति [^p236_m_11]चुम्बिता प्रतिचुम्बति ॥ २१ ॥*
 
 [^p236_m_10]: **च**-- च
 
@@ -758,19 +758,6 @@ title = "२३ वैशिकः"
 <details><summary>अभिनवगुप्तः</summary>
 
 पश्चात्संवेशनं पूर्वमभ्युत्थानं च ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
 </details>
 </details>
 
@@ -1010,9 +997,7 @@ title = "२३ वैशिकः"
 [^p238_m_3]अतीवाभिगमाच्चापि3a तथा विप्रियकारणात्[^p238_m_4]।  
 एभिः स्त्री पुरुषो वापि कारणैस्तु विरज्यते ॥ ३० ॥
 
-[^p238_m_3]: **ड** -- अतिवेलागमत्वाच्च 3a N: . अतीतभावाभिगमात्तथा
-
-    ...:
+[^p238_m_3]: **ड** -- अतिवेलागमत्वाच्च 3a N: . अतीतभावाभिगमात्तथा …
 
 [^p238_m_4]: **ड** --सेवनात्
 </details>
@@ -1133,22 +1118,16 @@ title = "२३ वैशिकः"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ३५ सर्वासाम् एव</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वासाम् एव नारीणां त्रिविधा प्रकृतिः स्मृता ।  
-उत्तमा मध्यमा नीचा वेश्यानां तु स्वभाव-जाः ॥ ३५ ॥
+सर्वासाम् एव नारीणां त्रिविधा प्रकृतिः स्मृता ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-सर्वासामेव नारीणां त्रिविधा प्रकृतिः स्मृता ।  
-उत्तमा मध्यमा [^p239_m_3]नीचा वेश्यानां तु स्वभावजाः[^p239_m_4] ॥ ३५ ॥
-
-[^p239_m_3]: **य** --N चैव तृतीया चाधमा स्मृता
-
-[^p239_m_4]: **ज** -- निबोधत
+सर्वासामेव नारीणां त्रिविधा प्रकृतिः स्मृता ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -1160,16 +1139,20 @@ title = "२३ वैशिकः"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३५ उत्तमा मध्यमा</summary>
 
-*
+उत्तमा मध्यमा नीचा वेश्यानां तु स्वभाव-जाः ॥ ३५ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-*
+उत्तमा मध्यमा [^p239_m_3]नीचा वेश्यानां तु स्वभावजाः[^p239_m_4] ॥ ३५ ॥*
+
+[^p239_m_3]: **य** --N चैव तृतीया चाधमा स्मृता
+
+[^p239_m_4]: **ज** -- निबोधत
 </details>
 </details>
 
@@ -1700,20 +1683,15 @@ title = "२३ वैशिकः"
 <details open><summary>विश्वास-प्रस्तुतिः - ५५ यो विप्रियम्</summary>
 
 यो विप्रियं न कुरुते नार्याः किंचिद् विराग-संज्ञातम् ।  
-अज्ञातेप्सित-हृदयः स्मृतिमान्धृतिमान् स तु ज्येष्ठः ॥ ५५ ॥
+अज्ञातेप्सित-हृदयः स्मृतिमान्धृतिमान् स तु ज्येष्ठः ॥ ५५ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Manomohan Ghosh</summary>
-
-55\. A man is to be known as “clever” when he is sympathetic, able to endure hardship, skilled in pacifying anger in connexion with love, expert in sexual acts, and is honest, suppliant and not self-willed.
-</details>
-
 <details><summary>मूलम्</summary>
 
 यो विप्रियं न कुरुते [^p242_m_9]नार्याः किंचिद्विरागसंज्ञातम्[^p242_m_10] ।  
-[^p242_m_11]अज्ञातेप्सितहृदयः [^p242_m_12]स्मृतिमान्धृतिमान् स तु ज्येष्ठः[^p242_m_13] ।। ५५ ।।
+[^p242_m_11]अज्ञातेप्सितहृदयः [^p242_m_12]स्मृतिमान्धृतिमान् स तु ज्येष्ठः[^p242_m_13] ।। ५५ ।।*
 
 [^p242_m_9]: **य** --N धीरोदात्तः प्रियंवदो मानी
 
@@ -1736,55 +1714,38 @@ title = "२३ वैशिकः"
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-*
+मधुरस् त्यागी रागं न याति मदनस्य चापि वशमेति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-*
+मधुरस्त्यागी रागं न [^p242_m_14]याति मदनस्य चापि वशमेति ।
+
+[^p242_m_14]: **ढ** --नयति च
+
+    ......: नापि 15a. N स च भवेजज्येष्ठः
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ५६ मधुरस् त्यागी</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५६ अवमानितश् च</summary>
 
-मधुरस् त्यागी रागं न याति मदनस्य चापि वशमेति ।  
-अवमानितश् च नार्या विरज्यते चोत्तमः15a स पुमान् ॥ ५६ ॥
+अवमानितश् च नार्या विरज्यते चोत्तमः15a स पुमान् ॥ ५६ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Manomohan Ghosh</summary>
 
-56-57. A man is to be known as “superior” when he does not do anything displeasing, when he comes to know of her slight aversion, or has found out her motive completely, and has a good memory and self-command, is dignified, and knows thoroughly the mysteries of [human] feelings (lit. heart). One who is sweet [in manners], munificent and feels love, but is not overcome by passion, and when insulted by a woman gets disgusted with her, is also [to be known as] a “superior” man.[^mg25_38_38]
-
-[^mg25_38_38]: Cf. DR. II. 3-6a, BhP. p. 92. l, 2-3.
+55\. A man is to be known as “clever” when he is sympathetic, able to endure hardship, skilled in pacifying anger in connexion with love, expert in sexual acts, and is honest, suppliant and not self-willed.
 </details>
 
 <details><summary>मूलम्</summary>
 
-मधुरस्त्यागी रागं न [^p242_m_14]याति मदनस्य चापि वशमेति ।  
-अवमानितश्च नार्या विरज्यते चोत्तमः15a स पुमान्[^p242_m_15] ।। ५६ ।।
-
-[^p242_m_14]: **ढ** --नयति च
-
-    ......: नापि 15a. N स च भवेजज्येष्ठः
+अवमानितश्च नार्या विरज्यते चोत्तमः15a स पुमान्[^p242_m_15] ।। ५६ ।।*
 
 [^p242_m_15]: **य** --N **असौ** भवेज्ज्येष्ठः (**च**--N स च)
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
 </details>
 </details>
 
@@ -1795,6 +1756,13 @@ title = "२३ वैशिकः"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+56-57. A man is to be known as “superior” when he does not do anything displeasing, when he comes to know of her slight aversion, or has found out her motive completely, and has a good memory and self-command, is dignified, and knows thoroughly the mysteries of [human] feelings (lit. heart). One who is sweet [in manners], munificent and feels love, but is not overcome by passion, and when insulted by a woman gets disgusted with her, is also [to be known as] a “superior” man.[^mg25_38_38]
+
+[^mg25_38_38]: Cf. DR. II. 3-6a, BhP. p. 92. l, 2-3.
+</details>
 
 <details><summary>मूलम्</summary>
 

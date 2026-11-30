@@ -390,10 +390,32 @@ title = "२५ चित्राभिनयः"
 
 <pb n="267"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १२ यज्ञोपवीतदेशस्थमरालम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यज्ञोपवीत-देश-स्थमरालं हा समादिशेत् ।  
-स्वस्तिकौ विच्युतौ हारस्रग्दामार्थान् निदर्शयेत् ॥ १२ ॥
+यज्ञोपवीत-देश-स्थमरालं हासमादिशेत् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यज्ञोपवीत[^p267_m_1]देशस्थमरालं [^p267_m_2]हासमादिशेत् ।
+
+[^p267_m_1]: **च** -- N देशे तु कृत्वारालौ करावुभौ
+
+[^p267_m_2]: **ब** --हस्तं
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+आदावत्र शाखाविस्तरः गन्धर्व इत्यात्मनिर्देशादिगम्भी--  
+रोदात्तप्रसंगाद्राजोचितहारा--भिनय.......पवीतदेशस्थमरालमिति ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १२ स्वस्तिकौ</summary>
+
+स्वस्तिकौ विच्युतौ हारस्रग्दामार्थान् निदर्शयेत् ॥ १२ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -409,33 +431,9 @@ title = "२५ चित्राभिनयः"
 
 <details><summary>मूलम्</summary>
 
-यज्ञोपवीत[^p267_m_1]देशस्थमरालं [^p267_m_2]हासमादिशेत् ।  
-[^p267_m_3]स्वस्तिकौ विच्युतौ हारस्रग्दामार्थान् निदर्शयेत् ।। १२ ।।
-
-[^p267_m_1]: **च** -- N देशे तु कृत्वारालौ करावुभौ
-
-[^p267_m_2]: **ब** --हस्तं
+[^p267_m_3]स्वस्तिकौ विच्युतौ हारस्रग्दामार्थान् निदर्शयेत् ।। १२ ।।*
 
 [^p267_m_3]: **ब**--हारार्थहारयोगेषु
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-आदावत्र शाखाविस्तरः गन्धर्व इत्यात्मनिर्देशादिगम्भी--  
-रोदात्तप्रसंगाद्राजोचितहारा--भिनय.......पवीतदेशस्थमरालमिति ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
 </details>
 </details>
 
@@ -718,38 +716,31 @@ title = "२५ चित्राभिनयः"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - २१ दशाख्याश् च</summary>
-
-दशाख्याश् च शताख्याश् च सहस्राख्यास् तथैव च ।  
-पताकाभ्यां तु हस्ताभ्यां प्रयोज्यास्ताः प्रयोक्तृभिः ॥ २१ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-दशाख्याश्च शताख्याश्च सहस्राख्यास्तथैव च ।  
-पताकाभ्यां तु हस्ताभ्यां प्रयोज्यास्ताः[^p269_m_3] प्रयोक्तृभिः ।। २१ ।।
-
-[^p269_m_3]: **ज** -- अभिनेयाः
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-अथ सर्वव्यवहारोपयोगिसंख्याभिनयं प्रदर्शयन्नुक्तपूर्वाणामेव हस्तानामनुक्तं कर्म दर्शयति ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-*
+दशाख्याश् च शताख्याश् च सहस्राख्यास् तथैव च ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-*
+दशाख्याश्च शताख्याश्च सहस्राख्यास्तथैव च ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २१ पताकाभ्यां तु</summary>
+
+पताकाभ्यां तु हस्ताभ्यां प्रयोज्यास्ताः प्रयोक्तृभिः ॥ २१ ॥*
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+पताकाभ्यां तु हस्ताभ्यां प्रयोज्यास्ताः[^p269_m_3] प्रयोक्तृभिः ।। २१ ।।*
+
+[^p269_m_3]: **ज** -- अभिनेयाः
 </details>
 </details>
 
@@ -774,6 +765,11 @@ title = "२५ चित्राभिनयः"
 वाक्यार्थेनैव साध्यासौ परोक्षाभिनयेन च ।। २२ ।।
 
 [^p269_m_4]: **ज** -- संख्यायास्तु दशभ्यस्तु परतोऽभ्यधिका यदा । वाचिकेनैव साध्याः
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+अथ सर्वव्यवहारोपयोगिसंख्याभिनयं प्रदर्शयन्नुक्तपूर्वाणामेव हस्तानामनुक्तं कर्म दर्शयति ।
 </details>
 </details>
 
@@ -995,10 +991,24 @@ title = "२५ चित्राभिनयः"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ३२ ऋतुजानां तु</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ऋतु-जानां तु पुष्पाणां गन्धाघ्राणैस् तथैव च ।  
-रूक्षस्य वायोः स्पर्शाच् च शिशिरं रूपयेद् बुधः4a ॥ ३२ ॥
+ऋतु-जानां तु पुष्पाणां गन्धाघ्राणैस् तथैव च ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+[^p271_m_4]ऋतुजानां तु पुष्पाणां गन्धाघ्राणैस्तथैव च ।
+
+[^p271_m_4]: **ज** -अनिलस्य सुखस्पर्शादृतुजानां तथैव च । गन्धाघ्राणेन पुष्पाणां 4a N.reads as: शुभस्य वायोः स्पर्शेन गन्धाघ्र (घ्रा)णेन चैव हि । ऋतुजानां तु पुष्पाणां शिशिरं रूपयेद् बुधः ।। It seems 'a' &amp; 'c' have changed places
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ३२ रूक्षस्य वायोः</summary>
+
+रूक्षस्य वायोः स्पर्शाच् च शिशिरं रूपयेद् बुधः4a ॥ ३२ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1010,10 +1020,7 @@ title = "२५ चित्राभिनयः"
 
 <details><summary>मूलम्</summary>
 
-[^p271_m_4]ऋतुजानां तु पुष्पाणां गन्धाघ्राणैस्तथैव च ।  
-रूक्षस्य वायोः स्पर्शाच्च शिशिरं रूपयेद्बुधः4a ।। ३२ ।।
-
-[^p271_m_4]: **ज** -अनिलस्य सुखस्पर्शादृतुजानां तथैव च । गन्धाघ्राणेन पुष्पाणां 4a N.reads as: शुभस्य वायोः स्पर्शेन गन्धाघ्र (घ्रा)णेन चैव हि । ऋतुजानां तु पुष्पाणां शिशिरं रूपयेद् बुधः ।। It seems 'a' &amp; 'c' have changed places
+रूक्षस्य वायोः स्पर्शाच्च शिशिरं रूपयेद्बुधः4a ।। ३२ ।।*
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -1043,19 +1050,6 @@ title = "२५ चित्राभिनयः"
 कुर्यादिति संबन्धः ।......णोऽभिनयः शोकोचितेन मुखविकूणनादिना । ननु विभावः कथमाभिनय  
 इत्याशङ्क्याह विभावेनाहृतं कार्यमिति । विभावः करणत्वाद्गमक इति यावत् । विभावेन हि कार्यमाहृतम् ।  
 सामग्री हि कार्यं व्यभिचरन्ती गमयत्येव ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
 </details>
 </details>
 
@@ -1177,10 +1171,24 @@ title = "२५ चित्राभिनयः"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ३८ एतानृतूनर्थवशाद्दर्शयेद्धि</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतानृतूनर्थ-वशाद्दर्शयेद्धि रसानुगान् ।  
-सुखिनस्तु सुखोपेतान् दुःखार्थान् दुःख-संयुतान् ॥ ३८ ॥
+एतानृतूनर्थ-वशाद्दर्शयेद्धि रसानुगान् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एतानृतूनर्थवशा[^p272_m_3]द्दर्शयेद्धि रसानुगान् ।
+
+[^p272_m_3]: ज --प्रयुञ्जीत विचक्षणः । दुःखोपेतांस्तु दुःखेन सुखोपेतान्सुखेषु च
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ३८ सुखिनस्तु</summary>
+
+सुखिनस्तु सुखोपेतान् दुःखार्थान् दुःख-संयुतान् ॥ ३८ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1198,23 +1206,7 @@ title = "२५ चित्राभिनयः"
 
 <details><summary>मूलम्</summary>
 
-एतानृतूनर्थवशा[^p272_m_3]द्दर्शयेद्धि रसानुगान् ।  
-सुखिनस्तु सुखोपेतान् दुःखार्थान् दुःखसंयुतान् ।। ३८ ।।
-
-[^p272_m_3]: ज --प्रयुञ्जीत विचक्षणः । दुःखोपेतांस्तु दुःखेन सुखोपेतान्सुखेषु च
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
+सुखिनस्तु सुखोपेतान् दुःखार्थान् दुःखसंयुतान् ।। ३८ ।।*
 </details>
 </details>
 
@@ -1330,10 +1322,30 @@ title = "२५ चित्राभिनयः"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ४२ गुरुर् मित्रम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गुरुर् मित्रं सखा स्निग्धः संबन्धी बन्धुर् एव वा ।  
-आवेद्यते हि यः प्राप्तः स विभाव इति स्मृतः ॥ ४२ ॥
+गुरुर् मित्रं सखा स्निग्धः संबन्धी बन्धुर् एव वा ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+गुरुर्मित्रं सखा स्निग्धः संबन्धी बन्धुरेव वा ।
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+तदुदाहरति गुरुर्मित्रमित्यादि ।
+
+गुरुदर्शने सति विनयग्रहणे आदावुत्साह एव मित्रादेर्यथोचितं  
+हर्षादनुभावत्वं योज्यम् ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ४२ आवेद्यते हि</summary>
+
+आवेद्यते हि यः प्राप्तः स विभाव इति स्मृतः ॥ ४२ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1347,16 +1359,10 @@ title = "२५ चित्राभिनयः"
 
 <details><summary>मूलम्</summary>
 
-गुरुर्मित्रं सखा स्निग्धः संबन्धी बन्धुरेव वा ।  
-आवेद्यते हि यः प्राप्तः स विभाव इति स्मृतः ।। ४२ ।।
+आवेद्यते हि यः प्राप्तः स विभाव इति स्मृतः ।। ४२ ।।*
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
-
-तदुदाहरति गुरुर्मित्रमित्यादि ।
-
-गुरुदर्शने सति विनयग्रहणे आदावुत्साह एव मित्रादेर्यथोचितं  
-हर्षादनुभावत्वं योज्यम् ।
 
 मित्रं कार्यवशात् समानख्यातियोगत्वात् सखा सहपांसुक्रीडनापरिचितः **आवेद्यत**  
 इत्यनेन दर्शनविषयस्यैव भावतेति दर्शयति ।
@@ -1366,9 +1372,10 @@ title = "२५ चित्राभिनयः"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४३ यत्त्वस्य</summary>
 
-*
+यत्त्वस्य संभ्रमोत्थानैर् अर्घ्य-पाद्यासनादिभिः ।  
+पूजनं क्रियते भक्त्या सो ऽनुभावः प्रकीर्तितः ॥ ४३ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1380,27 +1387,8 @@ title = "२५ चित्राभिनयः"
 
 <details><summary>मूलम्</summary>
 
-*
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ४३ यत्त्वस्य</summary>
-
-यत्त्वस्य संभ्रमोत्थानैर् अर्घ्य-पाद्यासनादिभिः ।  
-पूजनं क्रियते भक्त्या सो ऽनुभावः प्रकीर्तितः ॥ ४३ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-43\. Reply to a message given to the Messenger is [also] called a Consequent marked by such a reply.
-</details>
-
-<details><summary>मूलम्</summary>
-
 यत्त्वस्य संभ्रमोत्थानैरर्घ्यपाद्यासनादिभिः[^p273_m_1] ।  
-पूजनं क्रियते [^p273_m_2]भक्त्या[^p273_m_3] सोऽनुभावः प्रकीर्तितः ।। ४३ ।।
+पूजनं क्रियते [^p273_m_2]भक्त्या[^p273_m_3] सोऽनुभावः प्रकीर्तितः ।। ४३ ।।*
 
 [^p273_m_1]: **ज** --अर्ध्यासनपरिग्रहैः
 
@@ -1418,19 +1406,6 @@ title = "२५ चित्राभिनयः"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
-</details>
-</details>
-
 <pb n="274"/>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ४४ एवम् अन्येष्व्</summary>
@@ -1443,13 +1418,12 @@ title = "२५ चित्राभिनयः"
 
 <details><summary>Manomohan Ghosh</summary>
 
-44\. In these ways the Determinants and the Consequents are to be represented by men as well as women.
+43\. Reply to a message given to the Messenger is [also] called a Consequent marked by such a reply.
 </details>
 
 <details><summary>मूलम्</summary>
 
 एवमन्येष्वपि ज्ञेयो नानाकार्यप्रदर्शनात् ।  
-  
 विभावो वापि भावो वा विज्ञेयोऽर्थवशाद्बुधैः ।। ४४ ।।[^p274_m_star]
 
 [^p274_m_star]: 1N. अनुभावः स विज्ञेयः 1a **ज** --पर 1bN. अनुभावोऽपि वा पुनः 1cN. अभिनेयस्तु पुरुषैः प्रमदाभिस्तवैव ।।
@@ -1483,13 +1457,7 @@ title = "२५ चित्राभिनयः"
 
 <details><summary>Manomohan Ghosh</summary>
 
-45\. In the representation of their own nature, men should assume the Vaiṣṇava posture[^mg26_28_28] and women the Āyata[^mg26_29_29] or the Avahittha[^mg26_30_30] postures in relation to [appropriate] actions.
-
-[^mg26_28_28]: See XI. 51-52.
-
-[^mg26_29_29]: See XIII. 157-170.
-
-[^mg26_30_30]: ibid.
+44\. In these ways the Determinants and the Consequents are to be represented by men as well as women.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1524,7 +1492,13 @@ title = "२५ चित्राभिनयः"
 
 <details><summary>Manomohan Ghosh</summary>
 
-46\. [But] there occurring special need for the same, other postures may [also] be introduced for the representation of different Psychological States in special types of play.
+45\. In the representation of their own nature, men should assume the Vaiṣṇava posture[^mg26_28_28] and women the Āyata[^mg26_29_29] or the Avahittha[^mg26_30_30] postures in relation to [appropriate] actions.
+
+[^mg26_28_28]: See XI. 51-52.
+
+[^mg26_29_29]: See XIII. 157-170.
+
+[^mg26_30_30]: ibid.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1540,10 +1514,32 @@ title = "२५ चित्राभिनयः"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ४७ स्वभावाभिनये</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वभावाभिनये स्थानं पुंसां कार्यं तु वैष्णवम् ।  
-आयतं वावहित्थं वा स्त्रीणां कार्यं स्वभावतः ॥ ४७ ॥
+स्वभावाभिनये स्थानं पुंसां कार्यं तु वैष्णवम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+46\. [But] there occurring special need for the same, other postures may [also] be introduced for the representation of different Psychological States in special types of play.
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्वभावाभिनये स्थानं पुंसां कार्यं तु वैष्णवम् ।
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+गतिं च दर्शयति स्वभावाभिनय इत्यादिना ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ४७ आयतं वावहित्थम्</summary>
+
+आयतं वावहित्थं वा स्त्रीणां कार्यं स्व-भावतः ॥ ४७ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1557,26 +1553,7 @@ title = "२५ चित्राभिनयः"
 
 <details><summary>मूलम्</summary>
 
-स्वभावाभिनये स्थानं पुंसां कार्यं तु वैष्णवम् ।  
-आयतं वावहित्थं वा स्त्रीणां कार्यं स्वभावतः ।। ४७ ।।
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-गतिं च दर्शयति स्वभावाभिनय इत्यादिना ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
+आयतं वावहित्थं वा स्त्रीणां कार्यं स्वभावतः ।। ४७ ।।*
 </details>
 </details>
 
@@ -1869,12 +1846,6 @@ title = "२५ चित्राभिनयः"
 
 [^p276_m_4]: द --सस्वरैः
 </details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-दुःखमिति शोकः भूम्यां हस्ताभ्यां  
-च ये घाता हस्तताधाडनानि तथाभूतैर्हस्ताभ्यां घातास्तैराकाशस्येति शून्योऽप्यवलम्बन (?) प्रवृत्तेत्यर्थः ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ५९ भूमिपाताभिघातैश्</summary>
@@ -1898,6 +1869,12 @@ title = "२५ चित्राभिनयः"
 [^p276_m_5]: प --हस्त, भूमिघाता--Ghosh 5a(N). नियोजयेत्
 
 [^p276_m_6]: प --आनन्दार्थसमुत्पन्नं 6a (N) तत्स्त्रीणां च प्रयोजयेत्
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+दुःखमिति शोकः भूम्यां हस्ताभ्यां  
+च ये घाता हस्तताधाडनानि तथाभूतैर्हस्ताभ्यां घातास्तैराकाशस्येति शून्योऽप्यवलम्बन (?) प्रवृत्तेत्यर्थः ।
 </details>
 </details>
 
@@ -2020,38 +1997,31 @@ been mentioned before should be applied to women, and men of the inferior type.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ६५ गात्राणाम्</summary>
-
-गात्राणां कम्पनैश्चैव मदः कार्यो भवेत्स्त्रियाः ।  
-अनेन विधिना कार्यः (र्याः ?) प्रयोगाः कारणोत्थिताः ॥ ६५ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-65\. Parrots, Śārikās and small birds like these, are to be indicated by two moving fingers in the Tripatāka hand.
-</details>
-
-<details><summary>मूलम्</summary>
-
-गात्राणां कम्पनैश्चैव मदः कार्यो भवेत्स्त्रियाः ।  
-अनेन विधिना कार्यः (र्याः ?) प्रयोगाः [^p277_m_9]कारणोत्थिताः ।। ६५ ।।
-
-[^p277_m_9]: द--करणान्वितः
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-*
+गात्राणां कम्पनैश्चैव मदः कार्यो भवेत्स्त्रियाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-*
+गात्राणां कम्पनैश्चैव मदः कार्यो भवेत्स्त्रियाः ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ६५ अनेन विधिना</summary>
+
+अनेन विधिना कार्यः (र्याः ?) प्रयोगाः कारणोत्थिताः ॥ ६५ ॥*
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अनेन विधिना कार्यः (र्याः ?) प्रयोगाः [^p277_m_9]कारणोत्थिताः ।। ६५ ।।*
+
+[^p277_m_9]: द--करणान्वितः
 </details>
 </details>
 
@@ -2065,7 +2035,7 @@ been mentioned before should be applied to women, and men of the inferior type.
 
 <details><summary>Manomohan Ghosh</summary>
 
-66\. But birds like peacocks, cranes and swans which are naturally big are to be indicated by proper Recakas and Aṅgahāras.
+65\. Parrots, Śārikās and small birds like these, are to be indicated by two moving fingers in the Tripatāka hand.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2079,25 +2049,36 @@ been mentioned before should be applied to women, and men of the inferior type.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ६७ धैर्यमाधुर्यसम्पन्ना</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धैर्यमाधुर्य-संपन्ना भावाः कार्यास् तु पौरुषाः ।  
-त्रिपताका ङ्गुलीभ्यां तु वलिताभ्यां प्रयोजयेत् ॥ ६७ ॥
+धैर्यमाधुर्यसंपन्ना भावाः कार्यास् तु पौरुषाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Manomohan Ghosh</summary>
 
-67\. Asses, camels, elephants, lions, tigers, cows, buffaloes and the like should be indicated by Gaits and gestures [suitable to them].
+66\. But birds like peacocks, cranes and swans which are naturally big are to be indicated by proper Recakas and Aṅgahāras.
 </details>
 
 <details><summary>मूलम्</summary>
 
-धैर्यमाधुर्यसंपन्ना भावाः कार्यास्तु पौरुषाः[^p277_m_12] ।  
-त्रिपताका[^p277_m_13] ङ्गुलीभ्यां तु वलिताभ्यां प्रयोजयेत् ।। ६७ ।।
+धैर्यमाधुर्यसंपन्ना भावाः कार्यास्तु पौरुषाः[^p277_m_12] ।
 
 [^p277_m_12]: **ज** --पुरुषाणां प्रयोजयेत्
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ६७ त्रिपताका</summary>
+
+त्रिपताका ङ्गुलीभ्यां तु वलिताभ्यां प्रयोजयेत् ॥ ६७ ॥*
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+त्रिपताका[^p277_m_13] ङ्गुलीभ्यां तु वलिताभ्यां प्रयोजयेत् ।। ६७ ।।*
 
 [^p277_m_13]: **द** --काभ्यां तु हस्ताभ्यां 13 a (N). शुकसारिकान्यपुष्टां सूक्ष्मान्य (न) न्यांश्च पक्षिणः । शिखिनः सारसा हंसाः स्थूला येऽन्ये च पक्षिणः ।।
 </details>
@@ -2111,19 +2092,6 @@ been mentioned before should be applied to women, and men of the inferior type.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ६८ 13aशुकाश् च</summary>
 
 13aशुकाश् च शारिकाश्चैव सूक्ष्मा ये चापि पक्षिणः ।  
@@ -2134,7 +2102,7 @@ been mentioned before should be applied to women, and men of the inferior type.
 
 <details><summary>Manomohan Ghosh</summary>
 
-68-60. Bhūtas, Piśācas, Yakṣas, Dānavas and Rākṣasas when they are not visible, should be indicated by the Aṅgahāras. But when they are visible they should be indicated by [the representation of] fear, dismay and astonishment.
+67\. Asses, camels, elephants, lions, tigers, cows, buffaloes and the like should be indicated by Gaits and gestures [suitable to them].
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2153,6 +2121,11 @@ been mentioned before should be applied to women, and men of the inferior type.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+68-60. Bhūtas, Piśācas, Yakṣas, Dānavas and Rākṣasas when they are not visible, should be indicated by the Aṅgahāras. But when they are visible they should be indicated by [the representation of] fear, dismay and astonishment.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2475,7 +2448,6 @@ been mentioned before should be applied to women, and men of the inferior type.
 <details><summary>मूलम्</summary>
 
 [^p279_m_7]एतेषां चेष्टितं कुर्यादङ्गाद्यैः सदृशैर्बुधैः ।  
-  
 दोलाभिनयनं कुर्याद्दोलायास्तु विलोलनैः[^p280_m_1] ।। ८३ ।।
 
 [^p279_m_7]: **ज**--N एवं विधा नरा ये तु कुर्यात्तेषां (तेषां कार्यं N ) विचेष्टितम् **न**--तेषामभिनयः कार्यो मुखगात्रविचेष्टितैः
@@ -2643,7 +2615,6 @@ Words in a play, which are connected with secrecy should be spoken in one’s ea
 <details><summary>मूलम्</summary>
 
 [^p280_m_9]सावितर्कं तु तद्योज्यं प्रायशो नाटकादिषु ।  
-  
 निगूढभावसंयुक्तमपवारितकं स्मृतम् ।। ८९ ।।
 
 [^p280_m_9]: 89 ab (G.O.S)not read in (N) V. 89 cd (G.O.S.,) is V. 88cd (N)
@@ -3048,36 +3019,29 @@ Words in a play, which are connected with secrecy should be spoken in one’s ea
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १०५ तत्र प्रथमवेगे</summary>
-
-तत्र प्रथमवेगे तु क्षाम-वक्त्र-कपोलता ।  
-कृशत्वे ऽभिनयः कार्यो वाक्यानाम् अल्प-भाषणम् ॥ १०५ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-105\. Death from drinking poison should be represented by throwing out of hands and feet and other limbs, and the power of the poison will lead to the quivering action of the [different] parts of the body.
-</details>
-
-<details><summary>मूलम्</summary>
-
-तत्र प्रथमवेगे तु क्षामवक्त्रकपोलता ।  
-कृशत्वेऽभिनयः कार्यो वाक्यानामल्पभाषणम् ।। १०५ ।।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-*
+तत्र प्रथमवेगे तु क्षाम-वक्त्र-कपोलता ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-*
+तत्र प्रथमवेगे तु क्षामवक्त्रकपोलता ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १०५ कृशत्वे ऽभिनयः</summary>
+
+कृशत्वे ऽभिनयः कार्यो वाक्यानाम् अल्पभाषणम् ॥ १०५ ॥*
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+कृशत्वेऽभिनयः कार्यो वाक्यानामल्पभाषणम् ।। १०५ ।।*
 </details>
 </details>
 
@@ -3091,7 +3055,7 @@ Words in a play, which are connected with secrecy should be spoken in one’s ea
 
 <details><summary>Manomohan Ghosh</summary>
 
-106-107. The first stage of the action of poison is the thinness of the body, the second tremor, the third a burning sensation, the fourth hiccup, the fifth froth [in the mouth], the sixth breaking of the neck, the seventh paralysis and the eighth death.
+105\. Death from drinking poison should be represented by throwing out of hands and feet and other limbs, and the power of the poison will lead to the quivering action of the [different] parts of the body.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3119,6 +3083,11 @@ Words in a play, which are connected with secrecy should be spoken in one’s ea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+106-107. The first stage of the action of poison is the thinness of the body, the second tremor, the third a burning sensation, the fourth hiccup, the fifth froth [in the mouth], the sixth breaking of the neck, the seventh paralysis and the eighth death.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3157,7 +3126,7 @@ Words in a play, which are connected with secrecy should be spoken in one’s ea
 
 <details open><summary>विश्वास-प्रस्तुतिः - १०९ 1aअंसकपोलस्पर्शः</summary>
 
-1aअंसक-पोल-स्पर्शः शिरसो ऽथ विनामनं शिरो ऽपाङ्गः1 ।  
+1aअंस-कपोल-स्पर्शः शिरसो ऽथ विनामनं शिरो ऽपाङ्गः1 ।  
 सर्वेन्द्रिय-संमोहाज् जडताम् एवं त्वभिनयेत्तु ॥ १०९ ॥
 </details>
 
@@ -3261,6 +3230,12 @@ Breaking of the neck (*śirobhañja* = *grivābhaṅga*) should be represented b
 
 अर्थपुनरुक्तमहो  
 साधु भद्रं चेत्यादि ।
+
+> **पाठान्तरम् (व्या, पु. 284, 1)**: **प** -- स्पर्शात् ग्रीवाभङ्गाद्विवर्तनाच्छिरसः । बाह्येन्द्रिय
+
+> **पाठान्तरम् (व्या, पु. 284, 2)**: **प** --प्रचारणाद्वा महीनिपतनाच्च । व्याधिविषाभ्यां मरणं कर्तव्यं नर्तंकैरेवम् । एतेऽभिनयविशेषाः कर्तव्या भावसत्वसंयुक्ताः । अन्ये च लौकिका ये तु ते सर्वे लोकतः कार्याः 2a (N) नाट्ययोगे
+
+> **पाठान्तरम् (व्या, पु. 284, 3)**: N एतानि वचनानीह
 </details>
 </details>
 
@@ -3290,12 +3265,6 @@ Breaking of the neck (*śirobhañja* = *grivābhaṅga*) should be represented b
 प्रहसनप्रधानतया यथा प्रत्यङ्गेन केनचित्संस्कारांशेनाहीनं कार्यम् ।
 
 अत एव विकृतत्वाद्धासप्रधानं तत्राप्यभिनयोऽप्यलाक्षणिको हासायैव यथातथापि ।।
-
-> **पाठान्तरम् (व्या, पु. 284, 1)**: **प** -- स्पर्शात् ग्रीवाभङ्गाद्विवर्तनाच्छिरसः । बाह्येन्द्रिय
-
-> **पाठान्तरम् (व्या, पु. 284, 2)**: **प** --प्रचारणाद्वा महीनिपतनाच्च । व्याधिविषाभ्यां मरणं कर्तव्यं नर्तंकैरेवम् । एतेऽभिनयविशेषाः कर्तव्या भावसत्वसंयुक्ताः । अन्ये च लौकिका ये तु ते सर्वे लोकतः कार्याः 2a (N) नाट्ययोगे
-
-> **पाठान्तरम् (व्या, पु. 284, 3)**: N एतानि वचनानीह
 </details>
 </details>
 
@@ -3456,44 +3425,22 @@ Breaking of the neck (*śirobhañja* = *grivābhaṅga*) should be represented b
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवम् एते मया प्रोक्ता नाट्ये चाभिनयाः क्रमात् ।  
-अन्ये तु लौकिका ये ते लोका ग्राह्याः सदा बुधैः ॥
+एवम् एते मया प्रोक्ता नाट्ये चाभिनयाः क्रमात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-एवमेते मया प्रोक्ता [^p286_m_1]नाट्ये चाभिनयाः क्रमात् ।  
-अन्ये तु लौकिका ये ते लोका ग्राह्याः सदा बुधैः[^p286_m_2] ।।
+एवमेते मया प्रोक्ता [^p286_m_1]नाट्ये चाभिनयाः क्रमात् ।
 
 [^p286_m_1]: **प**--भावा नाट्यसमाश्रयाः । नोक्ता ये तु मया तेऽपि
-
-[^p286_m_2]: **प**--प्रयोगतः 2a N. एवमेतन्मया प्रोक्ता भावा ह्यभिनयं प्रति । नोक्ता येऽपि तु तेऽप्यत्र लोकद्ग्राह्यास्तु पण्डितैः ।। 3a N. लोकाध्यात्मपदार्थेषु 3b N. लोकाध्यात्मनि संभूतं छन्दश्शब्दमसमन्वितं ।
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-किमेतावानभिनयप्रकारः नेत्याह अन्ये तु लौकिका इति ।
 </details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-१९९२a ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-१९९२a ।।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
+अन्ये तु लौकिका ये ते लोका ग्राह्याः सदा बुधैः ॥ १९९२a ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3505,7 +3452,14 @@ Breaking of the neck (*śirobhañja* = *grivābhaṅga*) should be represented b
 
 <details><summary>मूलम्</summary>
 
-*
+अन्ये तु लौकिका ये ते लोका ग्राह्याः सदा बुधैः[^p286_m_2] ।। १९९२a ।।*
+
+[^p286_m_2]: **प**--प्रयोगतः 2a N. एवमेतन्मया प्रोक्ता भावा ह्यभिनयं प्रति । नोक्ता येऽपि तु तेऽप्यत्र लोकद्ग्राह्यास्तु पण्डितैः ।। 3a N. लोकाध्यात्मपदार्थेषु 3b N. लोकाध्यात्मनि संभूतं छन्दश्शब्दमसमन्वितं ।
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+किमेतावानभिनयप्रकारः नेत्याह अन्ये तु लौकिका इति ।
 </details>
 </details>
 
@@ -3625,9 +3579,7 @@ Breaking of the neck (*śirobhañja* = *grivābhaṅga*) should be represented b
 
 [^p287_m_2]: **ज**--नियमं
 
-[^p287_m_3]: **ज**--नाना 4. **ज**--तासु 4aN. तस्माल्लोकः प्रमाणं
-
-    ....:
+[^p287_m_3]: **ज**--नाना 4. **ज**--तासु 4aN. तस्माल्लोकः प्रमाणं …
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>

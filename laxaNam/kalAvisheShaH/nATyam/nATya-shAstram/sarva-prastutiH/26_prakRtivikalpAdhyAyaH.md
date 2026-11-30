@@ -594,13 +594,16 @@ Whenever there is [any] merit in women’s recitation and sweetness of voice in 
 ननु विपर्ययोऽपि दृष्ट इत्याशङ्क्या तावलङ्कारा(श्लो. १९)विति ।
 
 कदाचित्कापीति यावत् ।
+
+तत्र  
+स्त्रीपुरुषप्रयोगमनुकरोतीत्ययमेव प्रचुरः प्रकार इति दर्शयति ।
 </details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - १८ माधुर्यगुणाविहीनम्</summary>
 
 माधुर्यगुणा-विहीनं शोभां जनयेन् न तद् गीतम् ।  
-यत्र स्त्रीणां पाठ्याद् गुणैर् नराणां च कण्ठमाधुर्यम् ॥ १८ ॥
+यत्र स्त्रीणां पाठ्याद् गुणैर् नराणां च कण्ठमाधुर्यम् ॥ १८ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -617,26 +620,7 @@ Whenever there is [any] merit in women’s recitation and sweetness of voice in 
 <details><summary>मूलम्</summary>
 
 माधुर्यगुणाविहीनं शोभां जनयेन्न तद्गीतम् ।  
-यत्र स्त्रीणां पाठ्याद्गुणैर्नराणां च कण्ठमाधुर्यम् ॥ १८ ॥
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-तत्र  
-स्त्रीपुरुषप्रयोगमनुकरोतीत्ययमेव प्रचुरः प्रकार इति दर्शयति ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
+यत्र स्त्रीणां पाठ्याद्गुणैर्नराणां च कण्ठमाधुर्यम् ॥ १८ ॥*
 </details>
 </details>
 

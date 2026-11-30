@@ -204,44 +204,20 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <pb n="072"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७ विष्णुप्रहरणम्</summary>
 
-विष्णु-प्रहरणं चैव नागराजं च वासुकिम् ।
+विष्णु-प्रहरणं चैव नागराजं च वासुकिम् ।  
+वज्रं/?/ विद्युत् समुद्रांश् च गन्धर्वाप्सरसो मुनीम् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-विष्णुप्रहरणं चैव नागराजं च वासुकिम्[^p072_m_1] ।
+विष्णुप्रहरणं चैव नागराजं च वासुकिम्[^p072_m_1] ।  
+वज्रं/?/ विद्युत्समुद्रांश्च गन्धर्वाप्सरसो मुनीम्[^p072_m_2] ॥ ७ ॥
 
 [^p072_m_1]: क्ष.ठ.म. त. खगेश्वरम् । N. तथैव च ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-वज्रं/?
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-वज्रं/?
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ७ /</summary>
-
-/ विद्युत्-समुद्रांश् च गन्धर्वाप्सरसो मुनीम् ॥ ७ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-/ विद्युत्समुद्रांश्च गन्धर्वाप्सरसो मुनीम्[^p072_m_2] ॥ ७ ॥
 
 [^p072_m_2]: N. ऋषीन् ।
 </details>
@@ -816,11 +792,6 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 [^p074_m_13]: N.रुद्रः सर्षिगणस्तथा । क्ष.ठ.म. रद्राश्च ऋषयस्तथा । न. त. रुद्राश्चाप्सरसस्तथा ।
 </details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-उत्तरपूर्वे ऐशानस्तम्भ इत्यर्थः ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - २७ दक्षिणेन</summary>
@@ -842,22 +813,9 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <pb n="075"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २८ नैऋ/?/त्याम्</summary>
 
-नैऋ/?
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-नैऋ/?
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - २८ /त्याम्</summary>
-
-/त्यां राक्षसांश्चैव भूतानि च निवेशयेत् ।  
+नैऋ/?/त्यां राक्षसांश्चैव भूतानि च निवेशयेत् ।  
 पश्चिमायां समुद्रांश् च वरुणं याद् असां पतिम् ॥ २८ ॥
 </details>
 
@@ -865,12 +823,17 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 
 <details><summary>मूलम्</summary>
 
-/त्यां राक्षसांश्चैव [^p075_m_1]भूतानि च निवेशयेत् ।  
+नैऋ/?/त्यां राक्षसांश्चैव [^p075_m_1]भूतानि च निवेशयेत् ।  
 पश्चिमायां समुद्रांश्च वरुणं [^p075_m_2]यादसां पतिम् ।। २८ ।।
 
 [^p075_m_1]: क्ष.ठ.म. नैऋ/?/तांश्चैव सर्वभूतान् ।
 
 [^p075_m_2]: क्ष.ठ.म. च निवेशयेत् । न. चाम्भसां पतिम् ।
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+उत्तरपूर्वे ऐशानस्तम्भ इत्यर्थः ।
 </details>
 </details>
 
@@ -1663,7 +1626,7 @@ Having made obeisance to these, and other divine sages (*devarṣi*), he should 
 <details open><summary>विश्वास-प्रस्तुतिः - ६० कामपाल नमो</summary>
 
 (भूतेभ्यश् च नमो नित्यं येषाम् एष बलिः प्रियः ।)  
-काम-पाल नमो नत्यं यस्यायं ते विधिः कृतः ॥ ६० ॥
+कामपाल नमो नत्यं यस्यायं ते विधिः कृतः ॥ ६० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

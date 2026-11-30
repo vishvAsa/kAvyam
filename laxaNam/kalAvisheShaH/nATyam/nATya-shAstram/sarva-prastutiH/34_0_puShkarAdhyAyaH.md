@@ -28,10 +28,9 @@ title = "३४ ० पुष्कराध्यायः"
 
 <pb n="409"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १ ततवाद्यविधानम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततवाद्यविधानं तु यन् मयाऽभिहितं पुरा ।  
-अवनद्धगतस्यापि तस्य वक्ष्यामि लक्षणम् ॥ १ ॥
+ततवाद्य्-अविधानं तु यन् मयाऽभिहितं पुरा ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -49,55 +48,26 @@ title = "३४ ० पुष्कराध्यायः"
 
 <details><summary>मूलम्</summary>
 
-[^p409_m_1]ततवाद्यविधानं तु यन् मयाऽभिहितं पुरा ।  
-अवनद्धगतस्यापि तस्य वक्ष्यामि लक्षणम्[^p409_m_2] ॥ १ ॥
+[^p409_m_1]ततवाद्यविधानं तु यन् मयाऽभिहितं पुरा ।
 
 [^p409_m_1]: **ज**. ततातोद्यविधिस्त्वेष मया प्रोक्तः समासतः । अवनद्धविभागेन लक्षणं कर्म चैव हि । आत्यानां प्रवक्ष्यामि विधिं वादनमेव च
 
-[^p409_m_2]: **र**. अवनद्धस्य वक्ष्यामि लक्षणं कर्म चैव हि 2a.N: अवनद्धस्य वक्ष्यामि लक्षणं कर्म चैव हि । (१-२)यथोक्तं मुनिभिः पूर्वं स्वातिपुष्करनारदैः ॥ 1cd(G.O.S.) not read in(N), N(cd)is V
-
 > **पाठान्तरम् (पु. 409, 2)**: ab(G.O.S.)
 </details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-**ततवाद्यविधानं तु यन्  
-मये**ति ।
-
-**यत्तद्विधानं** पूर्वमुक्तं **तस्यैव लक्षणं वक्ष्यामि**ति सङ्गतिः पुनरर्धः(र्थः) ।
-
-न च पुनरुक्ततया तावदन्तर्धानं  
-गतमिति प्राप्तमपि तस्य विधेयस्वरूपं भवति तच्च नोक्तमिति ।
-
-अवहननं चर्मणा बन्धः ।
-
-स यद्यपि वीणादावस्ति  
-तथापि स्वोंऽशोऽत्रारादुपकारी न सन्निपत्य तन्त्रीपणवादौ ततांशवदिति ।
-
-तत्र व्यपदेशोऽपि कृतः ।
-
-तत एव  
-बद्धपाणिकरटादीनि ।
-
-यद्वादकेषु पक्षातोद्यकव्यवहारो लोके तैश्च संयुक्तं कृत्वापि ।
-</details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १ अवनद्धगतस्यापि</summary>
 
-2a
+अवनद्धगतस्यापि तस्य वक्ष्यामि लक्षणम् ॥ १ ॥ 2a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-2a
-</details>
+अवनद्धगतस्यापि तस्य वक्ष्यामि लक्षणम्[^p409_m_2] ॥ १ ॥2a
 
-<details><summary>अभिनवगुप्तः</summary>
-
-**तथे**ति तस्माद्धेतोरुक्तम् ।
+[^p409_m_2]: **र**. अवनद्धस्य वक्ष्यामि लक्षणं कर्म चैव हि 2a.N: अवनद्धस्य वक्ष्यामि लक्षणं कर्म चैव हि । (१-२)यथोक्तं मुनिभिः पूर्वं स्वातिपुष्करनारदैः ॥ 1cd(G.O.S.) not read in(N), N(cd)is V
 </details>
 </details>
 
@@ -144,6 +114,28 @@ title = "३४ ० पुष्कराध्यायः"
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
+
+**ततवाद्यविधानं तु यन्  
+मये**ति ।
+
+**यत्तद्विधानं** पूर्वमुक्तं **तस्यैव लक्षणं वक्ष्यामि**ति सङ्गतिः पुनरर्धः(र्थः) ।
+
+न च पुनरुक्ततया तावदन्तर्धानं  
+गतमिति प्राप्तमपि तस्य विधेयस्वरूपं भवति तच्च नोक्तमिति ।
+
+अवहननं चर्मणा बन्धः ।
+
+स यद्यपि वीणादावस्ति  
+तथापि स्वोंऽशोऽत्रारादुपकारी न सन्निपत्य तन्त्रीपणवादौ ततांशवदिति ।
+
+तत्र व्यपदेशोऽपि कृतः ।
+
+तत एव  
+बद्धपाणिकरटादीनि ।
+
+यद्वादकेषु पक्षातोद्यकव्यवहारो लोके तैश्च संयुक्तं कृत्वापि ।
+
+**तथे**ति तस्माद्धेतोरुक्तम् ।
 
 तस्मान् **मृदङ्गाणां**(नां) त्रयाणां पुष्कराणां **पणवस्य दर्दरस्य च** लक्षणात्मकं **विधानं** चर्मादिकारणत्वं **वाद्यं**  
   
@@ -209,7 +201,7 @@ title = "३४ ० पुष्कराध्यायः"
 
 <details open><summary>विश्वास-प्रस्तुतिः - ५ तस्मिञ् जलाशये</summary>
 
-तस्मिञ् जलाशये यावत् प्रविष्टः(वृत्तः) पाक-शासनः ।  
+तस्मिञ् जलाशये यावत् प्रविष्टः(वृत्तः) पाकशासनः ।  
 धाराभिर् महतीभिस् तु पूरयन्निव मेदिनीम् ॥ ५ ॥
 </details>
 
@@ -551,30 +543,43 @@ title = "३४ ० पुष्कराध्यायः"
 </details>
 </details>
 
+<pb n="412"/>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-7a
+7a  
+आतोद्य-समवाये तु यानि योज्यानि वादकैः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-7a
+7a  
+आतोद्यसमवाये तु यानि योज्यानि वादकैः ।
+
+> **पाठान्तरम् (पु. 412, 6)**: **ज**. अभिसंज्ञिते ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
 
 १२ ।।
+
+**आतोद्यसमवाय** इति ।
+
+**आतोद्य**पूरणनिमित्तं(त्तानि) यानि योजनाङ्गानि तानि च चकारेति पूर्वेण  
+सम्बन्धः ।
+
+ननु त्रिपुष्करमेव वाद्यम् ।
+
+तच्चालिङ्गकोर्ध्वकाङ्गि(ङ्कि)केषु पूर्णं दर्दरपणवस्य झल्लरीपटहादेर्वा न  
+योग इत्याशङ्क्याह ।
 </details>
 </details>
 
-<pb n="412"/>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ अङ्गप्रत्यङ्गयोगेन</summary>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १३ आतोद्यसमवाये तु</summary>
-
-आतोद्य-समवाये तु यानि योज्यानि वादकैः ।  
-अङ्ग-प्रत्यङ्ग-योगेन गदतो मे निबोधत ॥ १३ ॥
+अङ्ग-प्रत्यङ्ग-योगेन गदतो मे निबोधत ॥ १३ ॥ 1a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -590,25 +595,12 @@ title = "३४ ० पुष्कराध्यायः"
 
 <details><summary>मूलम्</summary>
 
-आतोद्यसमवाये तु यानि योज्यानि वादकैः ।  
-[^p412_m_1]अङ्गप्रत्यङ्गयोगेन गदतो मे निबोधत ।। १३ ।।
+[^p412_m_1]अङ्गप्रत्यङ्गयोगेन गदतो मे निबोधत ।। १३ ।।1a
 
 [^p412_m_1]: **भ**. अङ्गोपाङ्गानि चैतेषां । 1a N: अङ्गोपाङ्गानि एतस्य प्रत्यङ्गानि तथैव च ।।
-
-> **पाठान्तरम् (पु. 412, 6)**: **ज**. अभिसंज्ञिते ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
-
-**आतोद्यसमवाय** इति ।
-
-**आतोद्य**पूरणनिमित्तं(त्तानि) यानि योजनाङ्गानि तानि च चकारेति पूर्वेण  
-सम्बन्धः ।
-
-ननु त्रिपुष्करमेव वाद्यम् ।
-
-तच्चालिङ्गकोर्ध्वकाङ्गि(ङ्कि)केषु पूर्णं दर्दरपणवस्य झल्लरीपटहादेर्वा न  
-योग इत्याशङ्क्याह ।
 
 **अङ्गप्रत्यङ्गयोगेने**ति ।
 
@@ -616,26 +608,6 @@ title = "३४ ० पुष्कराध्यायः"
 
 अन्यत्  
 **प्रत्यङ्गम्** ।।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-1a
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-1a
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-१३ ।।
-
-तत्त्ववनद्धस्यैव किमयं न ततादेरपीत्याह ।
 </details>
 </details>
 
@@ -663,6 +635,10 @@ title = "३४ ० पुष्कराध्यायः"
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
+
+१३ ।।
+
+तत्त्ववनद्धस्यैव किमयं न ततादेरपीत्याह ।
 
 **विपञ्ची चैव चित्रा चे**ति ।
 
@@ -2493,71 +2469,14 @@ Twenty Prakāras[^mg33_40_40] are Citra, Sama, Vibhakta, Chinna, Chinna-viddha, 
 
 <details open><summary>विश्वास-प्रस्तुतिः - ४२ गदकारौ</summary>
 
-गद-कारौ चैवोर्ध्वे(चोर्ध्वाख्ये) दठडोण(खठडध)लाः स्युर् आलिङ्गे ॥ ४२ ॥
+गद-कारौ चैवोर्ध्वे(चोर्ध्वाख्ये) दठडोण(खठडध)लाः स्युर् आलिङ्गे ॥ ४२ ॥ 9a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Manomohan Ghosh</summary>
-
-42\. *K*, *ṭ*, *r*, *t*, *ṭh*, *d*, *dh* are to be produced on the right face and *g*, *h*, and *th* on the left face of the drums and *th* on the Ūrdhvaka and *k*, *r*, *ṇ*, *dh*, *v* and *l* on the Āliṅgya.
-
-Now I shall speak about combining vowels with them.
-
-*a*, *ā*, *i*, *ī*, *u*, *ū*, *e*, *ai*, *o*, *au*, *am* and *aḥ* are the vowels to be added to the consonants.
-
-To *k—a*, *i*, *u*, *e*, *o* and *aṃ* can be added to produce *ka*, *ki*, *ku*, *ku*, *ko*, and *kaṃ*.
-
-To *kh*—*i*, *u* and *o* can be added to produce *khi*, *khu* and *kho*.
-
-To *g*—*a*, *e* and *o* can be added to produce *gu*, *ge* and *go*.
-
-To *gh*—*a*, *e* and *o* can be added to produce *gha*, *ghe* and *gho*.
-
-To *ṭ*—*a*, *i*, *o* and *aṃ* can be added to produce *ṭa*, *ṭi*, *ṭo* and *ṭaṃ*.
-
-To *ṭh*—*a*, *i*, *o* and *aṃ* can be added to produce *ṭha*, *ṭhi*, *ṭho* and *ṭhaṃ*.
-
-To *ḍ*—*a* and *o* can be added to produce *ḍa* and *ḍo*.
-
-[To *ṇ—a*, *i* and *e* can be added to produce *ṇa*, *ṇi* an *ṇe*.]
-
-To *t* and *th*—*a*, *a*, *i* and *e* can be added to produce respectively *ta*, *tā*, *ti*, *te* and *tha*, *thā*, *thi* and *the*.
-
-To *d*—*a*, *u*, *e* and *o* can be added to produce *de*, *du*, *de* and *do*.
-
-To *dha*—*a*, *i*, *o* and *aṃ* can be added to produce *dha*, *dhi*, *dho* and *dhaṃ*.
-
-To *r*—*a*, *ā*, *i* and *e* can be added to produce *ra*, *rā*, *ri* and *re*.
-
-To *l*—*a*, *ā*, *i* and *e* can be added to produce *la*, *lā*, *li* and *le*.
-
-*H* and *m* are applied without any vowel.
-
-Among these *k*, *gh*, *t*, *th* and *dh* has *r* as their appendage (*anubandha*) e.g. *ghruṃ*, *dhra*, *tre*, *kraṃ*, *thra*, [ *dram* ], *dhraṃ*.
-
-*K* and *l* also act as appendages, e g. [*klaṃ*, *kle*].
-
-Sounds producable by two hands are made by combining all these. *Dhaṃ* however is produced in Āṅkikā, Mṛdaṅga and two Puṣkaras by the simultaneous strokes of two hands.
-
-*Ku* is produced by running the finger (against the surface of the drum-face), and *dha* by controlling it. When it is half-arrested there is *tha*. When the back of the hand strikes it, there is *kl*; from curving the fingers comes *kṣa* (*kh*). By the simultaneous striking of Ūrdhvaka and Vāmaka[^mg33_42_42] by the two hands, there occurs *haṃ*, and by striking Āliṅgya with the forefinger *kle* [is heard].
-
-[^mg33_42_42]: This is possibly our “vāyāṃ”.
-
-Some of the sounds are produced from one face [of a drum], some from two faces [of a drum], and some from three faces [of two drums], e.g. *r* from all faces (i.e. from any single face), *d*, *dh*, from Āliṅgya and Dakṣiṇa[^mg33_43_43], *g* from Vāma[-ka] and Ūrdhvaka for the sake of facilities. *Dh* is sometimes is to be made from Āliṅgya. There should be no disregard of this rule. So much about the combination of vowels and consonants.
-
-[^mg33_43_43]: This is possibly our “ḍāhinā”.
-
-Five kinds of hand-stroke (*pāṇiprahata*): level-handed (*Samapāṇi*), half-handed (*Ardhapāṇi*), quarter-face (*Ardhārdhapāṇi*), hand-side (*Parśvapāṇi*) and fore-finger (*Pradeśinī*).
-
-Now these hand-strokes, according to their application are controlled, semi-controlled or free.
-
-Among these *m* is a stroke with the level-hand and is controlled; *g*, *d* and *dh* are half-controlled and is a stoke with half of the hand. *K*, *kh*, *ṭ* and *ḍ* are strokes with the side of a hand and are controlled. *T*, *th* and *h* are strokes by half of the hand and are semi-controlled. *M*, *th*, *r*, *l* and *h* are two-handed strokes and are free. *Klaṃ* is a stroke of the forefinger and is free. *Draṃ dhraṃ* and *klaṃ* are two-handed Strokes with the side of a hand and are free. *Kleṃ* is a stroke of the half of the hand and is controlled. \* is a stroke of the side of a hand and is controlled. Thus one is to make strokes according to their requirement.
-</details>
-
 <details><summary>मूलम्</summary>
 
-गदकारौ चैवोर्ध्वे[^p421_m_8](चोर्ध्वाख्ये) [^p421_m_9]दठडोण(खठडध)लाः स्युरालिङ्गे ।। ४२ ।।
+गदकारौ चैवोर्ध्वे[^p421_m_8](चोर्ध्वाख्ये) [^p421_m_9]दठडोण(खठडध)लाः स्युरालिङ्गे ।। ४२ ।।9a
 
 [^p421_m_8]: **भ**. ऊर्ध्वगतौ
 
@@ -2572,19 +2491,6 @@ Among these *m* is a stroke with the level-hand and is controlled; *g*, *d* and 
 न तु तच्छून्यं कदाचित् ।
 
 तत्रालिङ्गके पञ्च ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-9a
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-9a
 </details>
 </details>
 
@@ -2667,6 +2573,63 @@ Among these *m* is a stroke with the level-hand and is controlled; *g*, *d* and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+42\. *K*, *ṭ*, *r*, *t*, *ṭh*, *d*, *dh* are to be produced on the right face and *g*, *h*, and *th* on the left face of the drums and *th* on the Ūrdhvaka and *k*, *r*, *ṇ*, *dh*, *v* and *l* on the Āliṅgya.
+
+Now I shall speak about combining vowels with them.
+
+*a*, *ā*, *i*, *ī*, *u*, *ū*, *e*, *ai*, *o*, *au*, *am* and *aḥ* are the vowels to be added to the consonants.
+
+To *k—a*, *i*, *u*, *e*, *o* and *aṃ* can be added to produce *ka*, *ki*, *ku*, *ku*, *ko*, and *kaṃ*.
+
+To *kh*—*i*, *u* and *o* can be added to produce *khi*, *khu* and *kho*.
+
+To *g*—*a*, *e* and *o* can be added to produce *gu*, *ge* and *go*.
+
+To *gh*—*a*, *e* and *o* can be added to produce *gha*, *ghe* and *gho*.
+
+To *ṭ*—*a*, *i*, *o* and *aṃ* can be added to produce *ṭa*, *ṭi*, *ṭo* and *ṭaṃ*.
+
+To *ṭh*—*a*, *i*, *o* and *aṃ* can be added to produce *ṭha*, *ṭhi*, *ṭho* and *ṭhaṃ*.
+
+To *ḍ*—*a* and *o* can be added to produce *ḍa* and *ḍo*.
+
+[To *ṇ—a*, *i* and *e* can be added to produce *ṇa*, *ṇi* an *ṇe*.]
+
+To *t* and *th*—*a*, *a*, *i* and *e* can be added to produce respectively *ta*, *tā*, *ti*, *te* and *tha*, *thā*, *thi* and *the*.
+
+To *d*—*a*, *u*, *e* and *o* can be added to produce *de*, *du*, *de* and *do*.
+
+To *dha*—*a*, *i*, *o* and *aṃ* can be added to produce *dha*, *dhi*, *dho* and *dhaṃ*.
+
+To *r*—*a*, *ā*, *i* and *e* can be added to produce *ra*, *rā*, *ri* and *re*.
+
+To *l*—*a*, *ā*, *i* and *e* can be added to produce *la*, *lā*, *li* and *le*.
+
+*H* and *m* are applied without any vowel.
+
+Among these *k*, *gh*, *t*, *th* and *dh* has *r* as their appendage (*anubandha*) e.g. *ghruṃ*, *dhra*, *tre*, *kraṃ*, *thra*, [ *dram* ], *dhraṃ*.
+
+*K* and *l* also act as appendages, e g. [*klaṃ*, *kle*].
+
+Sounds producable by two hands are made by combining all these. *Dhaṃ* however is produced in Āṅkikā, Mṛdaṅga and two Puṣkaras by the simultaneous strokes of two hands.
+
+*Ku* is produced by running the finger (against the surface of the drum-face), and *dha* by controlling it. When it is half-arrested there is *tha*. When the back of the hand strikes it, there is *kl*; from curving the fingers comes *kṣa* (*kh*). By the simultaneous striking of Ūrdhvaka and Vāmaka[^mg33_42_42] by the two hands, there occurs *haṃ*, and by striking Āliṅgya with the forefinger *kle* [is heard].
+
+[^mg33_42_42]: This is possibly our “vāyāṃ”.
+
+Some of the sounds are produced from one face [of a drum], some from two faces [of a drum], and some from three faces [of two drums], e.g. *r* from all faces (i.e. from any single face), *d*, *dh*, from Āliṅgya and Dakṣiṇa[^mg33_43_43], *g* from Vāma[-ka] and Ūrdhvaka for the sake of facilities. *Dh* is sometimes is to be made from Āliṅgya. There should be no disregard of this rule. So much about the combination of vowels and consonants.
+
+[^mg33_43_43]: This is possibly our “ḍāhinā”.
+
+Five kinds of hand-stroke (*pāṇiprahata*): level-handed (*Samapāṇi*), half-handed (*Ardhapāṇi*), quarter-face (*Ardhārdhapāṇi*), hand-side (*Parśvapāṇi*) and fore-finger (*Pradeśinī*).
+
+Now these hand-strokes, according to their application are controlled, semi-controlled or free.
+
+Among these *m* is a stroke with the level-hand and is controlled; *g*, *d* and *dh* are half-controlled and is a stoke with half of the hand. *K*, *kh*, *ṭ* and *ḍ* are strokes with the side of a hand and are controlled. *T*, *th* and *h* are strokes by half of the hand and are semi-controlled. *M*, *th*, *r*, *l* and *h* are two-handed strokes and are free. *Klaṃ* is a stroke of the forefinger and is free. *Draṃ dhraṃ* and *klaṃ* are two-handed Strokes with the side of a hand and are free. *Kleṃ* is a stroke of the half of the hand and is controlled. \* is a stroke of the side of a hand and is controlled. Thus one is to make strokes according to their requirement.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3026,9 +2989,8 @@ Graha of Mṛdaṅgas consists of groups of Akṣaras (*akṣara-saṃghāta*).
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तकारथकारावर्धार्ध-  
-पाणिहता-वर्ध-निगृहीतौ ।  
-प्रदेशिन्या हता आलिङ्गे ढकारणका(र)रेफवकारा युक्ताः ।
+तकारथ-कारावर्धार्ध-पाणिहता-वर्ध-निगृहीतौ ।  
+प्रदेशिन्या हता आलिङ्गे ढकारणका(र)रेफ-वकारा युक्ताः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3716,28 +3678,9 @@ And *kiri ghiṇṭām tho tho ṇo dho tr hulām kiri ghiṇṭām ṇo ṇo �
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६० तत्र</summary>
 
-तत्र ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-तत्र ।
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-५९ ।।
-
-तत्र मार्गभेदेन योजनमाह ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ६० वामोर्ध्वकयोर्</summary>
-
+तत्र ।  
 वामोर्ध्वकयोर् वामः सव्यो वै दक्षिणोर्ध्वके चापि का(के का)र्यः ।  
 सम-प्रचारे ह्यालिप्ते लिप्त-वाद्य्-अकरणे तु ॥ ६० ॥
 </details>
@@ -3751,6 +3694,8 @@ And *kiri ghiṇṭām tho tho ṇo dho tr hulām kiri ghiṇṭām ṇo ṇo �
 
 <details><summary>मूलम्</summary>
 
+तत्र ।  
+  
 वामोर्ध्वकयोर्वामः सव्यो वै दक्षिणोर्ध्वके चापि का(के का)र्यः ।  
 [^p427_m_1]समप्रचारे ह्यालिप्ते लिप्तवाद्यकरणे तु ।। ६० ।।
 
@@ -3758,6 +3703,10 @@ And *kiri ghiṇṭām tho tho ṇo dho tr hulām kiri ghiṇṭām ṇo ṇo �
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
+
+५९ ।।
+
+तत्र मार्गभेदेन योजनमाह ।
 
 **वामोर्ध्वकयोरि**ति ।
 
@@ -4459,7 +4408,7 @@ I shall now similarly speak of the syllabic strokes of the Dardura.
 
 <details open><summary>विश्वास-प्रस्तुतिः - ८२ टङ्कारेण स्वनजम्</summary>
 
-टङ्कारेण स्वन-जं वाद्यं कक्ष्याञ्चिते तु सम्भवति ।  
+टङ्कारेण स्वनजं वाद्यं कक्ष्याञ्चिते तु सम्भवति ।  
 तेन नकारो युक्तो ह्ण इति च पणवे प्रहारः स्यात् ॥ ८२ ॥
 </details>
 
@@ -8561,26 +8510,9 @@ I shall now speak of the manner of beginning the playing of drums.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९२ तत्र</summary>
 
-तत्र ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-तत्र ।
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-१९१ ।।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १९२ रिखितोजकृतश्</summary>
-
+तत्र ।  
 रिखितोजकृतश् चित्रो नाना-करण-भूषितः ।  
 प्रसन्न-करणं चैव त्रिपाणिलय-सम्भवः ॥ १९२ ॥
 </details>
@@ -8594,6 +8526,8 @@ I shall now speak of the manner of beginning the playing of drums.
 
 <details><summary>मूलम्</summary>
 
+तत्र ।  
+  
 रिखितोजकृतश्चित्रो नानाकरणभूषितः ।  
 प्रसन्नकरणं चैव[^p451_m_1] त्रिपाणिलयसम्भवः ।। १९२ ।।
 
@@ -8601,6 +8535,8 @@ I shall now speak of the manner of beginning the playing of drums.
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
+
+१९१ ।।
 
 सप्तम(मोऽ)लङ्कार इत्यर्थः ।।
 
@@ -9149,7 +9085,7 @@ I shall now speak of the manner of beginning the playing of drums.
 <details open><summary>विश्वास-प्रस्तुतिः - २०९ कृत्वोपरिगतम्</summary>
 
 कृत्वोपरिगतं वाद्यं पणवो दर्दरो ऽपि वा ।  
-प्रयाति मुर-जं यत्र समलेखः स कीर्तितः ॥ २०९ ॥
+प्रयाति मुरजं यत्र समलेखः स कीर्तितः ॥ २०९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -9455,23 +9391,9 @@ I shall now speak of the manner of beginning the playing of drums.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१६ तत्र प्रयोगेषु</summary>
 
-तत्र ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-तत्र ।[^p455_m_3]
-
-[^p455_m_3]: N: तत्र प्रयोगः
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - २१६ प्रयोगेषु</summary>
-
+तत्र ।  
 प्रयोगेषु प्रणेतव्यो देश-स्थान-वशानुगः ।  
 यथा-स्थान-स्थितेष्वेषु वाम-कातोद्यकेषु च ॥ २१६ ॥
 </details>
@@ -9485,8 +9407,12 @@ I shall now speak of the manner of beginning the playing of drums.
 
 <details><summary>मूलम्</summary>
 
+तत्र ।[^p455_m_3]  
+  
 प्रयोगेषु प्रणेतव्यो देशस्थानवशानुगः ।  
 यथास्थानस्थितेष्वेषु वामकातोद्यकेषु च ।। २१६ ।।
+
+[^p455_m_3]: N: तत्र प्रयोगः
 </details>
 </details>
 
@@ -9553,26 +9479,9 @@ I shall now speak of the manner of beginning the playing of drums.
 
 <pb n="456"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१८ तत्र वामे</summary>
 
-तत्र ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-तत्र ।
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-२१७ ।।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - २१८ वामे चान्द्रमसम्</summary>
-
+तत्र ।  
 वामे चान्द्रमसं साम तत् प्रीणयति पन्नगान् ।  
 दक्षिणे जाल-जं साम तद् ऋषीन् प्रीणयत्य् अथ ॥ २१८ ॥
 </details>
@@ -9586,11 +9495,15 @@ I shall now speak of the manner of beginning the playing of drums.
 
 <details><summary>मूलम्</summary>
 
+तत्र ।  
+  
 वामे चान्द्रमसं साम तत् प्रीणयति पन्नगान् ।  
 दक्षिणे जालजं साम तदृषीन् प्रीणयत्यथ ।। २१८ ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
+
+२१७ ।।
 
 तत्र **वाम** इति ।
 
@@ -9817,18 +9730,28 @@ By the second Sāman he pleases the Munis (sages) and by the wide and great thir
 </details>
 </details>
 
+<pb n="457"/>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदन्ते पूर्व-रङ्ग-विधानम् अनुप्राप्य छन्दः--
+तदन्ते पूर्व-रङ्ग-विधानम् अनुप्राप्य छन्दः--  
+समेनाक्षर-समेन वा वाद्येन बहिर्-गीत-विधानम् अनुवर्तितव्यम् ।  
+आसारित-प्रयोगे च तत्त्वानुगत-प्रायं  
+वाद्यं विधातव्यम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-[^p456_m_2]तदन्ते पूर्वरङ्गविधानमनुप्राप्य छन्दः--
+[^p456_m_2]तदन्ते पूर्वरङ्गविधानमनुप्राप्य छन्दः--  
+  
+समेनाक्षरसमेन वा वाद्येन बहिर्गीतविधानमनुवर्तितव्यम् । आसारितप्रयोगे च तत्त्वानुगतप्रायं  
+वाद्यं विधातव्यम्[^p457_m_1] ।
 
 [^p456_m_2]: N: तस्यैव चान्ते......
+
+[^p457_m_1]: N: प्रयोक्तव्यम् । वृत्ते तत्र.........
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -9847,26 +9770,6 @@ By the second Sāman he pleases the Munis (sages) and by the wide and great thir
 तद्बाधेन  
   
 गुरुलघुयोगादनुसरणीयम् ।
-</details>
-</details>
-
-<pb n="457"/>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-समेनाक्षर-समेन वा वाद्येन बहिर्गीत-विधानम् अनुवर्तितव्यम् ।  
-आसारित-प्रयोगे च तत्त्वानुगत-प्रायं  
-वाद्यं विधातव्यम् ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-समेनाक्षरसमेन वा वाद्येन बहिर्गीतविधानमनुवर्तितव्यम् । आसारितप्रयोगे च तत्त्वानुगतप्रायं  
-वाद्यं विधातव्यम्[^p457_m_1] ।
-
-[^p457_m_1]: N: प्रयोक्तव्यम् । वृत्ते तत्र.........
 </details>
 </details>
 
@@ -10108,40 +10011,26 @@ By the second Sāman he pleases the Munis (sages) and by the wide and great thir
 </details>
 </details>
 
+<pb n="458"/>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नान्दी-शुष्कावकृष्टासु करणाश्रितं वाद्यं
+नान्दी-शुष्कावकृष्टासु करणाश्रितं वाद्यं  
+योज्यम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-नान्दीशुष्कावकृष्टासु करणाश्रितं वाद्यं
+नान्दीशुष्कावकृष्टासु करणाश्रितं वाद्यं  
+योज्यम् ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
 
 **परिवर्तिन्यां**  
 सर्वमार्गेषु शुद्धायां जात्यां **करणाश्रितमि**ति ।
-</details>
-</details>
-
-<pb n="458"/>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-योज्यम् ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-योज्यम् ।
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
 
 धातूचितं सन्निपाताक्षरयोजना........स्येति ।
 </details>
@@ -11059,8 +10948,7 @@ On this there are the following couplets:
 
 <details open><summary>विश्वास-प्रस्तुतिः - २४४ अधमानाम्</summary>
 
-अधमानां खञ्जनर्कुटक-  
-स्थम् ।  
+अधमानां खञ्जनर्कुटकस्थम् ।  
 यथा टेंकखा-किटि-किटिना इति ॥ २४४ ॥
 </details>
 
@@ -11119,8 +11007,7 @@ On this there are the following couplets:
 
 <details open><summary>विश्वास-प्रस्तुतिः - २४५ द्रुतायामुपरिपाणिर्</summary>
 
-द्रुतायामुपरिपाणिर् विचित्र-करणं स्थितावकृष्टायामर्थसन्निपात-  
-कृतम् इति ।  
+द्रुतायामुपरिपाणिर् विचित्र-करणं स्थिता-वकृष्टायाम् अर्थ-सन्निपात-कृतम् इति ।  
 यथा धोण्णेधोधो इति ॥ २४५ ॥
 </details>
 
@@ -11262,8 +11149,7 @@ On this there are the following couplets:
 
 मोक्षम् इदानीं वक्ष्यामः ।  
 तद् यथा ।  
-खेन्नांतिकिठिदत्तकित्तकिकिदोत्तगोगोग-  
-घेदोघेटघेघेरादो इति ।  
+खेन्नांतिकिठिदत्तकित्तकिकिदोत्तगोगोगघेदोघेटघेघेरादो इति ।  
 य(अ)थाड्डितायाम् ।  
 घटमथिघंघंखोखोणखो-खोणखोखो चेणं  
 डक्कणिष्कषणुड्डप्प इति ।  

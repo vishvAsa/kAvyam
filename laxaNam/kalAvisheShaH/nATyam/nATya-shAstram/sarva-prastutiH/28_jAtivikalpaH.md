@@ -1097,9 +1097,7 @@ I shall now explain the formal aspects (lit. rule) of the instrumental music (*�
 मात्रा [^p010_m_1]प्रकरणाङ्गानि विदारी यतयो लयाः ।  
 गीतयोऽवयवा मार्गाः पादमार्गाः सपाणयः ।। १९ ।।
 
-[^p010_m_1]: डरज विदार्यलङ्गुयो यतिः प्रकरणं तथा
-
-    ....:
+[^p010_m_1]: डरज विदार्यलङ्गुयो यतिः प्रकरणं तथा …
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -2461,20 +2459,24 @@ In the Madhyama Grāma [occur the following Mūrchanās].
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथ मध्यमग्रामे--
+अथ मध्यमग्रामे--  
+सौवीरी हरिणाश्वा च स्यात् कलोपनता तथा ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-अथ मध्यमग्रामे--
+अथ मध्यमग्रामे--  
+  
+सौवीरी हरिणाश्वा च स्यात्कलोपनता तथा ।
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३१ शुद्धमध्या तथा</summary>
 
-सौवीरी हरिणाश्वा च स्यात् कलोपनता तथा ।
+शुद्ध-मध्या तथा मार्गी पौरवी हृष्यका तथा ।  
+मध्यमग्रामजा ह्येता विज्ञेयाः सप्त-मूर्च्छनाः ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2493,20 +2495,6 @@ And in the Madhyama Grāma—Sauvīrī [is to begin] with Madhyama, Hariṇāśv
 
 Thus combined in [different] orders, the notes constitute fourteen Mūrchanās of four classes, such as heptatonic (*pūrṇa*, lit. full), hexatonic (*ṣaḍavakṛta*), pentatonic (*auḍavitīkṛta*) and that including the Overlapping note (*sādhāraṇakṛta*).
 </details>
-
-<details><summary>मूलम्</summary>
-
-सौवीरी हरिणाश्वा च स्यात्कलोपनता तथा ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ३१ शुद्धमध्या तथा</summary>
-
-शुद्ध-मध्या तथा मार्गी पौरवी हृष्यका तथा ।  
-मध्यमग्रामजा ह्येता विज्ञेयाः सप्त-मूर्च्छनाः ॥ ३१ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
@@ -2572,21 +2560,9 @@ Thus combined in [different] orders, the notes constitute fourteen Mūrchanās o
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३२ अपि च1a</summary>
 
-अपि च1a--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-अपि च1a--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ३२ क्रम् अयुक्ताः</summary>
-
+अपि च1a--  
 क्रम् अयुक्ताः स्वराः सप्त मूर्छ-नेत्य्-अभिसंज्ञिताः ।  
 2aषट्पञ्चस्वरकास्तानाः षाडवौडुविताश्रयाः ॥ ३२ ॥
 </details>
@@ -2595,6 +2571,8 @@ Thus combined in [different] orders, the notes constitute fourteen Mūrchanās o
 
 <details><summary>मूलम्</summary>
 
+अपि च1a--  
+  
 क्रमयुक्ताः स्वराः सप्त मूर्छनेत्यभिसंज्ञिताः ।  
 2aषट्पञ्चस्वरकास्तानाः षाडवौडुविताश्रयाः[^p025_m_2] ।। ३२ ।।
 
@@ -3052,18 +3030,12 @@ I shall now relate the rules regarding the Overlapping of notes (*sādhāraṇa-
 वैणग्रहणं शरीरे अप्रगीतस्यापि स्थानलाभार्थम् ।
 
 अन्ये तु वीणायां  
-...:
-
-...:
-
-...: ....
+… ....
 
 <pb n="028"/>
 
   
-...:
-
-...: प्यसंभवात् बन्धस्यैव च स्वरे संभाव्यमाने दोषे मूर्च्छति नोपयोगीति मन्यमाना वैणवेनेति  
+… प्यसंभवात् बन्धस्यैव च स्वरे संभाव्यमाने दोषे मूर्च्छति नोपयोगीति मन्यमाना वैणवेनेति  
 पठन्ति ।
 
 **कार्य** इति करणांशो भवतीत्यर्थः ।
@@ -3264,10 +3236,7 @@ I shall now relate the rules regarding the Overlapping of notes (*sādhāraṇa-
 
 अनेककोष्टके त्वर्थे संख्यायाः प्रतिबोधकः ।
 
-..:
-
-...:
-
+…  
 **मूर्च्छनाताननानात्व**मिति ।
 
 यत्तावदुक्तं मूर्च्छना तानानां कुत्रोपयोग इति तत्रेदमुक्तं मूर्च्छनार्थं च तानरूपं,  
@@ -3318,27 +3287,15 @@ I shall now relate the rules regarding the Overlapping of notes (*sādhāraṇa-
 
 मूर्च्छना तानानां ऋग्गाथासामभ्य आनीय यदि प्रकर्षेण योजनं स्थानानां विशेषरक्तिदायिनां  
 प्राप्त्यर्थं  
-...:
-
-...:
-
-...:
-
-...: हितषडजस्थानसञ्चरणं स्वाततन्ञ्यलाभे तदुदीर्यमाणे स्वरप्रयोगः श्रीतॄणां  
+… हितषडजस्थानसञ्चरणं स्वाततन्ञ्यलाभे तदुदीर्यमाणे स्वरप्रयोगः श्रीतॄणां  
 सुष्ठुतमं रञ्जको भवति ।
 
 प्रयोक्तॄणां च स्वयं श्रुण्वतां सुखं जायते ।
 
 श्रुतित्वलाभद्वारेण  
-..:
+… ....
 
-...:
-
-...: ....
-
-...:
-
-....: पुष्पः........स्वसम्यङ् निर्वाहो ग्रामरागभाषादौ ।
+… पुष्पः........स्वसम्यङ् निर्वाहो ग्रामरागभाषादौ ।
 
 पूर्णत्वे संपूर्णक्रमाक्रमयुक्तमूर्च्छनाप्रयोगे  
 झटिति रागप्राप्तिः, अपूर्णत्वे तु रागतानप्रयोगे वर्जनम् ।
@@ -3377,11 +3334,13 @@ I shall now relate the rules regarding the Overlapping of notes (*sādhāraṇa-
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३४ तत्र साधारणम्</summary>
 
 तत्र साधारणं नामान्तर-स्वरता, कस्मात्,  
 द्वयोर् अन्तरे भवति यत् तत्-साधारणम् ।  
-यथा--
+यथा--  
+छायासु भवति शीतं प्रस्वेदो भवति चातपस्थस्य ।  
+न च नागतो वसन्तो न च निः शेषः शिशिर-कालः ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3389,11 +3348,16 @@ I shall now relate the rules regarding the Overlapping of notes (*sādhāraṇa-
 <details><summary>मूलम्</summary>
 
 तत्र साधारणं नामान्तरस्वरता, [^p031_m_2]कस्मात्,  
-द्वयोरन्तरे[^p031_m_3] भवति यत्तत्साधारणम् । यथा--
+द्वयोरन्तरे[^p031_m_3] भवति यत्तत्साधारणम् । यथा--  
+  
+छायासु भवति शीतं प्रस्वेदो भवति चातपस्थस्य ।  
+न च नागतो वसन्तो न च निः [^p031_m_4]शेषः शिशिरकालः ।। ३४ ।।
 
 [^p031_m_2]: **र**-- तस्मात्.
 
 [^p031_m_3]: **ड**-- अन्तरं यत्, **प**--द्वयोरन्तरयोर्वा ।
+
+[^p031_m_4]: **र**--न चावे.
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -3408,26 +3372,6 @@ I shall now relate the rules regarding the Overlapping of notes (*sādhāraṇa-
 
 **कस्मादिति**  
 किमत्र लौकिकेऽनुगमो अस्ति तेनेति प्रश्नः अस्तीत्याह **द्वयोरन्तर** इत्यादि।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ३४ छायासु भवति</summary>
-
-छायासु भवति शीतं प्रस्वेदो भवति चातपस्थस्य ।  
-न च नागतो वसन्तो न च निः शेषः शिशिर-कालः ॥ ३४ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-छायासु भवति शीतं प्रस्वेदो भवति चातपस्थस्य ।  
-न च नागतो वसन्तो न च निः [^p031_m_4]शेषः शिशिरकालः ।। ३४ ।।
-
-[^p031_m_4]: **र**--न चावे.
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
 
 छायायामुपविष्टस्य शीतं भवतीति  
 वसन्तस्य पूर्णत्वं,  
@@ -3441,6 +3385,49 @@ I shall now relate the rules regarding the Overlapping of notes (*sādhāraṇa-
 
 निश्शेष इत्यनेन नष्टः न वा संपूर्ण इत्यर्थयोः स मध्यवर्तीकालः साधारणः, तद्वद्द्वयोः स्वरयोः  
 मध्यवर्ती सस्वरसाधारणः।।
+
+३४ ।।
+
+एतमेव विभागं दर्शयति डु इति ।
+
+तेन तानश्रुतिसाधारणं यदेके प्राहुस्तन्न सोढं भवति ।
+
+निषादस्य  
+षड्जग्रामे षाडवौडुवितत्वेन लोपः, गान्धारस्य त्वौडुवित्वेन, विपर्ययौ मध्यमग्रामे तद्विशेषानाश्रयणे  
+लोप्यत्वमात्रात्।
+
+यदि तानसाधारणं तन्न, किञ्चिदेतेनोक्तं स्यात् ।
+
+श्रुतिसाधारणं न  
+किञ्चिन्निषादगान्धारव्यतिरेकेण हि नान्यपरो लोपदशायाः श्रुत्युत्कर्षं भजते ।
+
+प्रथमं व्याचष्टे **तत्र साधारण**मिति ।
+
+एतौ क्रमेण लक्षयति **श्रुत्युत्कृष्टो निषाद** इति ।
+
+तत्र संज्ञावग्रहणे  
+भेदमाह व्यवहारार्थमिमे भिन्ने संज्ञे परमार्थतस्तु द्वयोरपि तीव्रतरत्वात्काकलीत्वम् ।
+
+यद्वक्ष्यति "**कलत्वाच्च  
+काकली संज्ञा**" (**ज्ञ**) इति ।
+
+द्वयोरपि चान्तरस्वरत्वम्, यदुक्तं--"**साधारणं नामान्तरस्वरता**" इति ।
+
+<pb n="033"/>
+
+  
+द्वितीयं लक्षयति **जातिसाधारणमेकांशानामविशेषादिति** ।
+
+एकोंऽशो यासां जातीनां तासां यो विशेषहीनः  
+प्रयोगः स वाद्यंशानुलपनलक्षणान्तरमार्गरूपस्तुल्यः ।
+
+कमवलम्ब्य जातिसाधारणं स्थितं नत्वेवं तस्मिन् भागो  
+जात्योरभेद एवैकोऽसाधारणोत्याशङ्क्याह **जातीनां तु समवायात्प्रत्यंशलक्षणसंज्ञानमिति** ।
+
+ग्रहन्यासादिदशकस्य यः समवायस्ततो हेतोर्जातीनामंशे विचित्रेऽपि लक्षणमसाधारणं शक्यं ज्ञातुम् , यदाह  
+**न्यासान्तरभागौ तु विशेषकाविति** ।
+
+तुर्व्यतिरेकमाह, तेन नाभेद इति भावः ।
 </details>
 </details>
 
@@ -3456,11 +3443,6 @@ I shall now relate the rules regarding the Overlapping of notes (*sādhāraṇa-
 इति कालसाधारणता[^p031_m_5] ।
 
 [^p031_m_5]: **र**--साधारणात्.
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-३४ ।।
 </details>
 </details>
 
@@ -3478,7 +3460,8 @@ I shall now relate the rules regarding the Overlapping of notes (*sādhāraṇa-
 
 <details><summary>अभिनवगुप्तः</summary>
 
-एतमेव विभागं दर्शयति डु इति ।
+ग्रहादिभागानां लक्षणपरिज्ञानं  
+जातिसाधारणमिति केचिदेव प्रघट्टके व्याचक्षते **स्वरसाधारणं द्विविधमि**त्यादिना ।
 
 > **पाठान्तरम् (व्या, पु. 017, *)**: *. उच्यतेऽ त्रान्तरः कार्यः संवादिधैवतस्य सः । न चान्तरोल्पप्रयोगादसंवादी भवेदिह । काकल्यन्तरयोरल्पप्रयोगत्वं
 </details>
@@ -3518,89 +3501,11 @@ I shall now relate the rules regarding the Overlapping of notes (*sādhāraṇa-
 
 <details><summary>अभिनवगुप्तः</summary>
 
-तेन तानश्रुतिसाधारणं यदेके प्राहुस्तन्न सोढं भवति ।
-
-निषादस्य  
-षड्जग्रामे षाडवौडुवितत्वेन लोपः, गान्धारस्य त्वौडुवित्वेन, विपर्ययौ मध्यमग्रामे तद्विशेषानाश्रयणे  
-लोप्यत्वमात्रात्।
-
-यदि तानसाधारणं तन्न, किञ्चिदेतेनोक्तं स्यात् ।
-
-श्रुतिसाधारणं न  
-किञ्चिन्निषादगान्धारव्यतिरेकेण हि नान्यपरो लोपदशायाः श्रुत्युत्कर्षं भजते ।
-
-प्रथमं व्याचष्टे **तत्र साधारण**मिति ।
-
-एतौ क्रमेण लक्षयति **श्रुत्युत्कृष्टो निषाद** इति ।
-
-तत्र संज्ञावग्रहणे  
-भेदमाह व्यवहारार्थमिमे भिन्ने संज्ञे परमार्थतस्तु द्वयोरपि तीव्रतरत्वात्काकलीत्वम् ।
-
-यद्वक्ष्यति "**कलत्वाच्च  
-काकली संज्ञा**" (**ज्ञ**) इति ।
-
-द्वयोरपि चान्तरस्वरत्वम्, यदुक्तं--"**साधारणं नामान्तरस्वरता**" इति ।
-
-<pb n="033"/>
-
-  
-द्वितीयं लक्षयति **जातिसाधारणमेकांशानामविशेषादिति** ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-जाति-साधारणम् एकांशानाम् अविशेषाज्जातीनां समवायात् प्रत्यंशं  
-लक्षण-संज्ञानम् इति।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-जातिसाधारणमेकांशानामविशेषाज्जातीनां समवायात्प्रत्यंशं  
-लक्षणसंज्ञानमिति।
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-एकोंऽशो यासां जातीनां तासां यो विशेषहीनः  
-प्रयोगः स वाद्यंशानुलपनलक्षणान्तरमार्गरूपस्तुल्यः ।
-
-कमवलम्ब्य जातिसाधारणं स्थितं नत्वेवं तस्मिन् भागो  
-जात्योरभेद एवैकोऽसाधारणोत्याशङ्क्याह **जातीनां तु समवायात्प्रत्यंशलक्षणसंज्ञानमिति** ।
-
-ग्रहन्यासादिदशकस्य यः समवायस्ततो हेतोर्जातीनामंशे विचित्रेऽपि लक्षणमसाधारणं शक्यं ज्ञातुम् , यदाह  
-**न्यासान्तरभागौ तु विशेषकाविति** ।
-
-तुर्व्यतिरेकमाह, तेन नाभेद इति भावः ।
-
-ग्रहादिभागानां लक्षणपरिज्ञानं  
-जातिसाधारणमिति केचिदेव प्रघट्टके व्याचक्षते **स्वरसाधारणं द्विविधमि**त्यादिना ।
-
 काकल्यन्तरयोर्ग्रामद्वये  
 प्रयोगमुजानाति, निषादगान्धाराल्पत्वदशायां नामान्तरं च विधत्ते ।
 
 स्वरद्वयं षड्जग्रामे षड्जसाधारणं,  
 अन्यत्र मध्यमसाधारणमिति।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-स्वर-साधारण द्वि-विधं द्वैग्रामिकं कस्मात् साधारणो ऽत्र स्वर-विशेष  
-इति कृत्वा षड्जत्वासाधारणमुच्यते ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-स्वरसाधारण द्विविधं द्वैग्रामिकं कस्मात् साधारणोऽत्र स्वरविशेष  
-इति कृत्वा षड्जत्वासाधारणमुच्यते ।
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
 
 तच्चेदं फल्गुप्रायं लक्ष्यते, मूर्च्छना हि स्वरसाधारणकृता भवतीत्युक्ते  
 किमनेनाभ्यधिकमुक्तं भवति ।
@@ -3620,11 +3525,7 @@ I shall now relate the rules regarding the Overlapping of notes (*sādhāraṇa-
 
 तस्मादित्थमेतदित्यस्मत्परमगुरव **उत्पलदेवपादा** मन्यन्ते इह तावत्तिस्रो द्वे चतस्र इत्यादिना स्वस्थानस्वरूपमुक्तं  
 तच्चरा  
-...:
-
-...:
-
-...: त्वात्पारमार्थिकं प्राकृतरूपमुच्यते ।
+… त्वात्पारमार्थिकं प्राकृतरूपमुच्यते ।
 
 षड्जश्चतुश्श्रुतिक इत्यादौ यावन्निषादो द्विश्रुतिरिति  
 यथा संपूर्णावयवं प्राणिनां रूपं तेषामेव त्वन्यथा रूपद्वयेऽपि शुद्धं रूपं छिन्नपुच्छमिव शुनो द्विपुच्छत्वं वा तत्र  
@@ -3632,6 +3533,39 @@ I shall now relate the rules regarding the Overlapping of notes (*sādhāraṇa-
 त्रिश्रुतिकामिधाने दर्शितैव विकृतिः ।
 
 तद्द्वारेण धैवतस्यापि ऋषभस्य तु विकृतिर्वक्तव्या ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+जाति-साधारणम् एकांशानाम् अविशेषाज्जातीनां समवायात् प्रत्यंशं  
+लक्षण-संज्ञानम् इति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+जातिसाधारणमेकांशानामविशेषाज्जातीनां समवायात्प्रत्यंशं  
+लक्षणसंज्ञानमिति।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्वर-साधारण द्वि-विधं द्वैग्रामिकं कस्मात् साधारणो ऽत्र स्वर-विशेष  
+इति कृत्वा षड्जत्वासाधारणमुच्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+स्वरसाधारण द्विविधं द्वैग्रामिकं कस्मात् साधारणोऽत्र स्वरविशेष  
+इति कृत्वा षड्जत्वासाधारणमुच्यते ।
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
 
 एतदेव दर्शयति  
 **स्वरसाधारणं द्विविधं द्वैग्रामिक्यमि**ति ।
@@ -3821,30 +3755,15 @@ I shall now relate the rules regarding the Overlapping of notes (*sādhāraṇa-
 मध्यमादृषभगतौ चान्तरास्य प्रयोगादान्तरस्वरत्वम् ।
 
 अथात्र साधारणे उक्ते शेषं कारिकावल्यामाह **भवति चात्रेति** ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-भवतश्चात्र--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-भवतश्चात्र--
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
 
 साधारणे अन्तरस्वराद्य आरोही  
 मध्यमस्तं संश्रित्य तत ऋषभं जिगमुषुणा यदि आन्तरस्वरः प्रयुज्यते तदासौ सम्यक्छ्रतौ योगो भवति ।
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ३५ अन्तरस्वरसंयोगो</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३५ भवतश्चात्र</summary>
 
+भवतश्चात्र--  
 अन्तर-स्वर-संयोगो नित्यमारोहिसंश्रयः ।  
 कार्यो ह्यल्पो विशेषेण नावरोही कदाचन ॥ ३५ ॥
 </details>
@@ -3874,6 +3793,8 @@ The Overlapping Jāti (*jātisādhārana*) [arises] from observing in another Gr
 
 <details><summary>मूलम्</summary>
 
+भवतश्चात्र--  
+  
 अन्तरस्वरसंयोगो नित्यमारोहिसंश्रयः ।  
 कार्यो ह्यल्पो विशेषेण नावरोही कदाचन ।। ३५ ।।
 </details>
@@ -3896,20 +3817,17 @@ The Overlapping Jāti (*jātisādhārana*) [arises] from observing in another Gr
 <details open><summary>विश्वास-प्रस्तुतिः - ३६ क्रियमाणोऽवरोही</summary>
 
 क्रियमाणोऽवरोही स्याद् अल्पो वा यदि वा बहुः ।  
-जाति़रंग श्रुतिं चैव निहन्याद् अन्तर-स्वरः ॥ ३६ ॥
+जाति़रंग श्रुतिं चैव निहन्याद् अन्तर-स्वरः ॥  
+३६ ॥  
+इति ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Manomohan Ghosh</summary>
-
-36\. The transitional note (*antarasvara*) should always relate to the ascending scale (*ārohin*) and be made especially weakened (*alpa*), but it should never be in the descending scale (*avarohin*).
-</details>
-
 <details><summary>मूलम्</summary>
 
 क्रियमाणोऽवरोही स्यादल्पो वा यदि वा बहुः ।  
-जाति़रंग श्रुतिं चैव निहन्यादन्तरस्वरः[^p032_m_3] ।। ३६ ।।
+जाति़रंग श्रुतिं चैव निहन्यादन्तरस्वरः[^p032_m_3] ।। ३६ ।। इति ।।
 
 [^p032_m_3]: **न**-- जातिमिदानीं.
 </details>
@@ -3932,28 +3850,6 @@ The Overlapping Jāti (*jātisādhārana*) [arises] from observing in another Gr
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-इति ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-इति ।।
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-३६ ।।
-
-षड्जं काकलीं प्रयुज्य तमेव स्वरान्तरं वारोहो--....किमित्युक्तम् ।
-
-तत्प्रसङ्गादाह।
-</details>
-</details>
-
 <pb n="035"/>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3965,9 +3861,7 @@ The Overlapping Jāti (*jātisādhārana*) [arises] from observing in another Gr
 
 <details><summary>Manomohan Ghosh</summary>
 
-37\. If it is made in the descending scale whether weak or strong, the transitional notes will lead Śrutis to the Jāti-rāgas.
-
-We shall now explain the Jātis.
+36\. The transitional note (*antarasvara*) should always relate to the ascending scale (*ārohin*) and be made especially weakened (*alpa*), but it should never be in the descending scale (*avarohin*).
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3978,6 +3872,12 @@ We shall now explain the Jātis.
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
+
+३६ ।।
+
+षड्जं काकलीं प्रयुज्य तमेव स्वरान्तरं वारोहो--....किमित्युक्तम् ।
+
+तत्प्रसङ्गादाह।
 
 **जातीरिदानी**मिति।
 </details>
@@ -3990,6 +3890,13 @@ We shall now explain the Jātis.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+37\. If it is made in the descending scale whether weak or strong, the transitional notes will lead Śrutis to the Jāti-rāgas.
+
+We shall now explain the Jātis.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4335,17 +4242,28 @@ Of these eighteen, seven owe their names to the seven notes. They are of two kin
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४६ तत्रैकादशसंसर्गजा</summary>
 
 तत्रैकादश-संसर्ग-जा विकृता अपरस्-पर संसर्गाद् एकादश निर्वर्तयन्ति ।  
-यथा--
+यथा--  
+शुद्धा विकृताश्चैव हि समवायाज्जातयस्तु जायन्ते ।  
+पुनर् एवाशुद्ध-कृता भवन्त्य् अथैकादशान् यास्तु ॥ ४६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Manomohan Ghosh</summary>
+
+46\. I shall now speak in due order and with proper brevity, of Jātis which grow out of notes, and Aṃśas of these [pure] Jātis.
+</details>
+
 <details><summary>मूलम्</summary>
 
-तत्रैकादशसंसर्गजा विकृता अपरस्पर[^p037_m_3] संसर्गादेकादश निर्वर्तयन्ति । यथा--
+तत्रैकादशसंसर्गजा विकृता अपरस्पर[^p037_m_3] संसर्गादेकादश निर्वर्तयन्ति । यथा--  
+  
+  
+शुद्धा विकृताश्चैव हि समवायाज्जातयस्तु जायन्ते ।  
+पुनरेवाशुद्धकृता भवन्त्यथैकादशान्यास्तु ।। ४६ ।।
 
 [^p037_m_3]: **र**--संयोगात् ।
 </details>
@@ -4359,29 +4277,6 @@ Of these eighteen, seven owe their names to the seven notes. They are of two kin
 तासां संसर्गादित्याह **विकृता** इति न तु शुद्धा इत्यर्थः ।
 
 **एकादशेति** कर्मपदम् ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ४६ शुद्धा</summary>
-
-शुद्धा विकृताश्चैव हि समवायाज्जातयस्तु जायन्ते ।  
-पुनर् एवाशुद्ध-कृता भवन्त्यथैकादशान्यास्तु ॥ ४६ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-46\. I shall now speak in due order and with proper brevity, of Jātis which grow out of notes, and Aṃśas of these [pure] Jātis.
-</details>
-
-<details><summary>मूलम्</summary>
-
-शुद्धा विकृताश्चैव हि समवायाज्जातयस्तु जायन्ते ।  
-पुनरेवाशुद्धकृता भवन्त्यथैकादशान्यास्तु ।। ४६ ।।
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
 
 एतदेव संक्षेप्तुमार्यामाह--  
 **शुद्धा विकृताश्चैव हि समवायाज्जातयस्तु जायन्ते** इति ।
@@ -5359,18 +5254,25 @@ The Ṣaḍjamadhyamā should have no hexatonic treatment including Niṣāda (l
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६६ दशकम्</summary>
 
-दशकं जातिलक्षणम्--
+दशकं जातिलक्षणम्--  
+ग्रहांशौ तार-मन्द्रौ च न्यासो ऽपन्यास एव च ।  
+अल्पत्वं च बहुत्वं च षाडवौडुविते तथा ॥ ६६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-[^p043_m_3]दशकं जातिलक्षणम्--
+[^p043_m_3]दशकं जातिलक्षणम्--  
+  
+[^p043_m_4]ग्रहांशौ तारमन्द्रौ च न्यासोऽपन्यास एव च ।  
+अल्पत्वं च बहुत्वं च षाडवौडुविते तथा ।। ६६ ।।
 
 [^p043_m_3]: N: दशविधं
+
+[^p043_m_4]: N: तारमन्द्रौ ग्रहांशौ च
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -5389,26 +5291,6 @@ The Ṣaḍjamadhyamā should have no hexatonic treatment including Niṣāda (l
 कोऽसौ सन्निवेश इति चेदाह ।
 
 **दशकं जातिलक्षणमिति ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ६६ ग्रहांशौ</summary>
-
-ग्रहांशौ तार-मन्द्रौ च न्यासो ऽपन्यास एव च ।  
-अल्पत्वं च बहुत्वं च षाडवौडुविते तथा ॥ ६६ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-[^p043_m_4]ग्रहांशौ तारमन्द्रौ च न्यासोऽपन्यास एव च ।  
-अल्पत्वं च बहुत्वं च षाडवौडुविते तथा ।। ६६ ।।
-
-[^p043_m_4]: N: तारमन्द्रौ ग्रहांशौ च
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
 
 ग्रहांशाविति**।
 
@@ -5540,26 +5422,9 @@ The Ṣaḍjamadhyamā should have no hexatonic treatment including Niṣāda (l
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ६८ तत्रांशो नाम</summary>
 
-तत्रांशो नाम--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-तत्रांशो नाम--
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-६७ ।।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ६८ 2यस्मिन् भवति</summary>
-
+तत्रांशो नाम--  
 2यस्मिन् भवति रागश् च यस्माच्चैव प्रवर्तते ।  
 मन्द्रश् च तारमन्द्रश्च योऽत्यर्थं चोपलभ्यते ॥ ६८ ॥
 </details>
@@ -5568,6 +5433,8 @@ The Ṣaḍjamadhyamā should have no hexatonic treatment including Niṣāda (l
 
 <details><summary>मूलम्</summary>
 
+तत्रांशो नाम--  
+  
 2यस्मिन् भवति रागश्च यस्माच्चैव प्रवर्तते ।  
 [^p044_m_3]मन्द्रश्च तारमन्द्रश्च योऽत्यर्थं चोपलभ्यते ।। ६८ ।।
 
@@ -5575,6 +5442,8 @@ The Ṣaḍjamadhyamā should have no hexatonic treatment including Niṣāda (l
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
+
+६७ ।।
 
 अंशमाह **यस्मिन्भवति रागश्चेति** ।
 
@@ -5655,16 +5524,26 @@ The Ṣaḍjamadhyamā should have no hexatonic treatment including Niṣāda (l
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७० पञ्चस्वरपरा</summary>
 
-पञ्चस्वर-परा तारगतिर्यथा--
+पञ्चस्वर-परा तारगतिर्यथा--  
+अंशात्तारगतिं विद्यादा चतुर्थ-स्वराद् इह ।  
+आ पञ्चमात्पञ्चमाद्वा नातः पर-मिहेष्यते ॥ ७० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Manomohan Ghosh</summary>
+
+69-71. The Gāndhārī and the Raktagāndhārī Jātis should have no Ṣaḍja, Madhyama, Pañcama and Naiṣāda in their pentatonic treatment, and the Ṣāḍjī and the Madhyama respectively should have no Gāndhāra and Niṣāda, and the Pañcamī no Ṛṣabha, and the Kaiśikī no Dhaivata in their pentatonic treatment. These are the twelve notes which should be discarded in the pentatonic treatment.
+</details>
+
 <details><summary>मूलम्</summary>
 
-पञ्चस्वरपरा तारगतिर्यथा--
+पञ्चस्वरपरा तारगतिर्यथा--  
+  
+अंशात्तारगतिं विद्यादा चतुर्थस्वरादिह ।  
+आ पञ्चमात्पञ्चमाद्वा नातः परमिहेष्यते ।। ७० ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -5727,29 +5606,6 @@ The Ṣaḍjamadhyamā should have no hexatonic treatment including Niṣāda (l
 
 नन्दयन्त्यां तु परावधिक एव तारनिष्ठो भविष्यति **"तारगत्या तु षड्जोऽपि कदाचिन्नातिवर्तते"**  
 एतच्च तत्रैव व्याख्यायते।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ७० अंशात्तारगतिम्</summary>
-
-अंशात्तारगतिं विद्यादा चतुर्थ-स्वराद् इह ।  
-आ पञ्चमात्पञ्चमाद्वा नातः पर-मिहेष्यते ॥ ७० ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-69-71. The Gāndhārī and the Raktagāndhārī Jātis should have no Ṣaḍja, Madhyama, Pañcama and Naiṣāda in their pentatonic treatment, and the Ṣāḍjī and the Madhyama respectively should have no Gāndhāra and Niṣāda, and the Pañcamī no Ṛṣabha, and the Kaiśikī no Dhaivata in their pentatonic treatment. These are the twelve notes which should be discarded in the pentatonic treatment.
-</details>
-
-<details><summary>मूलम्</summary>
-
-अंशात्तारगतिं विद्यादा चतुर्थस्वरादिह ।  
-आ पञ्चमात्पञ्चमाद्वा नातः परमिहेष्यते ।। ७० ।।
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
 
 तेन **आ चतुस्स्वरादिति** ।
 
@@ -7835,20 +7691,31 @@ According to Mataṅga,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ११४ षड्जश् च</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-षड्जश् च पञ्जमश्चैव ह्यपन्यासौ प्रकीर्तितौ ।  
-गान्धारश् च भवेन्न्यासः षाडवं चर्षभं विना ॥ ११४ ॥
+षड्जश्च पञ्जमश्चैव ह्यपन्यासौ प्रकीर्तितौ ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-[^p058_m_3]षड्जश्च पञ्जमश्चैव ह्यपन्यासौ प्रकीर्तितौ ।  
-गान्धारश्च भवेन्न्यासः षाडवं चर्षभं विना ।। ११४ ।।
+[^p058_m_3]षड्जश्च पञ्जमश्चैव ह्यपन्यासौ प्रकीर्तितौ ।
 
 [^p058_m_3]: **ड**. अपन्यासत्वमस्यास्तु षड्जपञ्चमयोरपि ।। 3a.* :N:- v.118: v. ८७ (N) which reads: अपन्यासो भवेच्चात्र षड्जपञ्चम एव च । गान्धारोऽत्र भवेन्न्यासो षाडवं चार्षभं विना।। 4a .N: धैवतर्षभयोपेतमेतच्चोडुवितं भवेत् ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ११४ गान्धारश् च</summary>
+
+गान्धारश् च भवेन्न्यासः षाडवं चर्षभं विना ॥ ११४ ॥ 3a*
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+गान्धारश्च भवेन्न्यासः षाडवं चर्षभं विना ।। ११४ ।।3a*
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -7860,22 +7727,6 @@ According to Mataṅga,
 पञ्चमस्य ग्रामे ह्यलोप्यत्वम् ।
 
 तयोर्लङ्घनं पूर्णावस्थायामृषभाद्धैवतगमनम् ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-3a*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-3a*
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
 
 अन्येषां स्वराणां न्यासस्वरविषयोंऽशस्वरविषयश्च सञ्चारः ।
 
@@ -8624,9 +8475,7 @@ Amplification of Ṣaḍja and Madhyama, and weakness (Reduction) of Gāndhāra 
 तारगत्या तु षड्जस्तु (ड्जोऽपि) कदाचिन्नाति[^p062_m_1a]वर्तते ।  
 1bगान्धारो वा ग्रहः कार्यस्तथा न्यासश्च नित्यशः ।। १३४ ।।
 
-[^p062_m_1a]: N: न्नाधिवर्तते 1b. गान्धारश्च ग्रहः कार्यस्तथा
-
-    ....:
+[^p062_m_1a]: N: न्नाधिवर्तते 1b. गान्धारश्च ग्रहः कार्यस्तथा …
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -8992,54 +8841,12 @@ Amplification of Ṣaḍja and Madhyama, and weakness (Reduction) of Gāndhāra 
 कैशिक्युत्थो विधिः सांशन्यासो मालवकैशिकः ।।
 
 अष्टधा वेसरागीतिः  
-.:
-
-..:
-
-..:
-
-..:
-
-..:
-
-..:
-
-..:
-
-..:
-
-..:
-
-..:
-
-..:
-
-..: ।।
+… ।।
 
 आर्षभ्युत्थ  
-..:
+… ।
 
-..:
-
-..:
-
-..:
-
-..: ।
-
-..:
-
-..:
-
-..:
-
-..:
-
-..:
-
-..:
-
-..: ।।
+… ।।
 
 पूर्णस्तु (पान्तो) धान्तो वा सांशो भम्माणपञ्चमः ।
 
@@ -9135,14 +8942,14 @@ Amplification of Ṣaḍja and Madhyama, and weakness (Reduction) of Gāndhāra 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इति भारतीये नाट्य-शास्त्रे जाति-विकल्पं नामाध्यायो ऽष्टाविंशतितमः ।
+इति भारतीये नाट्य-शास्त्रे जाति-विकल्पं नामाध्यायो ऽष्टाविंशतितमः । 2a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-इति भारतीये नाट्यशास्त्रे जातिविकल्पं[^p066_m_2] नामाध्यायोऽष्टाविंशतितमः ।
+इति भारतीये नाट्यशास्त्रे जातिविकल्पं[^p066_m_2] नामाध्यायोऽष्टाविंशतितमः ।2a
 
 [^p066_m_2]: **ज**. N लक्षणः । **न**. ततातोद्यविधिर्नाम । 2a.N: सप्तविंशतितमः
 </details>
@@ -9157,25 +8964,5 @@ Amplification of Ṣaḍja and Madhyama, and weakness (Reduction) of Gāndhāra 
 
 **इति श्रीमहामाहेश्वराचार्याभिनवगुप्तविरचितायां नाट्यवेदवृत्तावभिनवभारत्यां**  
 **जातिविकल्पाध्यायोऽष्टाविंशः समाप्तः** ।।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-2a
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-146-149. In the Kaiśikī Jāti the Aṃśa consists of all the notes [in the Grāma] except Ṛṣabha, and these are the Apanyāsa, and the Nyāsa is Gāndhāra and Niṣāda, but when the Dhaivata and Niṣāda are the Aṃśa in it Pañcama will be the Nyāsa. In it Ṛṣabha is weak and it is skipped over, and sometimes Ṛṣabha will be its Apanyāsa.
-
-Its hexatonic treatment excludes Ṛṣabha, and the pentatonic treatment Ṛṣabha and Dhaivata. Ṣaḍja (lit. the first) and Pañcama are strong notes (i.e., should be amplified) in it. And Ṛṣabha should be weakened and it will be specially skipped over, and coming together (*saṃ-cāra*) of notes should be as in the Ṣaḍjamadhyamā.
-</details>
-
-<details><summary>मूलम्</summary>
-
-2a
 </details>
 </details>

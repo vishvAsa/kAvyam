@@ -446,40 +446,22 @@ title = "२२ सामान्याभिनयः"
 
 <pb n="153"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ४ अलङ्कारास् तु</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अलङ्कारास् तु नाट्यज्ञैर् ज्ञेया भावर-साश्रयाः ।  
-यौवने ऽभ्यधिकाः स्त्रीणां विकारा वक्त्र-गात्र-जाः ॥ ४ ॥
+अलङ्कारास् तु नाट्यज्ञैर् ज्ञेया भाव-रसाश्रयाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Manomohan Ghosh</summary>
-
-4-5. Dramatic experts know the young women’s Graces (*alaṃkāra*, lit. ornament) to be the support of Sentiments in a drama,[^mg24_4_4] and these consist of changes in respect of their faces and other limbs. Of these, firstly the change of limbs (*aṅgaja*)[^mg24_5_5] is of three kinds next the natural (*sahaja*)[^mg24_6_6] change of ten kinds, and involuntary (*a-yatnaja*)[^mg24_7_7] change, of seven kinds.
-
-[^mg24_4_4]: Cf. DR. II. 30a; BhP. p. 6. 1.20; ND. p. 203.
-
-[^mg24_5_5]: See DR. II. 30b; ND. p. 203.
-
-[^mg24_6_6]: See DR. II. 32-33a; ND. p. 203.
-
-[^mg24_7_7]: See DR. II. 31; ND. p. 203.
-</details>
-
 <details><summary>मूलम्</summary>
 
-अलङ्कारास्तु[^p153_m_1] [^p153_m_2]नाट्यज्ञैर्ज्ञेया भावरसाश्रयाः[^p153_m_3] ।  
-  
-यौवनेऽभ्यधिकाः[^p154_m_1] स्त्रीणां विकारा वक्त्रगात्रजाः ॥ ४ ॥
+अलङ्कारास्तु[^p153_m_1] [^p153_m_2]नाट्यज्ञैर्ज्ञेया भावरसाश्रयाः[^p153_m_3] ।
 
 [^p153_m_1]: **च**--च
 
 [^p153_m_2]: **च**--सत्त्वस्था **भ**--वृत्तज्ञैः
 
 [^p153_m_3]: **क**--समाश्रयाः
-
-[^p154_m_1]: **भ** --ह्यधिकाः **न**--अभ्यधिकं
 
 > **पाठान्तरम् (पु. 153, *)**: न चेष्टालङ्कृतीनां तु-- इति स्यात्
 </details>
@@ -529,6 +511,26 @@ title = "२२ सामान्याभिनयः"
 देहमात्रनिष्ठाः न तु चित्तवृत्तिरूपाः ।
 
 **भावसंश्रया** इति रतिभावमात्रमभिनयन्तीत्यर्थः ।
+</details>
+</details>
+
+<pb n="154"/>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ४ यौवने ऽभ्यधिकाः</summary>
+
+यौवने ऽभ्यधिकाः स्त्रीणां विकारा वक्त्रगात्र-जाः ॥ ४ ॥*
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यौवनेऽभ्यधिकाः[^p154_m_1] स्त्रीणां विकारा वक्त्रगात्रजाः ॥ ४ ॥*
+
+[^p154_m_1]: **भ** --ह्यधिकाः **न**--अभ्यधिकं
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
 
 ते हि यौवने उद्रिक्ता  
 दृश्यन्ते बाल्ये त्वनुद्भिन्ना वार्धके तिरोभूताः ।
@@ -554,21 +556,6 @@ title = "२२ सामान्याभिनयः"
 </details>
 </details>
 
-<pb n="154"/>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - ५ आदौ त्रयो</summary>
 
 आदौ त्रयो ऽङ्गजास् तेषां दश स्वाभाविकाः परे ।  
@@ -576,6 +563,19 @@ title = "२२ सामान्याभिनयः"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+4-5. Dramatic experts know the young women’s Graces (*alaṃkāra*, lit. ornament) to be the support of Sentiments in a drama,[^mg24_4_4] and these consist of changes in respect of their faces and other limbs. Of these, firstly the change of limbs (*aṅgaja*)[^mg24_5_5] is of three kinds next the natural (*sahaja*)[^mg24_6_6] change of ten kinds, and involuntary (*a-yatnaja*)[^mg24_7_7] change, of seven kinds.
+
+[^mg24_4_4]: Cf. DR. II. 30a; BhP. p. 6. 1.20; ND. p. 203.
+
+[^mg24_5_5]: See DR. II. 30b; ND. p. 203.
+
+[^mg24_6_6]: See DR. II. 32-33a; ND. p. 203.
+
+[^mg24_7_7]: See DR. II. 31; ND. p. 203.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1116,10 +1116,24 @@ title = "२२ सामान्याभिनयः"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १६ माल्य्आच्छादनभूषण</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-माल्य्-आच्छादन-भूषण विलेपनानामनादर-न्यासः ।  
-स्वल्पो ऽपि परां शोभां जनयति यस्मात् तु विच्छित्तिः ॥ १६ ॥
+माल्याच्छादन-भूषण विलेपनानामनादर-न्यासः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+माल्याच्छादनभूषण[^p159_m_3] विलेपनानामनादरन्यासः ।
+
+[^p159_m_3]: **ड** -- विभूषा
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १६ स्वल्पो ऽपि</summary>
+
+स्वल्पो ऽपि परां शोभां जनयति यस्मात् तु विच्छित्तिः ॥ १६ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1133,10 +1147,7 @@ title = "२२ सामान्याभिनयः"
 
 <details><summary>मूलम्</summary>
 
-माल्याच्छादनभूषण[^p159_m_3] विलेपनानामनादरन्यासः ।  
-स्वल्पोऽपि परां[^p159_m_4] शोभां [^p159_m_5]जनयति [^p159_m_6]यस्मात्तु विच्छित्तिः ।। १६ ।।
-
-[^p159_m_3]: **ड** -- विभूषा
+स्वल्पोऽपि परां[^p159_m_4] शोभां [^p159_m_5]जनयति [^p159_m_6]यस्मात्तु विच्छित्तिः ।। १६ ।।*
 
 [^p159_m_4]: **ड** --अधिकां
 
@@ -1152,19 +1163,6 @@ title = "२२ सामान्याभिनयः"
 यथा--  
   
 कच उपरब्भउ सस्सर इसिणिअत्थ (?) --इत्यादौ ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
 </details>
 </details>
 
@@ -1196,9 +1194,7 @@ title = "२२ सामान्याभिनयः"
 
 [^p160_m_3]: **च** --योऽतिशयो विभ्रमः **स मतः** (**ज**--प्रोक्तः)
 
-[^p160_m_3a]: N:. विभ्रमः प्रोक्त 4a N:. स्मितहसितरुदितभयरोषमोहदुःख
-
-    ..:
+[^p160_m_3a]: N:. विभ्रमः प्रोक्त 4a N:. स्मितहसितरुदितभयरोषमोहदुःख …
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -2080,7 +2076,6 @@ title = "२२ सामान्याभिनयः"
 <details><summary>मूलम्</summary>
 
 दानमभ्युपपत्तिश्च[^p166_m_7] तथा च प्रियभाषणम् ।  
-  
 [^p167_m_1]स्वजने च परे वापि तदौदार्यं प्रकीर्तितम्[^p167_m_2] ।। ४० ।।
 
 [^p166_m_7]: **ड** --अवपत्तिः
@@ -2200,6 +2195,15 @@ title = "२२ सामान्याभिनयः"
 <details><summary>अभिनवगुप्तः</summary>
 
 तत्रोद्देशमाह -- **षडात्मकस्त्वि**ति ।
+
+यः पूर्वं शारीरोऽभिनयो बहुना प्रकारवैचित्र्येणोक्तः तस्यावान्तरसामान्याभिनयरूपा हि षड् भवन्तीति, स एव  
+षडात्मकतयाऽवान्तरजातियोगात् सात्त्विकवाचिकाभिनयैश्च संभूय क्रमतां प्राप्तैश्च व्यामिश्रतायां सामान्याभिनयः  
+संपाद्यत इति तुशब्दस्यार्थः ।
+
+(**वाक्य**मिति) वाक्यसहचरितः शारीरोऽभिनयो वाक्यम् ।
+
+न हि शरीराभिनयमध्ये  
+च निर्वर्तकानि गणितानीति चिरन्तनाः ।
 </details>
 </details>
 
@@ -2233,47 +2237,8 @@ title = "२२ सामान्याभिनयः"
 
 [^p168_m_4]: **न**--पाठ्यो **भ**--पाठ्यैः
 </details>
-</details>
-
-<pb n="169"/>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ४५ वाक्यार्थो</summary>
-
-वाक्यार्थो वाक्यं वा सत्त्वाङ्गैः 1सत्त्वाङ्गैः सूच्यते यदा पूर्वम् ।  
-पश्चाद् वाक्याभिनयः सूचेत्य् अभिसंज्ञिता सा तु ॥ ४५ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-45\. The representation that is made in due order by the head, the face, shanks, thighs, hands and feet in the manner of branches, is known as the Śākhā Representation.[^mg24_51_51]
-
-[^mg24_51_51]: This kind of representation is to accompany recitatives (pāṭhya).
-</details>
-
-<details><summary>मूलम्</summary>
-
-वाक्यार्थो वाक्यं वा [^p169_m_1]सत्त्वाङ्गैः 1सत्त्वाङ्गैः सूच्यते यदा पूर्वम् ।  
-पश्चा[^p169_m_2]द्वाक्याभिनयः [^p169_m_3]सूचेत्यभिसंज्ञिता सा तु ।। ४५ ।।
-
-[^p169_m_1]: **न** -- सर्वाङ्गैः
-
-[^p169_m_2]: **य** --वचना **ड** --वाच्या
-
-[^p169_m_3]: **ड** -- सा सूचा सूरिभिर्ज्ञेया
-</details>
 
 <details><summary>अभिनवगुप्तः</summary>
-
-यः पूर्वं शारीरोऽभिनयो बहुना प्रकारवैचित्र्येणोक्तः तस्यावान्तरसामान्याभिनयरूपा हि षड् भवन्तीति, स एव  
-षडात्मकतयाऽवान्तरजातियोगात् सात्त्विकवाचिकाभिनयैश्च संभूय क्रमतां प्राप्तैश्च व्यामिश्रतायां सामान्याभिनयः  
-संपाद्यत इति तुशब्दस्यार्थः ।
-
-(**वाक्य**मिति) वाक्यसहचरितः शारीरोऽभिनयो वाक्यम् ।
-
-न हि शरीराभिनयमध्ये  
-च निर्वर्तकानि गणितानीति चिरन्तनाः ।
 
 शारीरस्वर (**ना. शा.** २९.१७.) इति यद्वयवहाराद्वा भावश्च शारीरत्वेन प्रसिद्धे  
 वाक्यमेवाभिनयान्तरनिरपेक्षमिति, सदवृत्तभाषागुणः स्फुटतमां स्वार्थप्रतीतिं यदा विधत्ते तत एव रसभावानुभावकं  
@@ -2302,6 +2267,26 @@ title = "२२ सामान्याभिनयः"
 संस्कृतप्राकृतयोर्गद्यपद्यभेदात् ।
 
 अत्र **केचिदाहुः** योऽर्थः सदैव हृदये वर्तते अत एव विमर्शानुबन्धनादिनिरपेक्ष एव स सततं स्फुरति ।
+</details>
+</details>
+
+<pb n="169"/>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+वाक्यार्थो वाक्यं वा सत्त्वाङ्गैः 1सत्त्वाङ्गैः सूच्यते यदा पूर्वम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+वाक्यार्थो वाक्यं वा [^p169_m_1]सत्त्वाङ्गैः 1सत्त्वाङ्गैः सूच्यते यदा पूर्वम् ।
+
+[^p169_m_1]: **न** -- सर्वाङ्गैः
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
 
 यथा भीमसेनस्य कुरुकुलविषयः क्रोधातिशयः तद्विषये वाक्ये "चञ्चद्भुजभ्रमित" (**वेणी**--१.२१) इत्यादौ  
 पाठसमकालं यो भ्रुकुट्यादिमयः शारीरोऽभिमय इति ।
@@ -2381,16 +2366,27 @@ title = "२२ सामान्याभिनयः"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४५ पश्चाद्</summary>
 
-*
+पश्चाद् वाक्याभिनयः सूचेत्य् अभिसंज्ञिता सा तु ॥ ४५ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Manomohan Ghosh</summary>
+
+45\. The representation that is made in due order by the head, the face, shanks, thighs, hands and feet in the manner of branches, is known as the Śākhā Representation.[^mg24_51_51]
+
+[^mg24_51_51]: This kind of representation is to accompany recitatives (pāṭhya).
+</details>
+
 <details><summary>मूलम्</summary>
 
-*
+पश्चा[^p169_m_2]द्वाक्याभिनयः [^p169_m_3]सूचेत्यभिसंज्ञिता सा तु ।। ४५ ।।*
+
+[^p169_m_2]: **य** --वचना **ड** --वाच्या
+
+[^p169_m_3]: **ड** -- सा सूचा सूरिभिर्ज्ञेया
 </details>
 </details>
 
@@ -2458,6 +2454,12 @@ title = "२२ सामान्याभिनयः"
 
 इदं त्वनुक्तसमासं  
 (नं ?) निर्वचनशब्देनोक्तत्वादर्थस्य ।
+
+> **पाठान्तरम् (व्या, पु. 163, 2)**: **य** --सर्वावस्थेष्वविकत्थना ("नवाक्षरपोदो भुरिचि")
+
+> **पाठान्तरम् (व्या, पु. 163, 5)**: **च** -- अनुकत्थना
+
+> **पाठान्तरम् (व्या, पु. 163, 6)**: **च** --संज्ञितम्
 </details>
 </details>
 
@@ -2495,12 +2497,6 @@ title = "२२ सामान्याभिनयः"
 शाखादर्शनमार्गः शाखाभिनयः स विज्ञेयः ।।
 
 (२२.४७) इति ।
-
-> **पाठान्तरम् (व्या, पु. 163, 2)**: **य** --सर्वावस्थेष्वविकत्थना ("नवाक्षरपोदो भुरिचि")
-
-> **पाठान्तरम् (व्या, पु. 163, 5)**: **च** -- अनुकत्थना
-
-> **पाठान्तरम् (व्या, पु. 163, 6)**: **च** --संज्ञितम्
 </details>
 </details>
 
@@ -2740,7 +2736,6 @@ title = "२२ सामान्याभिनयः"
 <details><summary>मूलम्</summary>
 
 [^p174_m_4]एतेषां तु 4aभवेन्मार्गो यथाभावरसान्वितः ।  
-  
 [^p175_m_1]काव्यवस्तुषु निर्दिष्टो[^p175_m_2] द्वादशाभिनयात्मकः ।। ५१ ।।
 
 [^p174_m_4]: **च** --एतेषां च स्मृता मार्गा....न्विता....निर्दिष्टाः....त्मका...**ज**...एते मार्गास्तु विज्ञेया....न्विता....निर्दिष्टा.....त्मकाः 4a N:
@@ -2995,9 +2990,7 @@ title = "२२ सामान्याभिनयः"
 [^p176_m_5]तदिदं वचनं 5aब्रूहीत्येष सन्देश उच्यते ।  
 [^p176_m_6]यत्त्वयोक्तं मयोक्तं तत्सोऽतिदेश इति स्मृतः ।। ५७ ।।
 
-[^p176_m_5]: **च**-- त्वमिदं 5a N: ब्रुहि तमिदं वाक्यं एष
-
-    ...:
+[^p176_m_5]: **च**-- त्वमिदं 5a N: ब्रुहि तमिदं वाक्यं एष …
 
 [^p176_m_6]: च--N अतिदेशस्त्वयोक्तं यत्तन्मयोक्तमिति स्मृतः ।
 </details>
@@ -3037,29 +3030,18 @@ title = "२२ सामान्याभिनयः"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ५९ इदं कुरु</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इदं कुरु गृहाणेति ह्युपदेशः प्रकीर्तितः ।  
-5aअन्यार्थ-कथनं यत् स्यात् सो ऽपदेशः प्रकीर्तितः ॥ ५९ ॥
+इदं कुरु गृहाणेति ह्युपदेशः प्रकीर्तितः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Manomohan Ghosh</summary>
-
-59\. [A sentence may contain a statement which] treats an act visible (*pratyakṣa*) or invisible (*parokṣa*); it may relate to the present, past or future time; it may affect one’s ownself (*ātmastha*) or another (*parastha*).
-</details>
-
 <details><summary>मूलम्</summary>
 
-इदं कुरु गृहाणेति ह्युपदेशः प्रकीर्तितः[^p177_m_4] ।  
-5aअन्यार्थकथनं यत् स्यात्[^p177_m_5] सोऽपदेशः प्रकीर्तितः[^p177_m_6] ।। ५९ ।।
+इदं कुरु गृहाणेति ह्युपदेशः प्रकीर्तितः[^p177_m_4] ।
 
 [^p177_m_4]: **ड**--N इदमुपदेश इति स्मृतः 5a N: अन्यार्थकथनं यत्तु
-
-[^p177_m_5]: **ज**--तु
-
-[^p177_m_6]: **ज**-- इति स्मृतः
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -3081,16 +3063,25 @@ title = "२२ सामान्याभिनयः"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ५९ 5aअन्यार्थकथनम्</summary>
 
-*
+5aअन्यार्थ-कथनं यत् स्यात् सो ऽपदेशः प्रकीर्तितः ॥ ५९ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Manomohan Ghosh</summary>
+
+59\. [A sentence may contain a statement which] treats an act visible (*pratyakṣa*) or invisible (*parokṣa*); it may relate to the present, past or future time; it may affect one’s ownself (*ātmastha*) or another (*parastha*).
+</details>
+
 <details><summary>मूलम्</summary>
 
-*
+5aअन्यार्थकथनं यत् स्यात्[^p177_m_5] सोऽपदेशः प्रकीर्तितः[^p177_m_6] ।। ५९ ।।*
+
+[^p177_m_5]: **ज**--तु
+
+[^p177_m_6]: **ज**-- इति स्मृतः
 </details>
 </details>
 
@@ -3640,10 +3631,33 @@ title = "२२ सामान्याभिनयः"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ७९ अनेन लक्ष्यते</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनेन लक्ष्यते यस्मात् प्रयोगः कर्म चैव हि ।  
-तस्माल्लक्षणमेतद्धि नाट्ये ऽस्मिन् संप्रयोजितम् ॥ ७९ ॥
+अनेन लक्ष्यते यस्मात् प्रयोगः कर्म चैव हि ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अनेन लक्ष्यते यस्मात्[^p181_m_11] प्रयोगः कर्म चैव हि[^p181_m_12] ।
+
+[^p181_m_11]: **ब**--यस्मिन्
+
+[^p181_m_12]: **भ** --N वा बुधैः
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+ननु वागङ्गाभिनयोपेत  
+इति लक्षणं तस्य बाह्योऽप्यस्तीत्याशङ्कयाह **अनेन लक्ष्यते** **यस्मा**दिति सामान्याभिनयरूपमेव लक्षणमिति  
+तात्पर्यम् ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ७९ तस्माल्लक्षणमेतद्धि</summary>
+
+तस्माल्लक्षणमेतद्धि नाट्ये ऽस्मिन् संप्रयोजितम् ॥ ७९ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3657,21 +3671,12 @@ title = "२२ सामान्याभिनयः"
 
 <details><summary>मूलम्</summary>
 
-अनेन लक्ष्यते यस्मात्[^p181_m_11] प्रयोगः कर्म चैव हि[^p181_m_12] ।  
-तस्माल्लक्षणमेतद्धि नाट्येऽस्मिन् संप्रयोजितम्[^p181_m_13] ।। ७९ ।।
-
-[^p181_m_11]: **ब**--यस्मिन्
-
-[^p181_m_12]: **भ** --N वा बुधैः
+तस्माल्लक्षणमेतद्धि नाट्येऽस्मिन् संप्रयोजितम्[^p181_m_13] ।। ७९ ।।*
 
 [^p181_m_13]: **भ** --समुदाहृतम् ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
-
-ननु वागङ्गाभिनयोपेत  
-इति लक्षणं तस्य बाह्योऽप्यस्तीत्याशङ्कयाह **अनेन लक्ष्यते** **यस्मा**दिति सामान्याभिनयरूपमेव लक्षणमिति  
-तात्पर्यम् ।
 
 (**संप्रयोजितमिति**) नाट्यविषयाः प्रत्येकं तावत् क्रिया एकीभावं नेयाः, एकीभावगतश्च  
 क्रियासमूहोऽप्येकीभावं नेय इत्येतत् ।
@@ -3679,19 +3684,6 @@ title = "२२ सामान्याभिनयः"
 **कर्मप्रयोग**शब्दाभ्यां **नाट्य** इति सप्तम्या कथयति--अनेन विना स्फुटं  
   
 नाट्यरूपत्वमेव साक्षात्काराध्यवसायरूपं रसानुप्राणितं तन्न संपद्यत इति ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
 </details>
 </details>
 
@@ -3802,23 +3794,16 @@ title = "२२ सामान्याभिनयः"
 
 <pb n="183"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ८३ किञ्चिद्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-किंचिद् आकुञ्चिते नेत्रे कृत्वा भ्रूक्षेपम् एव च ।  
-तथांऽसगण्डयोः स्पर्शात् स्पर्शम् एव विनिर्दिशेत् ॥ ८३ ॥
+किंचिद् आकुञ्चिते नेत्रे कृत्वा भ्रूक्षेपम् एव च ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Manomohan Ghosh</summary>
-
-83\. By holding on the head the Patāka hand with its fingers slightly moving, and looking intently [at something] with eyes, the wise one is to represent the form.
-</details>
-
 <details><summary>मूलम्</summary>
 
-किंचिदाकुञ्चिते नेत्रे कृत्वा भ्रूक्षेपमेव च[^p183_m_1] ।  
-तथांऽसगण्डयोः स्पर्शात् स्पर्शमेव विनिर्दिशेत् ।। ८३ ।।
+किंचिदाकुञ्चिते नेत्रे कृत्वा भ्रूक्षेपमेव च[^p183_m_1] ।
 
 [^p183_m_1]: **ज**-- भ्रुवोरुत्क्षेपणेन च
 
@@ -3826,16 +3811,16 @@ title = "२२ सामान्याभिनयः"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ८३ तथां ऽसगण्डयोः</summary>
 
-*
+तथां ऽसगण्डयोः स्पर्शात् स्पर्शम् एव विनिर्दिशेत् ॥ ८३ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-*
+तथांऽसगण्डयोः स्पर्शात् स्पर्शमेव विनिर्दिशेत् ।। ८३ ।।*
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -3856,7 +3841,7 @@ title = "२२ सामान्याभिनयः"
 
 <details><summary>Manomohan Ghosh</summary>
 
-84\. By slightly narrowing down the eyes and expanding the nostrils and in the same breath, the wise one is to represent the agreeable taste and the smell.
+83\. By holding on the head the Patāka hand with its fingers slightly moving, and looking intently [at something] with eyes, the wise one is to represent the form.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3870,29 +3855,25 @@ title = "२२ सामान्याभिनयः"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ८५ किञ्चिद्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-किंचिद् आकुञ्चिते नेत्रे कृत्वोत्फुल्लां च नासिकाम् ।  
-एकोच्छ्वासेन चेष्टौ तुरस-गन्धौ विनिर्दिशेत् ॥ ८५ ॥
+किंचिद् आकुञ्चिते नेत्रे कृत्वोत्फुल्लां च नासिकाम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Manomohan Ghosh</summary>
 
-85\. These are gestures which arise from the activities of the five sense-organs such as skin, eyes, nose, tongue and ears.
+84\. By slightly narrowing down the eyes and expanding the nostrils and in the same breath, the wise one is to represent the agreeable taste and the smell.
 </details>
 
 <details><summary>मूलम्</summary>
 
-किंचिदाकुञ्चिते नेत्रे [^p183_m_4]कृत्वोत्फुल्लां च नासिकाम्[^p183_m_5] ।  
-एकोच्छ्वासेन चेष्टौ तु[^p183_m_6]रसगन्धौ विनिर्दिशेत् ।। ८५ ।।
+किंचिदाकुञ्चिते नेत्रे [^p183_m_4]कृत्वोत्फुल्लां च नासिकाम्[^p183_m_5] ।
 
 [^p183_m_4]: **य**-- कृत्वा फुल्लां
 
 [^p183_m_5]: **भ** --नाडिकाम
-
-[^p183_m_6]: **न** --चेदिष्टौ **च**--चोद्दिष्टौ ड--हृष्टेष्टौ **भ**--सहोच्छ्वासे चेष्टौ तु
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -3906,16 +3887,23 @@ title = "२२ सामान्याभिनयः"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ८५ एकोच्छ्वासेन</summary>
 
-*
+एकोच्छ्वासेन चेष्टौ तुरस-गन्धौ विनिर्दिशेत् ॥ ८५ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Manomohan Ghosh</summary>
+
+85\. These are gestures which arise from the activities of the five sense-organs such as skin, eyes, nose, tongue and ears.
+</details>
+
 <details><summary>मूलम्</summary>
 
-*
+एकोच्छ्वासेन चेष्टौ तु[^p183_m_6]रसगन्धौ विनिर्दिशेत् ।। ८५ ।।*
+
+[^p183_m_6]: **न** --चेदिष्टौ **च**--चोद्दिष्टौ ड--हृष्टेष्टौ **भ**--सहोच्छ्वासे चेष्टौ तु
 </details>
 </details>
 
@@ -3996,7 +3984,6 @@ title = "२२ सामान्याभिनयः"
 <details><summary>मूलम्</summary>
 
 [^p183_m_12]मनसस्त्रिविधो भावो विज्ञेयोऽभिनये बुधैः [^p183_m_13] ।  
-  
 [^p184_m_1]इष्टस्तथा ह्यनिष्टश्च[^p184_m_2] मध्यस्थश्च तथैव हि ।। ८८ ।।
 
 [^p183_m_12]: **भ** --मानसः
@@ -4398,33 +4385,20 @@ That which is a description of another person is called “external” (*parasth
 
 <pb n="187"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ९९ भूयिष्ठम् एव</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भूयिष्ठम् एव लोको ऽयं सुखम् इच्छति सर्वदा ।  
-सुखस्य हि स्त्रियो मूलं नाना-शीलाश् च ताः पुनः ॥ ९९ ॥
+भूयिष्ठम् एव लोको ऽयं सुखम् इच्छति सर्वदा ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Manomohan Ghosh</summary>
-
-99-100. Women are known to possess the nature of gods, Asuras, Gandharvas, Rākṣasas, Nāgas, birds, Piśācas, Yakṣas, tigers, men, monkeys, elephants, deer, fish, camel, Makara, asses, horses, buffaloes, goats, dogs, cows and the like.[^mg24_71_71]
-
-[^mg24_71_71]: See BhP, p. 109, l. 12-15. See also Caraka-saṃhitā Śārīra, IV. and Suśruta-saṃhitā. Śārīra, IV. and Kāśyapa-saṃhitā. Ch. XXVIII.
-</details>
-
 <details><summary>मूलम्</summary>
 
-[^p187_m_1]भूयिष्ठमेव लोकोऽयं सुखमिच्छति सर्वदा[^p187_m_2] ।  
-[^p187_m_3]सुखस्य हि स्त्रियो मूलं नाना[^p187_m_4]शीलाश्च ताः पुनः ।। ९९ ।।
+[^p187_m_1]भूयिष्ठमेव लोकोऽयं सुखमिच्छति सर्वदा[^p187_m_2] ।
 
 [^p187_m_1]: **य** --प्रायेण सर्व......नित्यशः **च**--N सर्वः प्रायेण **ढ**--इह प्रायेण लोकोऽयं शुभमिच्छति नित्यशः
 
 [^p187_m_2]: **भ** --नित्यशः
-
-[^p187_m_3]: **भ**--सुखमूलं स्त्रियश्चैव
-
-[^p187_m_4]: **च** --N शीलधराश्च ताः
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -4443,24 +4417,31 @@ That which is a description of another person is called “external” (*parasth
 
 अत एव शून्यरहस्यविदः **कणादसुगता**दिसंमतमिमं  
 मोक्षं न रोचयन्ते प्रेक्षावतां तत्राप्रवृत्तिप्रसङ्गादिति दर्शितमित्यलं बहुना ।
-
-उपचारकृतमित्युक्तम्, तत्रोपचारज्ञानाय स्त्रीणामाशयं दर्शयति, आशयग्रहण--  
-पूर्वकत्वादुचितस्योपचारस्य **नानाशीलाः** (इति) ।
-
-शीलं सत्त्वं चैतन्यं बुद्धिपूर्वकं स्वभावो हेवाक इति पर्यायाः ।
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ९९ सुखस्य हि</summary>
 
-*
+सुखस्य हि स्त्रियो मूलं नाना-शीलाश् च ताः पुनः ॥ ९९ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-*
+[^p187_m_3]सुखस्य हि स्त्रियो मूलं नाना[^p187_m_4]शीलाश्च ताः पुनः ।। ९९ ।।*
+
+[^p187_m_3]: **भ**--सुखमूलं स्त्रियश्चैव
+
+[^p187_m_4]: **च** --N शीलधराश्च ताः
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+उपचारकृतमित्युक्तम्, तत्रोपचारज्ञानाय स्त्रीणामाशयं दर्शयति, आशयग्रहण--  
+पूर्वकत्वादुचितस्योपचारस्य **नानाशीलाः** (इति) ।
+
+शीलं सत्त्वं चैतन्यं बुद्धिपूर्वकं स्वभावो हेवाक इति पर्यायाः ।
 </details>
 </details>
 
@@ -4472,14 +4453,19 @@ That which is a description of another person is called “external” (*parasth
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Manomohan Ghosh</summary>
+
+99-100. Women are known to possess the nature of gods, Asuras, Gandharvas, Rākṣasas, Nāgas, birds, Piśācas, Yakṣas, tigers, men, monkeys, elephants, deer, fish, camel, Makara, asses, horses, buffaloes, goats, dogs, cows and the like.[^mg24_71_71]
+
+[^mg24_71_71]: See BhP, p. 109, l. 12-15. See also Caraka-saṃhitā Śārīra, IV. and Suśruta-saṃhitā. Śārīra, IV. and Kāśyapa-saṃhitā. Ch. XXVIII.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^p187_m_5]देवदानवगन्धर्वरक्षोनागपतत्रिणाम् ।  
 पिशाचयक्षव्यालानां नरवानरहस्तिनाम् ।। १०० ।।
 
-[^p187_m_5]: **य**--N देवतासुर **भ**--देवगन्धर्वदैत्यानां सयक्षोरगरक्षसाम् । पिशाचपक्षि
-
-    .:
+[^p187_m_5]: **य**--N देवतासुर **भ**--देवगन्धर्वदैत्यानां सयक्षोरगरक्षसाम् । पिशाचपक्षि …
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -4490,40 +4476,33 @@ That which is a description of another person is called “external” (*parasth
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १०१ मृगमीनोष्ट्रमकरखरसूकरवाजिनाम्</summary>
-
-मृगमीनोष्ट्रम-कर-खरसूकर-वाजिनाम् ।  
-महिषाजगवादीनां तुल्य-शीलाः स्त्रियः स्मृताः ॥ १०१ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-101-102. A woman who has delicate limbs, steady and soft looks from the corner of her eyes, is free from any disease, has lustre, munificence, truth and simplicity, emits very little sweat, has middling sexual passion, takes moderate food, loves sweet scent and is engaged in vocal and instrumental music, is known to possess the nature of a goddess.
-</details>
-
-<details><summary>मूलम्</summary>
-
-मृगमीनोष्ट्रमकर[^p187_m_6]खरसूकरवाजिनाम् ।  
-[^p187_m_7]महिषाजगवादीनां तुल्यशीलाः स्त्रियः स्मृताः ।। १०१ ।।
-
-[^p187_m_6]: **ढ**-- वन
-
-[^p187_m_7]: **ड**--महिषाश्व **भ**--महिषप्रभृतीनां च
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-*
+मृगमीनोष्ट्रम-कर–खर-सूकर-वाजिनाम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-*
+मृगमीनोष्ट्रमकर[^p187_m_6]खरसूकरवाजिनाम् ।
+
+[^p187_m_6]: **ढ**-- वन
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १०१ महिषाजगवादीनाम्</summary>
+
+महिषाजगवादीनां तुल्य-शीलाः स्त्रियः स्मृताः ॥ १०१ ॥*
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+[^p187_m_7]महिषाजगवादीनां तुल्यशीलाः स्त्रियः स्मृताः ।। १०१ ।।*
+
+[^p187_m_7]: **ड**--महिषाश्व **भ**--महिषप्रभृतीनां च
 </details>
 </details>
 
@@ -4536,6 +4515,11 @@ That which is a description of another person is called “external” (*parasth
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+101-102. A woman who has delicate limbs, steady and soft looks from the corner of her eyes, is free from any disease, has lustre, munificence, truth and simplicity, emits very little sweat, has middling sexual passion, takes moderate food, loves sweet scent and is engaged in vocal and instrumental music, is known to possess the nature of a goddess.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4674,7 +4658,6 @@ That which is a description of another person is called “external” (*parasth
 <details><summary>मूलम्</summary>
 
 [^p188_m_14]गीते वाद्ये च नृत्ते14a च [^p188_m_15]रता हृष्टा मृजावती ।  
-  
 गन्धर्वसत्त्वा[^p189_m_1] विज्ञेया स्निग्धत्वक्केशलोचना ।। १०७ ।।
 
 [^p188_m_14]: **भ** --गीतनृत्ते सदासक्ता विदग्धा सुरभिप्रिया 14a N: नृत्ते नाट्ये च गीते च
@@ -4711,42 +4694,33 @@ That which is a description of another person is called “external” (*parasth
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १०९ नखदन्तक्षतकरी</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नख-दन्त-क्षतकरी क्रोधेर्ष्याकलह-प्रिया ।  
-निशा-विहार-शीला च राक्षसं शीलम् आश्रिता ॥ १०९ ॥
+नख-दन्त-क्षतकरी क्रोधेर्ष्याकलह-प्रिया ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Manomohan Ghosh</summary>
+<details><summary>मूलम्</summary>
 
-109-110. A woman who has a pointed nose and sharp teeth, slender body, reddish eyes, complexion of a blue lotus, is fond of sleep, very irascible, has an oblique (*tiryak*) gait and unsteady efforts, takes pleasure in [the company of] many persons (lit. beings), and loves sweet scent, garlands and similar other objects, is said to possess the nature of a Nāga.[^mg24_75_75]
-
-[^mg24_75_75]: Cf. BhP. p. 110, l. 21-22, p. III, l. 1.
+नखदन्तक्षतकरी क्रोधेर्ष्याकलहप्रिया ।
 </details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १०९ निशाविहारशीला च</summary>
+
+निशाविहार-शीला च राक्षसं शीलम् आश्रिता ॥ १०९ ॥*
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-नखदन्तक्षतकरी क्रोधेर्ष्याकलहप्रिया ।  
-[^p189_m_5]निशाविहारशीला च राक्षसं [^p189_m_6]शीलमाश्रिता ।। १०९ ।।
+[^p189_m_5]निशाविहारशीला च राक्षसं [^p189_m_6]शीलमाश्रिता ।। १०९ ।।*
 
 [^p189_m_5]: **भ** -- निशापि चारशीला या
 
 [^p189_m_6]: **ब** --सत्त्वं
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
 </details>
 </details>
 
@@ -4757,6 +4731,13 @@ That which is a description of another person is called “external” (*parasth
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+109-110. A woman who has a pointed nose and sharp teeth, slender body, reddish eyes, complexion of a blue lotus, is fond of sleep, very irascible, has an oblique (*tiryak*) gait and unsteady efforts, takes pleasure in [the company of] many persons (lit. beings), and loves sweet scent, garlands and similar other objects, is said to possess the nature of a Nāga.[^mg24_75_75]
+
+[^mg24_75_75]: Cf. BhP. p. 110, l. 21-22, p. III, l. 1.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4845,33 +4826,22 @@ That which is a description of another person is called “external” (*parasth
 
 <pb n="190"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ११४ ऊनाधिकाङ्गुलिकरा</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ऊनाधिकाङ्गुलि-करा रात्रौ निष्कुट-चारिणी ।  
-बालोद्वेजन-शीला च पिशुना क्लिष्टभाषिणी ॥ ११४ ॥
+ऊनाधिकाङ्गुलि-करा रात्रौ निष्कुट-चारिणी ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Manomohan Ghosh</summary>
-
-115-116. A woman who sweats during sleep, loves quiet rest in bed or seat, is [very] intelligent, fearless and fond of wine, sweet scent and meat, takes delight on seeing the beloved one after a long time, feels gratitude [to him], does not sleep for a long time, is said to have the nature of a Yaksa.[^mg24_78_78]
-
-[^mg24_78_78]: Cf. BhP. p. 110, l. 5-7.
-</details>
-
 <details><summary>मूलम्</summary>
 
-[^p190_m_1]ऊनाधिकाङ्गुलिकरा[^p190_m_2] [^p190_m_3]रात्रौ निष्कुटचारिणी ।  
-बालोद्वेजनशीला च पिशुना [^p190_m_4]क्लिष्टभाषिणी ।। ११४ ।।
+[^p190_m_1]ऊनाधिकाङ्गुलिकरा[^p190_m_2] [^p190_m_3]रात्रौ निष्कुटचारिणी ।
 
 [^p190_m_1]: **ड** -- न्यून
 
 [^p190_m_2]: **च** N --क्रूरा
 
 [^p190_m_3]: **भ** --रात्रिसंचरणप्रिया
-
-[^p190_m_4]: **भ** --मृदु **च** --श्लिष्ट **ड**-- दृप्त
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -4882,16 +4852,18 @@ That which is a description of another person is called “external” (*parasth
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११४ बालोद्वेजनशीला</summary>
 
-*
+बालोद्वेजनशीला च पिशुना क्लिष्टभाषिणी ॥ ११४ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-*
+बालोद्वेजनशीला च पिशुना [^p190_m_4]क्लिष्टभाषिणी ।। ११४ ।।*
+
+[^p190_m_4]: **भ** --मृदु **च** --श्लिष्ट **ड**-- दृप्त
 </details>
 </details>
 
@@ -4902,6 +4874,13 @@ That which is a description of another person is called “external” (*parasth
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+115-116. A woman who sweats during sleep, loves quiet rest in bed or seat, is [very] intelligent, fearless and fond of wine, sweet scent and meat, takes delight on seeing the beloved one after a long time, feels gratitude [to him], does not sleep for a long time, is said to have the nature of a Yaksa.[^mg24_78_78]
+
+[^mg24_78_78]: Cf. BhP. p. 110, l. 5-7.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4951,7 +4930,7 @@ That which is a description of another person is called “external” (*parasth
 
 <details open><summary>विश्वास-प्रस्तुतिः - ११७ चिरदृष्टेषु</summary>
 
-चिर-दृष्टेषु हर्षं च कृत-ज्ञत्वाद् उपैति सा ।  
+चिर-दृष्टेषु हर्षं च कृतज्ञत्वाद् उपैति सा ।  
 अदीर्घशायिनी चैव 13aयक्ष-शीलाऽङ्गना स्मृता ॥ ११७ ॥
 </details>
 
@@ -5044,7 +5023,6 @@ That which is a description of another person is called “external” (*parasth
 <details><summary>मूलम्</summary>
 
 धर्मकामार्थ[^p190_m_19]निरता19a ह्यहङ्कारविवर्जिता ।  
-  
 सुहृत्प्रिया [^p191_m_1]सुशीला च मानुषं सत्त्वमाश्रिता ।। १२० ।।
 
 [^p190_m_19]: **च** नित्या च वश्याहंकारवर्जिता 19a N: धर्मकामार्थनिष्ठा च तथाहंकारवर्जिता
@@ -5738,7 +5716,6 @@ That which is a description of another person is called “external” (*parasth
 <details><summary>मूलम्</summary>
 
 [^p194_m_15]यथा संप्रार्थितावाप्त्या[^p194_m_16] रतिः समुपजायते ।  
-  
 स्त्रीपुंसयोश्च रत्यर्थमुपचारो विधीयते ।। १४७ ।।
 
 [^p194_m_15]: **भ** --मातृकायां श्लोकद्वयं न वर्तते
@@ -5874,27 +5851,18 @@ That which is a description of another person is called “external” (*parasth
 </details>
 </details>
 
-<pb n="196"/>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १५२ त्रिविधा</summary>
-
-त्रिविधा प्रकृतिः स्त्रीणां नाना-सत्त्व-समुद्भवा ।  
-बाह्या चाभ्यन्तरा चैव स्याद् बाह्याभ्यन्तरापरा ॥ १५२ ॥
+त्रिविधा प्रकृतिः स्त्रीणां नाना-सत्त्व-समुद्भवा ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-[^p195_m_14]त्रिविधा प्रकृतिः स्त्रीणां नानासत्त्वसमुद्भवा ।  
-  
-[^p196_m_1]बाह्या चाभ्यन्तरा चैव [^p196_m_2]स्याद्बाह्याभ्यन्तरापरा ।। १५२ ।।
+[^p195_m_14]त्रिविधा प्रकृतिः स्त्रीणां नानासत्त्वसमुद्भवा ।
 
 [^p195_m_14]: **ड**--द्विविधा
-
-[^p196_m_1]: **भ** -- बाह्याभ्यन्तरजा चैव तथा चोभयसंश्रिता
-
-[^p196_m_2]: **न**--बाह्या चाभ्यन्तरा परा **च** --स्यादबाह्येऽभ्यन्तरा परा
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -5909,23 +5877,48 @@ That which is a description of another person is called “external” (*parasth
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<pb n="196"/>
 
-*
+<details open><summary>विश्वास-प्रस्तुतिः - १५२ बाह्या</summary>
+
+बाह्या चाभ्यन्तरा चैव स्याद् बाह्याभ्यन्तरापरा ॥ १५२ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-*
+[^p196_m_1]बाह्या चाभ्यन्तरा चैव [^p196_m_2]स्याद्बाह्याभ्यन्तरापरा ।। १५२ ।।*
+
+[^p196_m_1]: **भ** -- बाह्याभ्यन्तरजा चैव तथा चोभयसंश्रिता
+
+[^p196_m_2]: **न**--बाह्या चाभ्यन्तरा परा **च** --स्यादबाह्येऽभ्यन्तरा परा
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १५३ कुलीनाभ्यन्तरा</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कुली-नाभ्यन्तरा ज्ञेया बाह्या वेश्याङ्गना स्मृता ।  
-कृत-शौचा तु या नारी सा बाह्याभ्यन्तरा स्मृता ॥ १५३ ॥
+कुली-नाभ्यन्तरा ज्ञेया बाह्या वेश्याङ्गना स्मृता ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+कुलीनाभ्यन्तरा ज्ञेया बाह्या वेश्याङ्गना स्मृता[^p196_m_3] ।
+
+[^p196_m_3]: **च** -- मता
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+वेशो गणिकानां स्थानं तत्र भवाः वेश्याः ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १५३ कृतशौचा तु</summary>
+
+कृत-शौचा तु या नारी सा बाह्याभ्यन्तरा स्मृता ॥ १५३ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -5937,33 +5930,15 @@ That which is a description of another person is called “external” (*parasth
 
 <details><summary>मूलम्</summary>
 
-कुलीनाभ्यन्तरा ज्ञेया बाह्या वेश्याङ्गना स्मृता[^p196_m_3] ।  
-कृतशौचा तु[^p196_m_4] या नारी सा बाह्याभ्यन्तरा स्मृता ।। १५३ ।।
-
-[^p196_m_3]: **च** -- मता
+कृतशौचा तु[^p196_m_4] या नारी सा बाह्याभ्यन्तरा स्मृता ।। १५३ ।।*
 
 [^p196_m_4]: **च**--च
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
 
-वेशो गणिकानां स्थानं तत्र भवाः वेश्याः ।
-
 (कृतशौचेति) कृतं शौचं शुद्धशीलत्वमेकान्तावरुद्धत्वेन यस्याः  
 सा च वेश्या पुनर्भवा ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
 </details>
 </details>
 
@@ -6521,7 +6496,6 @@ That which is a description of another person is called “external” (*parasth
 <details><summary>मूलम्</summary>
 
 नवमे जडता चैव[^p199_m_9] दशमे मरणं भवेत् ।  
-  
 स्त्रीपुंसयोरेष विधिर्लक्षणं च निबोधत ।। १७२ ।।
 
 [^p199_m_9]: **ड** --प्रोक्ता
@@ -6554,10 +6528,32 @@ That which is a description of another person is called “external” (*parasth
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १७४ निर्याति विशति</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निर्याति विशति च मुहुः करोति चाकारम् एव मदनस्य ।  
-तिष्ठति च दर्शन-पथे प्रथम-स्थाने स्थिता कामे ॥ १७४ ॥
+निर्याति विशति च मुहुः करोति चाकारम् एव मदनस्य ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+निर्याति विशति च मुहुः[^p200_m_3] करोति चाकारमेव मदनस्य ।
+
+[^p200_m_3]: **भ** --निर्गच्छति प्रविशति च
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+**व्यवसायादिति** काम्यजनज्ञानं  
+**तत्संकल्पपूर्वकेच्छा** तत उद्भव उद्रिक्तत्वमस्येति **समागमोपायस्य** तद्विषयस्य चिन्ता विषयस्य  
+द्वितीयावस्थात्मनः कृतं करणं यतो वक्ष्यति हि केनोपायेन संप्राप्यत इति चिन्तनीयाद्यवस्थासहचरितं कार्यं,  
+वाग्व्यापाराद्युचितः शब्दश्चान्यसाहचर्यादित्याह **निर्याति विशति** चेत्यादि ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १७४ तिष्ठति च</summary>
+
+तिष्ठति च दर्शन-पथे प्रथम-स्थाने स्थिता कामे ॥ १७४ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -6571,36 +6567,15 @@ That which is a description of another person is called “external” (*parasth
 
 <details><summary>मूलम्</summary>
 
-निर्याति विशति च मुहुः[^p200_m_3] करोति चाकारमेव मदनस्य ।  
-तिष्ठति च दर्शनपथे प्रथम[^p200_m_4]स्थाने स्थिता कामे ।। १७४ ।।
-
-[^p200_m_3]: **भ** --निर्गच्छति प्रविशति च
+तिष्ठति च दर्शनपथे प्रथम[^p200_m_4]स्थाने स्थिता कामे ।। १७४ ।।*
 
 [^p200_m_4]: **म**--स्थानस्यिते कामे
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
 
-**व्यवसायादिति** काम्यजनज्ञानं  
-**तत्संकल्पपूर्वकेच्छा** तत उद्भव उद्रिक्तत्वमस्येति **समागमोपायस्य** तद्विषयस्य चिन्ता विषयस्य  
-द्वितीयावस्थात्मनः कृतं करणं यतो वक्ष्यति हि केनोपायेन संप्राप्यत इति चिन्तनीयाद्यवस्थासहचरितं कार्यं,  
-वाग्व्यापाराद्युचितः शब्दश्चान्यसाहचर्यादित्याह **निर्याति विशति** चेत्यादि ।
-
 मदनस्याकार अपाक्रियते येन  
 दृष्ट्यादिविशेषेण **दर्शनपथ** इति तं यत्र पश्येत तेन वा दृश्येतेत्यर्थः ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
 </details>
 </details>
 
@@ -6839,9 +6814,7 @@ That which is a description of another person is called “external” (*parasth
 
 [^p201_m_12]: **ड**-- खेदैश्च हृत्ताप
 
-[^p201_m_13]: **भ** --हृच्छोका 14a N: तदेव कुर्यादत्यन्त
-
-    ..:
+[^p201_m_13]: **भ** --हृच्छोका 14a N: तदेव कुर्यादत्यन्त …
 
 [^p201_m_14]: **भ**-- तमेवं
 
@@ -6877,7 +6850,6 @@ That which is a description of another person is called “external” (*parasth
 <details><summary>मूलम्</summary>
 
 इह स्थित इहासीन इह चोपगतो मया ।  
-  
 इति तैस्तैर्विलपितैर्विलापं संप्रयोजयेत्[^p202_m_1] ।। १८३ ।।
 
 [^p202_m_1]: **भ** -- तु विनिर्दिशेत् **ड**--विलाप**स्त्विति** दर्शितः (**ढ**-स्त्त्वभिदर्शितः)
@@ -6952,10 +6924,22 @@ That which is a description of another person is called “external” (*parasth
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १८६ तिष्ठत्य्अनिमिष8दृष्टिर्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तिष्ठत्य्-अनिमिष8दृष्टिर् दीर्घ निःश्वसिति गच्छति ध्यानम् ।  
-रोदिति विहार-काले नाट्यम् इदं स्यात्तथोन्मादे ॥ १८६ ॥
+तिष्ठत्य्-अनिमिष8दृष्टिर् दीर्घ निःश्वसिति गच्छति ध्यानम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तिष्ठत्यनिमिष8दृष्टिर्दीर्घ निःश्वसिति गच्छति ध्यानम् ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १८६ रोदिति</summary>
+
+रोदिति विहार-काले नाट्यम् इदं स्यात्तथोन्मादे ॥ १८६ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -6969,8 +6953,7 @@ That which is a description of another person is called “external” (*parasth
 
 <details><summary>मूलम्</summary>
 
-तिष्ठत्यनिमिष8दृष्टिर्दीर्घ निःश्वसिति गच्छति ध्यानम् ।  
-रोदिति [^p202_m_9]विहारकाले [^p202_m_10]नाट्यमिदं स्यात्तथोन्मादे ।। १८६ ।।
+रोदिति [^p202_m_9]विहारकाले [^p202_m_10]नाट्यमिदं स्यात्तथोन्मादे ।। १८६ ।।*
 
 [^p202_m_9]: **भ**--विकार
 
@@ -6983,19 +6966,6 @@ That which is a description of another person is called “external” (*parasth
 इति क्रीडोचितेषु कालेषु रोदितीत्यर्थः ।
 
 **नाट्य**मिति न तु पटशकलवक्रशरावाद्य*त्रोन्मादोक्तमिति भावः ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
 </details>
 </details>
 
@@ -7159,8 +7129,7 @@ That which is a description of another person is called “external” (*parasth
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं स्थानानि कार्याणि 7aकाम-तन्त्रं समीक्ष्य तु ।  
-अप्राप्तौ यानि काम्यस्य वर्जयित्वा तु नैधनम् ।  
-१९२ ॥ *
+अप्राप्तौ यानि काम्यस्य वर्जयित्वा तु नैधनम् । १९२ ॥ *
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -7269,33 +7238,31 @@ That which is a description of another person is called “external” (*parasth
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - १९६ आकाशवीक्षणाच्चापि</summary>
-
-आकाश-वीक्षणाच्चापि तथा दीन-प्रभाषणात् ।  
-स्पर्शनान् मोटनाच्चापि तथा सापाश्रयाश्रयात् ॥ १९६ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-आकाशवीक्षणाच्चापि तथा दीनप्रभाषणात् ।  
-स्पर्शनान्मोटनाच्चापि तथा [^p204_m_4]सापाश्रयाश्रयात् ।। १९६ ।।
-
-[^p204_m_4]: **च** -पापाश्रय **ड**--चोपाश्रय
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-*
+आकाश-वीक्षणाच्चापि तथा दीन-प्रभाषणात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-*
+आकाशवीक्षणाच्चापि तथा दीनप्रभाषणात् ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - १९६ स्पर्शनान्</summary>
+
+स्पर्शनान् मोटनाच्चापि तथा सापाश्रयाश्रयात् ॥ १९६ ॥*
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+स्पर्शनान्मोटनाच्चापि तथा [^p204_m_4]सापाश्रयाश्रयात् ।। १९६ ।।*
+
+[^p204_m_4]: **च** -पापाश्रय **ड**--चोपाश्रय
 </details>
 </details>
 
@@ -7398,7 +7365,6 @@ That which is a description of another person is called “external” (*parasth
 <details><summary>मूलम्</summary>
 
 सन्देशं चैव दूत्यास्तु प्रदद्यान्मदनाश्रयम् ।  
-  
 [^p205_m_1]तस्येयं समवस्थेति कथयेद्विनयेन सा ।। २०० ।।
 
 [^p205_m_1]: **भ** --इयं तस्य त्ववस्था हि निवेद्या प्रश्रयादिति **ड**--तस्याप्यवस्थेति निवेद्यं प्रश्रयादिभिः
@@ -7539,7 +7505,6 @@ That which is a description of another person is called “external” (*parasth
 <details><summary>मूलम्</summary>
 
 बहुमानेन [^p205_m_9]देवीनां वल्लभानां भयेन च ।  
-  
 प्रच्छन्नकामितं [^p206_m_1]राज्ञा कार्यं परिजनं प्रति ।। २०५ ।।
 
 [^p205_m_9]: **भ** -- चोरीणां
@@ -7731,6 +7696,8 @@ That which is a description of another person is called “external” (*parasth
 [^p207_a_4]: अत्र उचितः Kavi;
 
 [^p207_a_5]: परिचार्य Kavi;
+
+> **पाठान्तरम् (व्या, पु. 207, 2)**: खिन्ना सुखायितं Kavi;
 </details>
 </details>
 
@@ -7934,7 +7901,6 @@ G.S.
 <details><summary>मूलम्</summary>
 
 [^p208_m_8]सुरतातिरसैर्बद्धो यस्याः पार्श्वे तु नायकः[^p208_m_9] ।  
-  
 [^p209_m_1]सान्द्रामोदगुणप्राप्ता भवेत् स्वाधीनभर्तृका ।। २१५ ।।
 
 [^p208_m_8]: **भ**--सुरतविरसैर्बद्धा (?) ड-सुरतैश्चरितैः
@@ -8004,6 +7970,16 @@ G.S.
 <details><summary>अभिनवगुप्तः</summary>
 
 **व्यासङ्गा**दित्यन्यनारीविषयादित्यर्थः।
+
+(प्र)रूढाः प्रलम्बीभूता अलकाः,  
+**केशान्तश्च** कबरीभारः ।
+
+प्ररूढ एकवेणीभूते यस्याः ।
+
+अन्ये त्वकृतकर्मतया केशान्ते ललाटे रोम्णामुद्भेदमुत्प्ररूढं  
+वर्णयन्ति।
+
+मदो मद्यकृतः, चकाराद् द्वयं वदन्मदनस्यैव प्राधान्यमाह ।
 </details>
 </details>
 
@@ -8033,10 +8009,32 @@ G.S.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - २१९ नानाकार्याणि</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नाना-कार्याणि सन्धाय यस्या वै प्रोषितः प्रियः ।  
-सा(प्र? )रूढालककेशान्ता भवेत् प्रोषित-भर्तृका ॥ २१९ ॥
+नाना-कार्याणि सन्धाय यस्या वै प्रोषितः प्रियः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+[^p209_m_9]नानाकार्याणि सन्धाय यस्या वै प्रोषितः [^p209_m_10]प्रियः ।
+
+[^p209_m_9]: **च**--गुरुकार्यान्तरवशाद्यस्या विप्रोषितः
+
+[^p209_m_10]: **भ** --अभिसंबन्धाद्यस्या विप्रोषितः **ड**--अर्थसंबन्धैर्यस्या विप्रोषितः
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+अभिसरः सहायः तस्य व्यापारेण  
+प्रियतममतिक्रामति, "तत्करोति तदाचष्टे तेनातिक्रामति धातुरूपं" चेति स्पष्ट (सृ टेः ?) इत्यस्य वृद्धिः।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २१९ सारूढालककेशान्ता</summary>
+
+सा(प्र? )रूढालककेशान्ता भवेत् प्रोषित-भर्तृका ॥ २१९ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -8050,43 +8048,7 @@ G.S.
 
 <details><summary>मूलम्</summary>
 
-[^p209_m_9]नानाकार्याणि सन्धाय यस्या वै प्रोषितः [^p209_m_10]प्रियः ।  
-सा(प्र? )रूढालककेशान्ता भवेत् प्रोषितभर्तृका ।। २१९ ।।
-
-[^p209_m_9]: **च**--गुरुकार्यान्तरवशाद्यस्या विप्रोषितः
-
-[^p209_m_10]: **भ** --अभिसंबन्धाद्यस्या विप्रोषितः **ड**--अर्थसंबन्धैर्यस्या विप्रोषितः
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-(प्र)रूढाः प्रलम्बीभूता अलकाः,  
-**केशान्तश्च** कबरीभारः ।
-
-प्ररूढ एकवेणीभूते यस्याः ।
-
-अन्ये त्वकृतकर्मतया केशान्ते ललाटे रोम्णामुद्भेदमुत्प्ररूढं  
-वर्णयन्ति।
-
-मदो मद्यकृतः, चकाराद् द्वयं वदन्मदनस्यैव प्राधान्यमाह ।
-
-अभिसरः सहायः तस्य व्यापारेण  
-प्रियतममतिक्रामति, "तत्करोति तदाचष्टे तेनातिक्रामति धातुरूपं" चेति स्पष्ट (सृ टेः ?) इत्यस्य वृद्धिः।
-
-> **पाठान्तरम् (व्या, पु. 207, 2)**: खिन्ना सुखायितं Kavi;
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
+सा(प्र? )रूढालककेशान्ता भवेत् प्रोषितभर्तृका ।। २१९ ।।*
 </details>
 </details>
 
@@ -8166,11 +8128,6 @@ G.S.
 चिन्तानिःश्वासखेदेन4 5हृद्दाहाभिनयेन च ।  
 6सखीभिः सह संलापै7रात्मावस्थावलोकनैः ।। २२२ ।।
 </details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-सामान्यभूते सकलहृदयसंवादिनि मदनोपचारे चायमभिनय इत्यपि सामान्याभिनयः ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - २२३ ग्लानिदैन्याश्रुपातैश्</summary>
@@ -8186,12 +8143,29 @@ G.S.
 ग्लानिदैन्याश्रुपातैश्च रोषस्यागमनेन च ।  
 8निर्भूषणमु(मृ?)जात्वेन दुःखेन रुदितेन च ।। २२३ ।।
 </details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+सामान्यभूते सकलहृदयसंवादिनि मदनोपचारे चायमभिनय इत्यपि सामान्याभिनयः ।
+</details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - २२४ 9खण्डिता</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-9खण्डिता विप्रलब्धा वा कलहान्तरितापि वा ।  
-तथा प्रोषितकान्ता च 10भावान् एतान् प्रयोजयेत् ॥ २२४ ॥
+9खण्डिता विप्रलब्धा वा कलहान्तरितापि वा ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+9खण्डिता विप्रलब्धा वा कलहान्तरितापि वा ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २२४ तथा</summary>
+
+तथा प्रोषितकान्ता च 10भावान् एतान् प्रयोजयेत् ॥ २२४ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -8205,30 +8179,13 @@ G.S.
 
 <details><summary>मूलम्</summary>
 
-9खण्डिता विप्रलब्धा वा कलहान्तरितापि वा ।  
-तथा प्रोषितकान्ता च 10भावानेतान् प्रयोजयेत् ।। २२४ ।।
+तथा प्रोषितकान्ता च 10भावानेतान् प्रयोजयेत् ।। २२४ ।।*
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
 
 **भावानेता**निति पठितानुभावव्याभिचारिसमुचिता ये भावा व्यभिचारिस्थायिरूपा(णामि)हापठितमप्यनुभावजातं  
 प्रदर्शयति यावत् ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
 
 वासकसज्जा अभिसारिका च स्वावसरे स्वाधीनभर्तृकयैव तुल्ये इति पृथङ्नोक्ते ।
 </details>
@@ -8288,6 +8245,28 @@ G.S.
 <details><summary>अभिनवगुप्तः</summary>
 
 अथाभिसारणस्वरूपमाह **वेश्याया** इत्यादि ।
+
+> **पाठान्तरम् (व्या, पु. 210, 1)**: **भ**--सर्वासु
+
+> **पाठान्तरम् (व्या, पु. 210, 2)**: **भ**--संप्रवक्ष्यामि कामतन्त्रप्रयोजनम्
+
+> **पाठान्तरम् (व्या, पु. 210, 3)**: **ड**-- यथायोगं प्रयोक्तृभिः **ड**--यथायोज्यं
+
+> **पाठान्तरम् (व्या, पु. 210, 4)**: **च** --खेदैश्च
+
+> **पाठान्तरम् (व्या, पु. 210, 5)**: **च** --हृदया **भ**-- हृत्ताप
+
+> **पाठान्तरम् (व्या, पु. 210, 6)**: **ड** --सखीनां संप्रलापैश्च
+
+> **पाठान्तरम् (व्या, पु. 210, 7)**: **भ** --निज
+
+> **पाठान्तरम् (व्या, पु. 210, 8)**: **य** --निर्भूषणा **न**--विभूषणा **च** निर्भूषणाङ्गी विमृजा
+
+> **पाठान्तरम् (व्या, पु. 210, 9)**: **भ**-- खण्डितां ....लब्धां ....तामपि । .....कान्तां च भावैरेतैः प्रदर्शयेत्
+
+> **पाठान्तरम् (व्या, पु. 210, 10)**: **डच** --भावैरेवं
+
+> **पाठान्तरम् (व्या, पु. 210, 11)**: **च**
 </details>
 </details>
 
@@ -8373,28 +8352,6 @@ G.S.
 
 संलापो दूत्या  
 संख्या सहोक्तिप्रत्युक्तिः ।
-
-> **पाठान्तरम् (व्या, पु. 210, 1)**: **भ**--सर्वासु
-
-> **पाठान्तरम् (व्या, पु. 210, 2)**: **भ**--संप्रवक्ष्यामि कामतन्त्रप्रयोजनम्
-
-> **पाठान्तरम् (व्या, पु. 210, 3)**: **ड**-- यथायोगं प्रयोक्तृभिः **ड**--यथायोज्यं
-
-> **पाठान्तरम् (व्या, पु. 210, 4)**: **च** --खेदैश्च
-
-> **पाठान्तरम् (व्या, पु. 210, 5)**: **च** --हृदया **भ**-- हृत्ताप
-
-> **पाठान्तरम् (व्या, पु. 210, 6)**: **ड** --सखीनां संप्रलापैश्च
-
-> **पाठान्तरम् (व्या, पु. 210, 7)**: **भ** --निज
-
-> **पाठान्तरम् (व्या, पु. 210, 8)**: **य** --निर्भूषणा **न**--विभूषणा **च** निर्भूषणाङ्गी विमृजा
-
-> **पाठान्तरम् (व्या, पु. 210, 9)**: **भ**-- खण्डितां ....लब्धां ....तामपि । .....कान्तां च भावैरेतैः प्रदर्शयेत्
-
-> **पाठान्तरम् (व्या, पु. 210, 10)**: **डच** --भावैरेवं
-
-> **पाठान्तरम् (व्या, पु. 210, 11)**: **च**
 </details>
 </details>
 
@@ -8430,10 +8387,46 @@ G.S.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - २३१ अलङ्कारेण कुलजा</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अलङ्कारेण कुल-जा वेश्या गन्धैस् तु शीतलैः ।  
-प्रेष्या तु वस्त्र-व्यजनैः कुर्वीत प्रतिबोधनम् ॥ २३१ ॥
+अलङ्कारेण कुल-जा वेश्या गन्धैस् तु शीतलैः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अलङ्कारेण कुलजा वेश्या गन्धैस्तु शीतलैः ।
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+(**अलङ्कारेणेति**) अलङ्कारशब्दो नूपुरादि(वि) शिष्टः [तत्] ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २३१ प्रेष्या तु</summary>
+
+प्रेष्या तु वस्त्र-व्यजनैः कुर्वीत प्रतिबोधनम् ॥ २३१ ॥*
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+प्रेष्या [^p211_m_11]तु वस्त्रव्यजनैः [^p211_m_12]कुर्वीत प्रतिबोधनम् ।। २३१ ।।*
+
+[^p211_m_11]: **ड** --अथ वस्तु
+
+[^p211_m_12]: **च**--N बोधयेच्छयितं प्रियम्
+</details>
+</details>
+
+<pb n="212"/>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कुलाङ्गनानामेवायं नोक्तः कामाश्रयो विधिः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -8445,39 +8438,19 @@ G.S.
 
 <details><summary>मूलम्</summary>
 
-अलङ्कारेण कुलजा वेश्या गन्धैस्तु शीतलैः ।  
-प्रेष्या [^p211_m_11]तु वस्त्रव्यजनैः [^p211_m_12]कुर्वीत प्रतिबोधनम् ।। २३१ ।।
+[^p212_m_1]कुलाङ्गनानामेवायं [^p212_m_2]नोक्तः कामाश्रयो विधिः ।
 
-[^p211_m_11]: **ड** --अथ वस्तु
+[^p212_m_1]: ड --मातृकायामधिकः पाठः-- निर्भर्त्सनपरं प्रायस्तथाश्वसनपेशलम् । निष्ठुरं मधुरं चैव सखीनामपि जल्पनम्
 
-[^p211_m_12]: **च**--N बोधयेच्छयितं प्रियम्
-</details>
+[^p212_m_2]: **च**--प्रोक्तः
 
-<details><summary>अभिनवगुप्तः</summary>
-
-(**अलङ्कारेणेति**) अलङ्कारशब्दो नूपुरादि(वि) शिष्टः [तत्] ।
+> **पाठान्तरम् (पु. 212, 6)**: **भ** --नानोपायैः समाधाय
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २३२ सर्वावस्थानुभाव्यम्</summary>
 
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
-</details>
-</details>
-
-<pb n="212"/>
-
-<details open><summary>विश्वास-प्रस्तुतिः - २३२ कुलाङ्गनानामेवायम्</summary>
-
-कुलाङ्गनानामेवायं नोक्तः कामाश्रयो विधिः ।  
-सर्वावस्थानुभाव्यं हि यस्माद् भवति नाटकम् ॥ २३२ ॥
+सर्वावस्थानुभाव्यं हि यस्माद् भवति नाटकम् ॥ २३२ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -8489,20 +8462,13 @@ G.S.
 
 <details><summary>मूलम्</summary>
 
-[^p212_m_1]कुलाङ्गनानामेवायं [^p212_m_2]नोक्तः कामाश्रयो विधिः ।  
-[^p212_m_3a]सर्वावस्थानु[^p212_m_3]भाव्यं हि[^p212_m_4] यस्माद्भवति नाटकम् ।। २३२ ।।
-
-[^p212_m_1]: ड --मातृकायामधिकः पाठः-- निर्भर्त्सनपरं प्रायस्तथाश्वसनपेशलम् । निष्ठुरं मधुरं चैव सखीनामपि जल्पनम्
-
-[^p212_m_2]: **च**--प्रोक्तः
+[^p212_m_3a]सर्वावस्थानु[^p212_m_3]भाव्यं हि[^p212_m_4] यस्माद्भवति नाटकम् ।। २३२ ।।*
 
 [^p212_m_3a]: N:. सर्वावस्थानुभावं हि
 
 [^p212_m_3]: **ड** -- स्थान
 
 [^p212_m_4]: **च** --तु
-
-> **पाठान्तरम् (पु. 212, 6)**: **भ** --नानोपायैः समाधाय
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -8513,19 +8479,6 @@ G.S.
 सर्वावस्था अनुभाव्या प्रत्यक्षायमाणत्वं नेया, यत्र  
 प्रकरणादौ वेश्यासंभोगोऽप्यस्तीत्युक्तं **दशरूपके** (अध्या--१८) यदि तर्हि सर्वतः प्रकारो नाटके प्रदर्श्यस्तदा  
 वासके यदा प्रकटप्रकार उक्तः ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
 </details>
 </details>
 
@@ -8862,7 +8815,6 @@ G.S.
 <details><summary>मूलम्</summary>
 
 अधमानां भवेदेष [^p214_m_12]सर्व एव विधिः सदा ।  
-  
 [^p215_m_1]कारणान्तर[^p215_m_2]मासाद्य तस्मादपि न कारयेत् ।। २४२ ।।
 
 [^p214_m_12]: **भ**--N विधिः प्रकृतिसंभवः
@@ -9010,10 +8962,9 @@ G.S.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - २४८ शङ्कां चिन्ताम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शङ्कां चिन्तां भयं चैव प्रकुर्यात्तोरणाश्रिता ।  
-6aअदृष्ट्वा रमणं नारी विषण्णा च क्षणं भवेत् ॥ २४८ ॥
+शङ्कां चिन्तां भयं चैव प्रकुर्यात्तोरणाश्रिता ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -9025,25 +8976,29 @@ G.S.
 
 <details><summary>मूलम्</summary>
 
-[^p216_m_6]शङ्कां चिन्तां भयं चैव प्रकुर्यात्तोरणाश्रिता ।  
-6aअदृष्ट्वा रमणं नारी विषण्णा च[^p216_m_7] क्षणं भवेत् ।। २४८ ।।
+[^p216_m_6]शङ्कां चिन्तां भयं चैव प्रकुर्यात्तोरणाश्रिता ।
 
 [^p216_m_6]: **च** --शुभाशङ्कां भयं चैव कुर्यात् तोरणसंस्थिता **भ**--सशङ्का चैव रूपं च कुर्यात् तोरणमाश्रिता 6a N: अदृष्ट्वा रमणं पूर्णविषण्णा तु क्षणाद्भवेत् ।
-
-[^p216_m_7]: **च** --तु
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २४८ 6aअदृष्ट्वा</summary>
 
-*
+6aअदृष्ट्वा रमणं नारी विषण्णा च क्षणं भवेत् ॥ २४८ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Manomohan Ghosh</summary>
+
+245\. She will think [as follows:] “Could the beloved one have been held up by serious duties, by the friends, or by the minister engaged in affairs of the state, or could He have been detained by some favourite woman?”
+</details>
+
 <details><summary>मूलम्</summary>
 
-*
+6aअदृष्ट्वा रमणं नारी विषण्णा च[^p216_m_7] क्षणं भवेत् ।। २४८ ।।*
+
+[^p216_m_7]: **च** --तु
 </details>
 </details>
 
@@ -9057,7 +9012,7 @@ G.S.
 
 <details><summary>Manomohan Ghosh</summary>
 
-245\. She will think [as follows:] “Could the beloved one have been held up by serious duties, by the friends, or by the minister engaged in affairs of the state, or could He have been detained by some favourite woman?”
+250\. She should represent an appearance connected with the various good or bad causes [mentioned above] by means of physical omens like quivering or throbbing [of a particular limb.]
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9082,11 +9037,6 @@ G.S.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-250\. She should represent an appearance connected with the various good or bad causes [mentioned above] by means of physical omens like quivering or throbbing [of a particular limb.]
-</details>
 
 <details><summary>मूलम्</summary>
 
@@ -9473,18 +9423,16 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - २६४ स्त्रीपुंसयोः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्त्री-पुंसयोः क्रोध-कृते पृथङ्मिश्रे तथापि वा ।  
-अनाभाष्यो ऽपि संभाष्यः प्रिय एभिस्तु कारणैः ॥ २६४ ॥
+स्त्री-पुंसयोः क्रोध-कृते पृथङ्मिश्रे तथापि वा ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-[^p219_m_3]स्त्रीपुंसयोः क्रोधकृते पृथङ्मिश्रे तथापि वा ।  
-अनाभाष्योऽपि संभाष्यः प्रिय एभिस्तु कारणैः ।। २६४ ।।
+[^p219_m_3]स्त्रीपुंसयोः क्रोधकृते पृथङ्मिश्रे तथापि वा ।
 
 [^p219_m_3]: **भ**--हास्योपस्थानसंप्राप्तौ **दोषप्र**क्षेणनिह्णवे (**च**--N दोषोप)
 </details>
@@ -9496,9 +9444,9 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २६४ अनाभाष्यो ऽपि</summary>
 
-*
+अनाभाष्यो ऽपि संभाष्यः प्रिय एभिस्तु कारणैः ॥ २६४ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -9510,7 +9458,7 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 
 <details><summary>मूलम्</summary>
 
-*
+अनाभाष्योऽपि संभाष्यः प्रिय एभिस्तु कारणैः ।। २६४ ।।*
 </details>
 </details>
 
@@ -9597,27 +9545,18 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - २६८ निद्राभ्यसूयितावेक्षणेन</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निद्राभ्यसूयितावेक्षणेन रोष-प्रकम्पमानाङ्ग्या ।  
-साध्व् इति सुष्ठि्वति वचनैः शोभत इत्य्-एवम् अभिनेयम् ॥ २६८ ॥
+निद्राभ्यसूयितावेक्षणेन रोष-प्रकम्पमानाङ्ग्या ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Manomohan Ghosh</summary>
-
-268\. Representation of Disgust should be made by repulsing the female Messenger, the latter’s solicitation of reply [made by the beloved one] and also by angry laughter weeping and shaking of the head.
-</details>
-
 <details><summary>मूलम्</summary>
 
-[^p220_m_3]निद्राभ्यसूयितावेक्षणेन रोषप्रकम्पमानाङ्ग्या ।  
-साध्विति सुष्ठि्वति [^p220_m_4]वचनैः शोभत इत्येवमभिनेयम् ।। २६८ ।।
+[^p220_m_3]निद्राभ्यसूयितावेक्षणेन रोषप्रकम्पमानाङ्ग्या ।
 
 [^p220_m_3]: **च** N --तीव्रासूयितवचनाद्रोषाद्बहुशः प्रकम्पमानोष्ठी **भ**--निद्राघूर्णितनयने रोषस्फुरितोष्ठकम्पितापाङ्ग्या **ड**--निद्रासूयितवदना रोषाद्बहुशः प्रवेपमानाङ्गी
-
-[^p220_m_4]: **च** -- N वाक्यैः शोभनमित्यभिनयं युज्यात् **भ**--वाक्यैः शोभन इत्येवं 4a. N --बहुशो
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -9626,16 +9565,18 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २६८ साध्व् इति</summary>
 
-*
+साध्व् इति सुष्ठि्वति वचनैः शोभत इत्य्-एवम् अभिनेयम् ॥ २६८ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-*
+साध्विति सुष्ठि्वति [^p220_m_4]वचनैः शोभत इत्येवमभिनेयम् ।। २६८ ।।*
+
+[^p220_m_4]: **च** -- N वाक्यैः शोभनमित्यभिनयं युज्यात् **भ**--वाक्यैः शोभन इत्येवं 4a. N --बहुशो
 </details>
 </details>
 
@@ -9649,7 +9590,7 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 
 <details><summary>Manomohan Ghosh</summary>
 
-269\. Anger arises [in a woman] when the beloved one comes to her from the place of a rival woman, and carries the signs of his Union with her and boasts about his good luck in this matter.
+268\. Representation of Disgust should be made by repulsing the female Messenger, the latter’s solicitation of reply [made by the beloved one] and also by angry laughter weeping and shaking of the head.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9673,42 +9614,40 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - २७० कृत्वोर् असि</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कृत्वोर् असि वामकरं दक्षिण-हस्तं तथा विधुन्वन्त्या ।  
-चरणविनिष्टम्भेन च कार्यो ऽभिनयो व्यलीके तु ॥ २७० ॥
+कृत्वोर् असि वामकरं दक्षिण-हस्तं तथा विधुन्वन्त्या ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Manomohan Ghosh</summary>
 
-270\. Anger should be represented by turning round the Valayas [bangles) and throwing up the Rasanā in a loose manner and by apprehensive and tearful eyes.
+269\. Anger arises [in a woman] when the beloved one comes to her from the place of a rival woman, and carries the signs of his Union with her and boasts about his good luck in this matter.
 </details>
 
 <details><summary>मूलम्</summary>
 
-कृत्वोरसि वामकरं दक्षिणहस्तं [^p220_m_8]तथा विधुन्वन्त्या ।  
-चरणविनिष्टम्भेन[^p220_m_9] च कार्योऽभिनयो व्यलीके तु[^p220_m_10] ।। २७० ।।
+कृत्वोरसि वामकरं दक्षिणहस्तं [^p220_m_8]तथा विधुन्वन्त्या ।
 
 [^p220_m_8]: **चरुषा**--विधुन्वाना
-
-[^p220_m_9]: **च** N विनिक्षेपेण च तस्मिन् कुर्वति साभिनयम् (N : व्यलीके तु)
-
-[^p220_m_10]: **भ**-- व्यलीककृतः
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २७० चरणविनिष्टम्भेन</summary>
 
-*
+चरणविनिष्टम्भेन च कार्यो ऽभिनयो व्यलीके तु ॥ २७० ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-*
+चरणविनिष्टम्भेन[^p220_m_9] च कार्योऽभिनयो व्यलीके तु[^p220_m_10] ।। २७० ।।*
+
+[^p220_m_9]: **च** N विनिक्षेपेण च तस्मिन् कुर्वति साभिनयम् (N : व्यलीके तु)
+
+[^p220_m_10]: **भ**-- व्यलीककृतः
 </details>
 </details>
 
@@ -9722,7 +9661,7 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 
 <details><summary>Manomohan Ghosh</summary>
 
-271\. On seeing the beloved one standing much ashamed and afraid due to his guilt, [the Heroine] should harass him with rebuke made up of words spoken in jealous [indignation].
+270\. Anger should be represented by turning round the Valayas [bangles) and throwing up the Rasanā in a loose manner and by apprehensive and tearful eyes.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9741,38 +9680,36 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - २७२ दूतीलेखप्रतिवचनभेदनैः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दूती-लेख-प्रतिवचन-भेदनैः क्रोध-हसितरुदितैश् च ।  
-विप्रिय-करणे ऽभिनयः सशिरः कम्पैश् च कर्तव्यः ॥ २७२ ॥
+दूती-लेख-प्रतिवचन-भेदनैः क्रोध-हसित-रुदितैश् च ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Manomohan Ghosh</summary>
 
-272\. But no very cruel words should be uttered, and no very angry words should also be applied. [The Heroine] should speak tearfully things referring to her ownself (*i.e*. her ill luck).
+271\. On seeing the beloved one standing much ashamed and afraid due to his guilt, [the Heroine] should harass him with rebuke made up of words spoken in jealous [indignation].
 </details>
 
 <details><summary>मूलम्</summary>
 
-दूतीलेखप्रतिवचनभेदनैः क्रोधहसितरुदितैश्च ।  
-विप्रियकरणेऽभिनयः सशिरः कम्पैश्च कर्तव्यः[^p220_m_12] ।। २७२ ।।
-
-[^p220_m_12]: **च** N-- कम्पः प्रयोक्तव्यः
+दूतीलेखप्रतिवचनभेदनैः क्रोधहसितरुदितैश्च ।
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २७२ विप्रियकरणे</summary>
 
-*
+विप्रिय-करणे ऽभिनयः सशिरः कम्पैश् च कर्तव्यः ॥ २७२ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-*
+विप्रियकरणेऽभिनयः सशिरः कम्पैश्च कर्तव्यः[^p220_m_12] ।। २७२ ।।*
+
+[^p220_m_12]: **च** N-- कम्पः प्रयोक्तव्यः
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -9793,7 +9730,7 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 
 <details><summary>Manomohan Ghosh</summary>
 
-273-275. This attitude should be represented by placing on the breast a hand the middle finger of which is touch the edge of the lip, and by looking with eyes upturned, and looking continuously or assuming a Karaṇa in which a hand is placed on the hip with the fingers separated or by moving them on the head and letting them fall together or by a look of Dissimulation or by beautiful gestures finger of indicating threat.
+272\. But no very cruel words should be uttered, and no very angry words should also be applied. [The Heroine] should speak tearfully things referring to her ownself (*i.e*. her ill luck).
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9803,9 +9740,7 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 
 [^p221_m_1]: **ड**--विकत्थनैः
 
-[^p221_m_2]: **च** --N च (N has तु) मन्युस्तत्र भवेत् स्त्रियाः 3a N. वलयविवर्तनेन च
-
-    ...:
+[^p221_m_2]: **च** --N च (N has तु) मन्युस्तत्र भवेत् स्त्रियाः 3a N. वलयविवर्तनेन च …
 </details>
 </details>
 
@@ -9816,6 +9751,11 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+273-275. This attitude should be represented by placing on the breast a hand the middle finger of which is touch the edge of the lip, and by looking with eyes upturned, and looking continuously or assuming a Karaṇa in which a hand is placed on the hip with the fingers separated or by moving them on the head and letting them fall together or by a look of Dissimulation or by beautiful gestures finger of indicating threat.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -9986,10 +9926,24 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - २८० शोभसे साधु</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शोभसे साधु दृष्टो ऽसि गच्छ त्वं किं विलम्बसे ।  
-मा मां स्प्राक्षीः प्रिया यत्र तत्र या ते हृदि स्थिता ॥ २८० ॥
+शोभसे साधु दृष्टो ऽसि गच्छ त्वं किं विलम्बसे ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+शोभसे साधु दृष्टोऽसि गच्छ त्वं किं[^p222_m_11] विलम्बसे ।
+
+[^p222_m_11]: **च**--कस्मात्
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २८० मा माम्</summary>
+
+मा मां स्प्राक्षीः प्रिया यत्र तत्र या ते हृदि स्थिता ॥ २८० ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -10001,27 +9955,11 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 
 <details><summary>मूलम्</summary>
 
-शोभसे साधु दृष्टोऽसि गच्छ त्वं किं[^p222_m_11] विलम्बसे ।  
-मा[^p222_m_12] मां स्प्राक्षीः प्रिया यत्र[^p222_m_13]तत्र या ते हृदि स्थिता ।। २८० ।।
-
-[^p222_m_11]: **च**--कस्मात्
+मा[^p222_m_12] मां स्प्राक्षीः प्रिया यत्र[^p222_m_13]तत्र या ते हृदि स्थिता ।। २८० ।।*
 
 [^p222_m_12]: **च**--सां **भ**--मा मा तिष्ठ
 
 [^p222_m_13]: **भ**--तव या **हृदयोत्थिता** (**च**---दि संस्थिता)
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
 </details>
 </details>
 
@@ -10350,7 +10288,7 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 <details open><summary>विश्वास-प्रस्तुतिः - २९३ यदा</summary>
 
 यदा चाकाश-पुरुष-पर-स्थवचनाश्रयम् ।  
-भवेत्काव्यं तदा ह्येष कर्तव्यो ऽभिनयः स्त्रिया ॥ २९३ ॥
+भवेत्काव्यं तदा ह्येष कर्तव्यो ऽभिनयः स्त्रिया ॥ २९३ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -10358,7 +10296,7 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 <details><summary>मूलम्</summary>
 
 यदा चाकाशपुरुष[^p224_m_10]परस्थवचनाश्रयम् ।  
-भवेत्काव्यं[^p224_m_11] तदा ह्येष [^p224_m_12]कर्तव्योऽभिनयः स्त्रिया ।। २९३ ।।
+भवेत्काव्यं[^p224_m_11] तदा ह्येष [^p224_m_12]कर्तव्योऽभिनयः स्त्रिया ।। २९३ ।।*
 
 [^p224_m_10]: **भ**--आकारमात्रेण **ड**-- पुरुषं
 
@@ -10374,19 +10312,6 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 
 एवं परस्थं वा यदा व्याख्यायते न च प्रत्यक्षत्वेनैतदुपयुज्यत इति दर्शयति **यदन्तः--  
 पुरसंबन्ध**मिति ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
 </details>
 </details>
 
@@ -10636,10 +10561,24 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ३०३ नन्दनश् चेत्य्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नन्दनश् चेत्य् अभिप्रीते वचनानि भवन्ति हि ।  
-दुःशीलो ऽथ दुराचारः शठो वामो विकत्थनः ॥ ३०३ ॥
+नन्दनश् चेत्य् अभिप्रीते वचनानि भवन्ति हि ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नन्दनश्चेत्यभिप्रीते[^p226_m_2] वचनानि भवन्ति हि ।
+
+[^p226_m_2]: **म** --अतिप्रीतो **भ** अभिहितो **ड** -- अभिप्रेतो **च** --अभिजने
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ३०३ दुःशीलो ऽथ</summary>
+
+दुःशीलो ऽथ दुराचारः शठो वामो विकत्थनः ॥ ३०३ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -10653,27 +10592,11 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 
 <details><summary>मूलम्</summary>
 
-नन्दनश्चेत्यभिप्रीते[^p226_m_2] वचनानि भवन्ति हि ।  
-दुःशीलोऽथ[^p226_m_3] दुराचारः शठो वामो विकत्थनः[^p226_m_4] ।। ३०३ ।।
-
-[^p226_m_2]: **म** --अतिप्रीतो **भ** अभिहितो **ड** -- अभिप्रेतो **च** --अभिजने
+दुःशीलोऽथ[^p226_m_3] दुराचारः शठो वामो विकत्थनः[^p226_m_4] ।। ३०३ ।।*
 
 [^p226_m_3]: **भ**-- स्यात्
 
 [^p226_m_4]: **भ**--विरूपकः
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
 </details>
 </details>
 
@@ -10841,6 +10764,34 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 <details><summary>अभिनवगुप्तः</summary>
 
 **नारीप्सितै**रिति न तु स्वोचितैरिति यावत् ।
+
+> **पाठान्तरम् (व्या, पु. 228, 1)**: **च** --तं तमेव **भ**--तमेव कुरुतेऽसकृत्
+
+> **पाठान्तरम् (व्या, पु. 228, 2)**: **भ** --भवेदभिनिवेशी **च** --विपरीतनिषेवी
+
+> **पाठान्तरम् (व्या, पु. 228, 3)**: **य** -- सरसो व्रण
+
+> **पाठान्तरम् (व्या, पु. 228, 4)**: **च**-- अभि
+
+> **पाठान्तरम् (व्या, पु. 228, 5)**: **भ**-- स विरूप
+
+> **पाठान्तरम् (व्या, पु. 228, 6)**: **भ** --विभाष्यते
+
+> **पाठान्तरम् (व्या, पु. 228, 7)**: **च** --सापराधस्तु
+
+> **पाठान्तरम् (व्या, पु. 228, 8)**: **च** --रभसात् **भ**--रहसा
+
+> **पाठान्तरम् (व्या, पु. 228, 9)**: **भ**--वृत्तिः
+
+> **पाठान्तरम् (व्या, पु. 228, 10)**: **भ** --स धृष्ट संज्ञित सज्ञितः
+
+> **पाठान्तरम् (व्या, पु. 228, 11)**: **भ** --वाच्यावाच्येष्वविन्यासाः प्रियाप्रियविभाषिताः । तां तामवस्थामासाद्य विपरीता भवन्ति हि
+
+> **पाठान्तरम् (व्या, पु. 228, 12)**: **ड** नानावस्थां समासाद्य विपरीतां समाचरेत्
+
+> **पाठान्तरम् (व्या, पु. 228, 13)**: **च** --मारविधिः **ड**--मारो विधिः **भ**--मारो भवेद्विधिः
+
+> **पाठान्तरम् (व्या, पु. 228, 14)**: **च** --शृङ्गारे ड--
 </details>
 </details>
 
@@ -10900,34 +10851,6 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 (रतिप्रीतीति) रतौ सत्यां  
   
 या प्रीतिः परितोषः, रतौ क्रोधोऽपि हि भवति परितोषश्च सुतादावुभयमप्युपात्तम् ।
-
-> **पाठान्तरम् (व्या, पु. 228, 1)**: **च** --तं तमेव **भ**--तमेव कुरुतेऽसकृत्
-
-> **पाठान्तरम् (व्या, पु. 228, 2)**: **भ** --भवेदभिनिवेशी **च** --विपरीतनिषेवी
-
-> **पाठान्तरम् (व्या, पु. 228, 3)**: **य** -- सरसो व्रण
-
-> **पाठान्तरम् (व्या, पु. 228, 4)**: **च**-- अभि
-
-> **पाठान्तरम् (व्या, पु. 228, 5)**: **भ**-- स विरूप
-
-> **पाठान्तरम् (व्या, पु. 228, 6)**: **भ** --विभाष्यते
-
-> **पाठान्तरम् (व्या, पु. 228, 7)**: **च** --सापराधस्तु
-
-> **पाठान्तरम् (व्या, पु. 228, 8)**: **च** --रभसात् **भ**--रहसा
-
-> **पाठान्तरम् (व्या, पु. 228, 9)**: **भ**--वृत्तिः
-
-> **पाठान्तरम् (व्या, पु. 228, 10)**: **भ** --स धृष्ट संज्ञित सज्ञितः
-
-> **पाठान्तरम् (व्या, पु. 228, 11)**: **भ** --वाच्यावाच्येष्वविन्यासाः प्रियाप्रियविभाषिताः । तां तामवस्थामासाद्य विपरीता भवन्ति हि
-
-> **पाठान्तरम् (व्या, पु. 228, 12)**: **ड** नानावस्थां समासाद्य विपरीतां समाचरेत्
-
-> **पाठान्तरम् (व्या, पु. 228, 13)**: **च** --मारविधिः **ड**--मारो विधिः **भ**--मारो भवेद्विधिः
-
-> **पाठान्तरम् (व्या, पु. 228, 14)**: **च** --शृङ्गारे ड--
 </details>
 </details>
 
@@ -11029,7 +10952,6 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 <details><summary>मूलम्</summary>
 
 [^p227_m_15]योषितः किञ्चिदप्यर्थं स शठः परिभाष्यते ।  
-  
 वार्यते यत्र यत्रार्थे 1तत्तदेव करोति यः ।। ३१५ ।।
 
 [^p227_m_15]: **च** --योषितां
@@ -11254,42 +11176,35 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ३२५ नित्यम् एव</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नित्यम् एव सुखः कालो देवानां ललिताश्रयः ।  
-न चेर्ष्या नैव च क्रोधो नासूया न प्रसादनम् ॥ ३२५ ॥
+नित्यम् एव सुखः कालो देवानां ललिताश्रयः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Manomohan Ghosh</summary>
+<details><summary>मूलम्</summary>
 
-325\. The Hero is to be maddened by a display of dresses, ornaments, garlands and letters and such other means.
+नित्यमेव सुखः कालो [^p229_m_5]देवानां ललिताश्रयः ।
+
+[^p229_m_5]: **च** -- देवीनां
 </details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ३२५ न चेर्ष्या</summary>
+
+न चेर्ष्या नैव च क्रोधो नासूया न प्रसादनम् ॥ ३२५ ॥*
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-नित्यमेव सुखः कालो [^p229_m_5]देवानां ललिताश्रयः ।  
-[^p229_m_6]न चेर्ष्या नैव च क्रोधो नासूया न प्रसादनम्[^p229_m_7] ।। ३२५ ।।
-
-[^p229_m_5]: **च** -- देवीनां
+[^p229_m_6]न चेर्ष्या नैव च क्रोधो नासूया न प्रसादनम्[^p229_m_7] ।। ३२५ ।।*
 
 [^p229_m_6]: **च** --ईर्ष्या न स्यान्न
 
 [^p229_m_7]: **च** --प्रसाधनम्
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
 </details>
 </details>
 
@@ -11303,7 +11218,7 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 
 <details><summary>Manomohan Ghosh</summary>
 
-326\. Love growing out infatuation will be pleasing, and that [love] which is natural will not cause such abundant feelings.
+325\. The Hero is to be maddened by a display of dresses, ornaments, garlands and letters and such other means.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -11329,6 +11244,11 @@ The causes of this (*i.e*. jealousy) are fourfold: Depression (*vaimanasya*), Mi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+326\. Love growing out infatuation will be pleasing, and that [love] which is natural will not cause such abundant feelings.
+</details>
 
 <details><summary>मूलम्</summary>
 

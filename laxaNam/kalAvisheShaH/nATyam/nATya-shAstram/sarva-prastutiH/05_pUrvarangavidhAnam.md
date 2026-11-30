@@ -2210,6 +2210,10 @@ And the Application of songs (*gītavidbi*)[^mg05_40_40] is for singing the glor
 **अथ** शब्दोऽप्यर्थे ।
 
 प्रयोज्यं कुशलैरथेति (वा) पाठः ।
+
+> **पाठान्तरम् (व्या, पु. 216, 1)**: म. भ. कृष्टहेतोस्तु गीयते ।
+
+> **पाठान्तरम् (व्या, पु. 216, 2)**: म.भ. ह्यपकृष्टास्तु पाततः ।
 </details>
 </details>
 
@@ -2253,10 +2257,6 @@ And the Application of songs (*gītavidbi*)[^mg05_40_40] is for singing the glor
 
 एवमविनाशकारणं संज्ञानियोजननिमित्तं च तैनैव  
 क्रमेणाभिधाय प्रतिजानीते-- **निर्गीत**मित्यादिना ।
-
-> **पाठान्तरम् (व्या, पु. 216, 1)**: म. भ. कृष्टहेतोस्तु गीयते ।
-
-> **पाठान्तरम् (व्या, पु. 216, 2)**: म.भ. ह्यपकृष्टास्तु पाततः ।
 </details>
 </details>
 
@@ -4076,8 +4076,6 @@ And the Application of songs (*gītavidbi*)[^mg05_40_40] is for singing the glor
 [^p233_m_1]: क्ष.ड.म.तु । अ. णे चैव ।
 
 [^p233_m_2]: न. विक्षेपम् ।
-
-> **पाठान्तरम् (पु. 233, 10N)**: अ. ब्रह्माणं पद्मसम्भवम् ।
 </details>
 </details>
 
@@ -4131,7 +4129,7 @@ And the Application of songs (*gītavidbi*)[^mg05_40_40] is for singing the glor
 
 [^p233_m_8]: ब.त. स्त्रीपदमुच्यते ।
 
-[^p233_m_9]: क्ष.म. दक्षिणन्तु पदं ज्ञेयं नाभ्युत्क्षि । N.अ. पुनश्च दक्षिणः पादो ।
+[^p233_m_9]: क्ष.म. दक्षिणन्तु पदं ज्ञेयं नाभ्युत्क्षि । N.अ. पुनश्च दक्षिणः पादो । 10N. अ. ब्रह्माणं पद्मसम्भवम् ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -4503,6 +4501,17 @@ And the Application of songs (*gītavidbi*)[^mg05_40_40] is for singing the glor
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Manomohan Ghosh</summary>
+
+107-108. Then the Director will recite in a medium tone the Benediction which should consist of eight or twelve feet.[^mg05_87_87]
+
+[^mg05_87_87]: For different interpretations of pada see Lévi, pp. 132-133, II. 25-26. Rāghavabhatta’s quotation from Ag. in his Śākuntalatīkā (p. 6) does not occur in the published Abhinavabhāratī.
+
+> namo’stu sarvadevebhyo dvijātibhyaḥ śubhaṃ tathā \|
+> jitaṃ somena vai rājñā ārogyaṃ gobhya eva ca \|\| >
+> *Tr*. Salutation to all the gods. Blessed be the twice-born class. Let > the king and the cows attain good health by his Soma-sacrifice.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^p235_m_4]राष्ट्रं प्रवर्धतां चैव [^p235_m_5]रङ्गस्याशा [^p235_m_6]समृद्ध्यतु ।  
@@ -4542,13 +4551,9 @@ And the Application of songs (*gītavidbi*)[^mg05_40_40] is for singing the glor
 
 <details><summary>Manomohan Ghosh</summary>
 
-107-108. Then the Director will recite in a medium tone the Benediction which should consist of eight or twelve feet.[^mg05_87_87]
+108-109.[^mg05_88_88] (These are the specimens of Benediction):
 
-[^mg05_87_87]: For different interpretations of pada see Lévi, pp. 132-133, II. 25-26. Rāghavabhatta’s quotation from Ag. in his Śākuntalatīkā (p. 6) does not occur in the published Abhinavabhāratī.
-
-> namo’stu sarvadevebhyo dvijātibhyaḥ śubhaṃ tathā \|
-> jitaṃ somena vai rājñā ārogyaṃ gobhya eva ca \|\| >
-> *Tr*. Salutation to all the gods. Blessed be the twice-born class. Let > the king and the cows attain good health by his Soma-sacrifice.
+[^mg05_88_88]: See Lévi, p. 133.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4580,9 +4585,11 @@ And the Application of songs (*gītavidbi*)[^mg05_40_40] is for singing the glor
 
 <details><summary>Manomohan Ghosh</summary>
 
-108-109.[^mg05_88_88] (These are the specimens of Benediction):
+109-110.
 
-[^mg05_88_88]: See Lévi, p. 133.
+> brahmottaraṃ tathaivāstu hatā brahmadviṣas tathā \|  
+> praśāstvimāṃ mahārājaḥ pṛthivīṃ ca sasāgarām \|\| >
+> *Tr*. Let there be an advancement of the cause of the Brahmins, and > let their enemies be killed, and let the great king rule this earth > together with all the seas.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4610,11 +4617,13 @@ And the Application of songs (*gītavidbi*)[^mg05_40_40] is for singing the glor
 
 <details><summary>Manomohan Ghosh</summary>
 
-109-110.
+110-111.
 
-> brahmottaraṃ tathaivāstu hatā brahmadviṣas tathā \|  
-> praśāstvimāṃ mahārājaḥ pṛthivīṃ ca sasāgarām \|\| >
-> *Tr*. Let there be an advancement of the cause of the Brahmins, and > let their enemies be killed, and let the great king rule this earth > together with all the seas.
+> rāṣṭraṃ pravardhatām caiva raṅgaś cāyam samṛdhyatām \|  
+> prekṣākartur mahān dharmo bhavatu brahmabhāvitaḥ \|\| >
+> *Tr*. Let this state prosper, and this theatre[^mg05_89_89] flourish and let > the producer of the theatrical show attain virtues inspired by the > Vedic knowledge.
+
+[^mg05_89_89]: According to Ag. this means the actors and their associates.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4642,39 +4651,6 @@ And the Application of songs (*gītavidbi*)[^mg05_40_40] is for singing the glor
 [^p236_a_1]: म.भ. नद्वयमुदाहर ।
 
 शुष्कावकृष्टामात्राः ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - १११ नवगुर्वक्षराण्यादौ</summary>
-
-नवगुर्वक्षराण्यादौ षड्लघूनि गुरु-त्रयम् ।  
-शुष्कावकृष्टा तु भवेत्कला ह्यष्टौ प्रमाणतः ॥ १११ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-110-111.
-
-> rāṣṭraṃ pravardhatām caiva raṅgaś cāyam samṛdhyatām \|  
-> prekṣākartur mahān dharmo bhavatu brahmabhāvitaḥ \|\| >
-> *Tr*. Let this state prosper, and this theatre[^mg05_89_89] flourish and let > the producer of the theatrical show attain virtues inspired by the > Vedic knowledge.
-
-[^mg05_89_89]: According to Ag. this means the actors and their associates.
-</details>
-
-<details><summary>मूलम्</summary>
-
-नव[^p236_m_4]गुर्वक्षराण्यादौ षड्लघूनि गुरुत्रयम् ।  
-[^p236_m_5]शुष्कावकृष्टा तु भवेत्कला ह्यष्टौ प्रमाणतः ।। १११ ।।
-
-[^p236_m_4]: त.न. च गुर्व । अ. क्षराणीह ।
-
-[^p236_m_5]: N. ड.अ.म. कलाश्चष्टौ प्रमाणेन पादे ह्यष्टादशाक्षरे ।
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
 
 **नव  
 गुर्वक्षराणीति**[^p236_a_2] ।
@@ -4683,9 +4659,10 @@ And the Application of songs (*gītavidbi*)[^mg05_40_40] is for singing the glor
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १११ नवगुर्वक्षराण्यादौ</summary>
 
-यथा---
+नवगुर्वक्षराण्यादौ षड्लघूनि गुरु-त्रयम् ।  
+शुष्कावकृष्टा तु भवेत्कला ह्यष्टौ प्रमाणतः ॥ १११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -4701,12 +4678,18 @@ And the Application of songs (*gītavidbi*)[^mg05_40_40] is for singing the glor
 
 <details><summary>मूलम्</summary>
 
-यथा---
+नव[^p236_m_4]गुर्वक्षराण्यादौ षड्लघूनि गुरुत्रयम् ।  
+[^p236_m_5]शुष्कावकृष्टा तु भवेत्कला ह्यष्टौ प्रमाणतः ।। १११ ।।
+
+[^p236_m_4]: त.न. च गुर्व । अ. क्षराणीह ।
+
+[^p236_m_5]: N. ड.अ.म. कलाश्चष्टौ प्रमाणेन पादे ह्यष्टादशाक्षरे ।
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ११२ दिग्ले दिग्ले</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११२ यथा दिग्ले</summary>
 
+यथा---  
 दिग्ले दिग्ले दिग्ले दिग्ले जम्बुकपलितकते तेचाम् ।  
 कृत्वा शुष्कावकृष्टां तु यथावद् द्विजसत्तमाः ॥ ११२ ॥
 </details>
@@ -4720,6 +4703,9 @@ And the Application of songs (*gītavidbi*)[^mg05_40_40] is for singing the glor
 
 <details><summary>मूलम्</summary>
 
+यथा---  
+  
+  
 [^p236_m_6]दिग्ले दिग्ले [^p236_m_7]दिग्ले दिग्ले जम्बुकपलितकते [^p236_m_8]तेचाम् ।  
 कृत्वा [^p236_m_9]शुष्कावकृष्टां तु यथावद्द्विजसत्तमाः ।। ११२ ।।
 
@@ -5248,22 +5234,10 @@ And the Application of songs (*gītavidbi*)[^mg05_40_40] is for singing the glor
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-(यथा-)
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-(यथा-)
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - १२७ पादतलाहतिपातितशैलम्</summary>
 
-पाद-तलाहतिपातित-शैलं  
+(यथा-)  
+पाद-तलाहति-पातित-शैलं  
 क्षोभित-भूत-समग्र-समुद्रम् ।  
 ताण्डवनृत्तम् इदं प्रलयान्ते  
 पातु जगत्-सुखदायि हरस्य ॥ १२७ ॥
@@ -5273,6 +5247,8 @@ And the Application of songs (*gītavidbi*)[^mg05_40_40] is for singing the glor
 
 <details><summary>मूलम्</summary>
 
+(यथा-)  
+  
 [^p239_m_11]पादतलाहतिपातितशैलं  
 क्षोभितभूतसमग्रसमुद्रम् ।  
 ताण्डवनृत्तमिदं [^p239_m_12]प्रलयान्ते  
@@ -7263,19 +7239,7 @@ And the Application of songs (*gītavidbi*)[^mg05_40_40] is for singing the glor
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
+यथा--  
 चन्द्रार्ध-भूषण-जटं वरं वृषभकेतुं  
 कैलास-पर्वत-निवासिनं सुर-वरिष्ठम् ।
 </details>
@@ -7284,6 +7248,8 @@ And the Application of songs (*gītavidbi*)[^mg05_40_40] is for singing the glor
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
 चन्द्रार्धभूषणजटं [^p251_m_3]वरं [^p251_m_4]वृषभकेतुं  
 कैलासपर्वतनिवासिनं[^p251_m_5] सुरवरिष्ठम्[^p251_m_6] ।
 
@@ -7386,19 +7352,7 @@ And the Application of songs (*gītavidbi*)[^mg05_40_40] is for singing the glor
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथा
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
+यथा  
 वरदं सगणं त्रिपुरान्तकं वृषभकेतुम् ।  
 गज-चर्म-पटं विषमेक्षणं भुवन-नाथम् ।
 </details>
@@ -7407,6 +7361,9 @@ And the Application of songs (*gītavidbi*)[^mg05_40_40] is for singing the glor
 
 <details><summary>मूलम्</summary>
 
+यथा  
+  
+  
 वरदं सगणं [^p252_m_1]त्रिपुरान्तकं [^p252_m_2]वृषभकेतुम् ।  
 गजचर्मपटं विषमेक्षणं [^p252_m_3]भुवननाथम् ।
 
@@ -7494,19 +7451,7 @@ And the Application of songs (*gītavidbi*)[^mg05_40_40] is for singing the glor
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथा
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-यथा
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
+यथा  
 प्रवरं वरदं प्रणमत सततम् ।  
 गज-चर्म-पटं मुनि-जन-सहितम् ।  
 उमया सहितं भुजगवलयिनम् ।  
@@ -7517,6 +7462,8 @@ And the Application of songs (*gītavidbi*)[^mg05_40_40] is for singing the glor
 
 <details><summary>मूलम्</summary>
 
+यथा  
+  
 [^p252_m_11]प्रवरं वरदं [^p252_m_12]प्रणमत सततम् ।  
 गजचर्मपटं [^p252_m_13]मुनिजनसहितम् ।  
 उमया सहितं भुजगवलयिनम्[^p252_m_14] ।  
@@ -7576,6 +7523,11 @@ And the Application of songs (*gītavidbi*)[^mg05_40_40] is for singing the glor
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Manomohan Ghosh</summary>
+
+175\. If any producer of a play will perform the Preliminaries according to the rules laid down, nothing inauspicious will happen to him, and [after his death] he will reach the heavenly region.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^p253_m_1]दिग्ले त्रिभिर्गुणैर्युक्ताः पातास्तस्य भवन्ति हि ।  
@@ -7595,7 +7547,7 @@ And the Application of songs (*gītavidbi*)[^mg05_40_40] is for singing the glor
 
 <details><summary>Manomohan Ghosh</summary>
 
-175\. If any producer of a play will perform the Preliminaries according to the rules laid down, nothing inauspicious will happen to him, and [after his death] he will reach the heavenly region.
+176\. [On the contrary] whoever produces a play in an wilful violation of the rules [in this matter] will sustain a great loss, and will [after his death] be reborn as a creature of lower order.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7609,24 +7561,7 @@ And the Application of songs (*gītavidbi*)[^mg05_40_40] is for singing the glor
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-176\. [On the contrary] whoever produces a play in an wilful violation of the rules [in this matter] will sustain a great loss, and will [after his death] be reborn as a creature of lower order.
-</details>
-
-<details><summary>मूलम्</summary>
-
-यथा--
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
+यथा--  
 त्रिपुरान्तकरं बहुलीलमुमया सहितं बहु-रूपम् ।  
 भुजगाभरणं त्रिपुरान्तकं प्रणमामि सदा परमीशम् ॥
 </details>
@@ -7640,6 +7575,8 @@ And the Application of songs (*gītavidbi*)[^mg05_40_40] is for singing the glor
 
 <details><summary>मूलम्</summary>
 
+यथा--  
+  
 त्रिपुरान्तकरं बहुलीलमुमया[^p253_m_3] सहितं बहुरूपम् ।  
 भुजगाभरणं त्रिपुरान्तकं प्रणमामि सदा परमीशम् ।।
 

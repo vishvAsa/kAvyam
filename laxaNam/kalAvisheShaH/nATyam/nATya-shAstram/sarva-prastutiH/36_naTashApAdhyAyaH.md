@@ -445,14 +445,19 @@ title = "३६ नटशापाध्यायः"
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भरत उवाच ।
+भरत उवाच ।  
+[तेषां तु वचनं श्रुत्वा मुनीनां भरतो मुनिः ।  
+प्रत्युवाच पुनर्-वाक्यं गुह्यार्थाभिनयं प्रति ॥]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-[^p508_m_9]भरत उवाच ।
+[^p508_m_9]भरत उवाच ।  
+  
+[तेषां तु वचनं श्रुत्वा मुनीनां भरतो मुनिः ।  
+प्रत्युवाच पुनर्वाक्यं गुह्यार्थाभिनयं प्रति ॥]
 
 [^p508_m_9]: **च**. तेषां तु वचनं (श्रुत्वा)मुनीनां भरतो मुनिः ।। प्रत्युवाच पुनर्वाक्यं गुह्यार्था (भि)नयं प्रति ।।
 </details>
@@ -464,24 +469,6 @@ title = "३६ नटशापाध्यायः"
 **गुह्यार्थस्याभिनयम्** ।
 
 प्रथममेतदर्थमिति यावत् ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-[तेषां तु वचनं श्रुत्वा मुनीनां भरतो मुनिः ।  
-प्रत्युवाच पुनर्-वाक्यं गुह्यार्थाभिनयं प्रति ॥]
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-[तेषां तु वचनं श्रुत्वा मुनीनां भरतो मुनिः ।  
-प्रत्युवाच पुनर्वाक्यं गुह्यार्थाभिनयं प्रति ॥]
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
 
 **अन्ये** तु गुह्यार्थो यत्र तादृगभिनयो नाट्यं  
 तम् ।।
@@ -869,12 +856,6 @@ title = "३६ नटशापाध्यायः"
 २६ ।।
 
 २७--३१ ।।
-
-भूस्पर्शादपवित्रीभूतं तदेव पवित्रीभूतं **प्रहसनैः.........बाधन्त** इति ।
-
-तच्च नाट्यस्याविदन्तो  
-  
-नियतमनुकरणीयं मन्यमानाः ।
 </details>
 </details>
 
@@ -978,45 +959,44 @@ title = "३६ नटशापाध्यायः"
 
 <pb n="511"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ३२ ममैते तनयाः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ममैते तनयाः सर्वे नाट्य-वेद-समन्विताः ।  
-सर्व-लोक(कं)प्रहस-नैर्बाधन्ते नाट्य-संश्रयैः ॥ ३२ ॥
+ममैते तनयाः सर्वे नाट्य-वेद-समन्विताः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Manomohan Ghosh</summary>
+<details><summary>मूलम्</summary>
 
-32\. I shall now tell you in detail how drama came (lit. dropped down) to the earth from Heaven, for I am unable to withhold anything from you.
+ममैते तनयाः सर्वे नाट्यवेदसमन्विताः[^p511_m_1] ।
+
+[^p511_m_1]: **ड**. मदान्विताः
 </details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ३२ सर्वलोकप्रहसनैर्</summary>
+
+सर्व-लोक(कं)प्रहसनैर् बाधन्ते नाट्य-संश्रयैः ॥ ३२ ॥ 2a
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-ममैते तनयाः सर्वे नाट्यवेदसमन्विताः[^p511_m_1] ।  
-सर्वलोक(कं)प्रहसनै[^p511_m_2]र्बाधन्ते नाट्यसंश्रयैः ।। ३२ ।।
-
-[^p511_m_1]: **ड**. मदान्विताः
+सर्वलोक(कं)प्रहसनै[^p511_m_2]र्बाधन्ते नाट्यसंश्रयैः ।। ३२ ।।2a
 
 [^p511_m_2]: **र**. कृतपाठ्याङ्ग । 2a. N: समं तेन समाः सर्वे नाट्यवेदसमन्विताः । सर्वलोकप्रहसने कृते पाठ्याङ्गसंश्रये ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
 
+भूस्पर्शादपवित्रीभूतं तदेव पवित्रीभूतं **प्रहसनैः.........बाधन्त** इति ।
+
+तच्च नाट्यस्याविदन्तो  
+  
+नियतमनुकरणीयं मन्यमानाः ।
+
 **परचेष्टानुकरणोल्लास** इति नीत्या सर्वे प्रहसितवन्त इति ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-2a
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-2a
 </details>
 </details>
 
@@ -1030,7 +1010,7 @@ title = "३६ नटशापाध्यायः"
 
 <details><summary>Manomohan Ghosh</summary>
 
-33-34. All these sons of mine being intoxicated with [the knowledge of] the Nāṭyaveda, practised in course of time an art tiring the entire people with Prahasanas connected with laughter.
+32\. I shall now tell you in detail how drama came (lit. dropped down) to the earth from Heaven, for I am unable to withhold anything from you.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1058,6 +1038,11 @@ title = "३६ नटशापाध्यायः"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+33-34. All these sons of mine being intoxicated with [the knowledge of] the Nāṭyaveda, practised in course of time an art tiring the entire people with Prahasanas connected with laughter.
+</details>
 
 <details><summary>मूलम्</summary>
 

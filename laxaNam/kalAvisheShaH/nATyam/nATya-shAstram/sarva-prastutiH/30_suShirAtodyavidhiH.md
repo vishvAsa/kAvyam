@@ -1183,23 +1183,11 @@ The very notes which the singer will attain, should be sung in accompaniment of 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-7a
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-7a
-</details>
-</details>
-
 <pb n="149"/>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
+7a  
 **इति महा-माहेश्वराभिनवग्-उप्ताचार्य-विरचितायां  
 भारतीय-नाट्य-वेद-विवृताव् अभिनवभारत्यां  
 सुषिर् आतोद्य-विधिर् अध्यायस् त्रिंशः** ॥
@@ -1229,6 +1217,7 @@ This passage seems to have been paraphrased by Śd. in his SR. (VI. 652-653), bu
 
 <details><summary>मूलम्</summary>
 
+7a  
 **इति महामाहेश्वराभिनवगुप्ताचार्यविरचितायां भारतीयनाट्यवेदविवृतावभिनवभारत्यां  
 सुषिरातोद्यविधिर् अध्यायस् त्रिंशः** ।।
 </details>

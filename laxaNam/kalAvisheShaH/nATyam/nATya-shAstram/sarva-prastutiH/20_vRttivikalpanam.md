@@ -29,29 +29,19 @@ title = "२० वृत्तिविकल्पनम्"
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विंशो ऽध्यायः
+विंशो ऽध्यायः (वृत्ति-विकल्पनम्)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-विंशोऽध्यायः[^p083_m_1]
+विंशोऽध्यायः[^p083_m_1]  
+  
+  
+(वृत्तिविकल्पनम्)
 
 [^p083_m_1]: जादिबान्तेषु द्वाविंशोऽध्यायः, **चयट** N - एकविंशोऽध्यायः **भ**-- एकोनविंशोऽध्यायः
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-(वृत्ति-विकल्पनम्)
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-(वृत्तिविकल्पनम्)
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -357,7 +347,6 @@ title = "२० वृत्तिविकल्पनम्"
 <details><summary>मूलम्</summary>
 
 पितामहवचः श्रुत्वा प्रोवाच मधुसूदनः ।  
-  
 [^p086_m_1]कार्य (काव्य?) हेतोर्मया ब्रह्मन् भारतीयं विनिर्मिता ।। ८ ।।
 
 [^p086_m_1]: भ--बाढं नाट्यक्रियाहेतोः
@@ -595,7 +584,6 @@ title = "२० वृत्तिविकल्पनम्"
 <details><summary>मूलम्</summary>
 
 यां यां देवः समाचष्टे क्रियां7a वृत्तिषु संस्थिताम्[^p087_m_7] ।  
-  
 तां तदर्थानुगै [^p088_m_1]र्जप्यैर्द्रुहिणः प्रत्यपूजयत् ।। १५ ।।
 
 [^p087_m_7]: **न**--वृत्तिसमुद्भवाम्, भ-- बुद्धिसमुत्थिताम्
@@ -781,7 +769,54 @@ title = "२० वृत्तिविकल्पनम्"
 <details open><summary>विश्वास-प्रस्तुतिः - २० २०</summary>
 
 [चारीषु च समुत्पन्नो नानाचारी-समाश्रयः ।  
-न्याय-संज्ञः कृतो ह्येष द्रुहिणेन महात्मना] ॥ २० ॥
+न्याय-संज्ञः कृतो ह्येष द्रुहिणेन महात्मना] ॥ २० ॥*
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+[^p089_m_4][चारीषु च समुत्पन्नो नानाचारीसमाश्रयः ।  
+न्यायसंज्ञः कृतो ह्येष द्रुहिणेन महात्मना] ।। २० ।।*
+
+[^p089_m_4]: **भ**--संज्ञितादर्श व वर्ततेऽयंश्लेकं
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+[ततो वेदेषु निक्षिप्ता द्रुहिणेन महात्मना ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+[^p089_m_5][ततो वेदेषु निक्षिप्ता द्रुहिणेन महात्मना ।
+
+[^p089_m_5]: चभमयेषुश्लोकद्वयं न विद्यते **न**-- ततो देवेषु 5a.N. पुनरिष्वस्त्रवेदे च वृत्तयो न्यायसंज्ञकाः ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २१ 5aपुनरिष्वस्त्रजाते</summary>
+
+5aपुनरिष्वस्त्र-जाते च नानाचारी-समाकुले ॥ २१ ॥*
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+5aपुनरिष्वस्त्रजाते च नानाचारीसमाकुले[^p089_m_6] ।। २१ ।।*
+
+[^p089_m_6]: **ज**--समाश्रयं N After V.21 (N) reads (V.22) like this
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+[ऋग्वेदाद् भारती क्षिप्ता यजुर्वेदे च सात्त्वती ।  
+आथर्वणे चारभटी सामवेदे च कैशिकी]6a ॥ २१a ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -793,88 +828,8 @@ title = "२० वृत्तिविकल्पनम्"
 
 <details><summary>मूलम्</summary>
 
-[^p089_m_4][चारीषु च समुत्पन्नो नानाचारीसमाश्रयः ।  
-न्यायसंज्ञः कृतो ह्येष द्रुहिणेन महात्मना] ।। २० ।।
-
-[^p089_m_4]: **भ**--संज्ञितादर्श व वर्ततेऽयंश्लेकं
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - २१ [ततो वेदेषु</summary>
-
-[ततो वेदेषु निक्षिप्ता द्रुहिणेन महात्मना ।  
-5aपुनर् इष्वस्त्र-जाते च नानाचारी-समाकुले ॥ २१ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-21-22. The name Style (*vṛtti*) was made a repository of the various Psychological States and Sentiments. And whatever was made and in whatever manner, the exploits of the god (Viṣṇu) were utilised by the sages in fashioning the similar Styles arising from the Words and the Gestures which have their origin in materials taken from the Nāṭyaveda, and which also have Words and Gestures as their chief characteristics.
-</details>
-
-<details><summary>मूलम्</summary>
-
-[^p089_m_5][ततो वेदेषु निक्षिप्ता द्रुहिणेन महात्मना ।  
-5aपुनरिष्वस्त्रजाते च नानाचारीसमाकुले[^p089_m_6] ।। २१ ।।
-
-[^p089_m_5]: चभमयेषुश्लोकद्वयं न विद्यते **न**-- ततो देवेषु 5a.N. पुनरिष्वस्त्रवेदे च वृत्तयो न्यायसंज्ञकाः ।
-
-[^p089_m_6]: **ज**--समाश्रयं N After V.21 (N) reads (V.22) like this
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-*
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-[ऋग्वेदाद् भारती क्षिप्ता यजुर्वेदे च सात्त्वती ।  
-आथर्वणे चारभटी साम-वेदे च कैशिकी]6a ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
 [ऋग्वेदाद्भारती क्षिप्ता यजुर्वेदेच सात्त्वती ।  
-आथर्वणे चारभटी सामवेदे च कैशिकी]6a ।।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-२१a ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-२१a ।।
+आथर्वणे चारभटी सामवेदे च कैशिकी]6a ।। २१a ।।
 </details>
 </details>
 
@@ -885,6 +840,11 @@ title = "२० वृत्तिविकल्पनम्"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+21-22. The name Style (*vṛtti*) was made a repository of the various Psychological States and Sentiments. And whatever was made and in whatever manner, the exploits of the god (Viṣṇu) were utilised by the sages in fashioning the similar Styles arising from the Words and the Gestures which have their origin in materials taken from the Nāṭyaveda, and which also have Words and Gestures as their chief characteristics.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1108,7 +1068,6 @@ title = "२० वृत्तिविकल्पनम्"
 <details><summary>मूलम्</summary>
 
 भेदास्तस्यास्तु विज्ञेयाश्चत्वारोऽङ्गत्वमागताः ।  
-  
 प्ररोचनामुखं चैव वीथी प्रहसनं तथा ।। २७ ।।
 </details>
 
@@ -1242,7 +1201,6 @@ title = "२० वृत्तिविकल्पनम्"
 <details><summary>मूलम्</summary>
 
 चित्रैर्वाक्यैः) स्वकार्योत्थै[^p092_m_5] र्वीथ्यङ्गैरन्यथापि वा [^p092_m_6] ।  
-  
 आमुखं तत्तु[^p093_m_1a] विज्ञेयं बुधैः[^p093_m_1] प्रस्तावनापि वा ।। ३१ ।।
 
 [^p092_m_5]: **न**--काव्योत्थैः **ढ**--वाक्यैश्च कार्योत्थैः
@@ -1513,35 +1471,22 @@ title = "२० वृत्तिविकल्पनम्"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ३८ एषाम् अन्यतमम्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एषाम् अन्यतमं श्लिष्टं योजयित्वार्थ-युक्तिभिः ।  
-[तस्माद् अङ्ग-द्वयस्यापि सम्भवो न निवार्यते] ॥ ३८ ॥
+एषाम् अन्यतमं श्लिष्टं योजयित्वार्थ-युक्तिभिः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Manomohan Ghosh</summary>
-
-38\. The style which is endowed with the quality of the spirit (*sattva*), the Nyāyas, [proper] metres and has exuberance of joy and suppression of the state of sorrow[^mg22_28_28], is called Grand[^mg22_29_29].
-
-[^mg22_28_28]: This shows that no pathetic subject-matter should find a place in this Style.
-
-[^mg22_29_29]: See NL. 1234ff. SD. 416. DR. II. 53.
-</details>
-
 <details><summary>मूलम्</summary>
 
-[^p095_m_6]एषामन्यतमं श्लिष्टं [^p095_m_7]योजयित्वार्थयुक्तिभिः[^p095_m_8] ।  
-[^p095_m_9][तस्मादङ्गद्वयस्यापि सम्भवो न निवार्यते] ।। ३८ ।।
+[^p095_m_6]एषामन्यतमं श्लिष्टं [^p095_m_7]योजयित्वार्थयुक्तिभिः[^p095_m_8] ।
 
 [^p095_m_6]: **भ**--कालमेषामन्यतमं
 
 [^p095_m_7]: **न**--N द्वेधा **य**-- वेधाः
 
 [^p095_m_8]: **न** N --युक्तितः
-
-[^p095_m_9]: इदं श्लोकार्ध **ढ**-- मातृकायामेव
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -1553,16 +1498,18 @@ title = "२० वृत्तिविकल्पनम्"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३८ ३८</summary>
 
-*
+[तस्माद् अङ्ग-द्वयस्यापि सम्भवो न निवार्यते] ॥ ३८ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-*
+[^p095_m_9][तस्मादङ्गद्वयस्यापि सम्भवो न निवार्यते] ।। ३८ ।।*
+
+[^p095_m_9]: इदं श्लोकार्ध **ढ**-- मातृकायामेव
 </details>
 </details>
 
@@ -1578,7 +1525,11 @@ title = "२० वृत्तिविकल्पनम्"
 
 <details><summary>Manomohan Ghosh</summary>
 
-39\. Related to plays expressing the spirit (*sattva*) the Grand Style is known to consist of representation by Words and Gestures.
+38\. The style which is endowed with the quality of the spirit (*sattva*), the Nyāyas, [proper] metres and has exuberance of joy and suppression of the state of sorrow[^mg22_28_28], is called Grand[^mg22_29_29].
+
+[^mg22_28_28]: This shows that no pathetic subject-matter should find a place in this Style.
+
+[^mg22_29_29]: See NL. 1234ff. SD. 416. DR. II. 53.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1614,6 +1565,11 @@ title = "२० वृत्तिविकल्पनम्"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+39\. Related to plays expressing the spirit (*sattva*) the Grand Style is known to consist of representation by Words and Gestures.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1795,7 +1751,6 @@ title = "२० वृत्तिविकल्पनम्"
 <details><summary>मूलम्</summary>
 
 [^p097_m_5]उत्थापकश्च परिवर्तकश्च सल्लापकश्च संघात्यः ।  
-  
 चत्वारोऽस्या भेदा विज्ञेया नाट्यतत्त्वज्ञैः ।। ४४ ।।
 
 [^p097_m_5]: **भ**--उत्थापनं च
@@ -2226,7 +2181,6 @@ title = "२० वृत्तिविकल्पनम्"
 <details><summary>मूलम्</summary>
 
 [^p100_m_12]आस्थापितश्रृङ्गारं विशुद्धकरणं निवृत्तवीररसम् ।  
-  
 हास्य[^p101_m_1]प्रवचनबहुलं नर्म त्रिविधं विजानीयात् ।। ५७ ।।
 
 [^p100_m_12]: **ढ**--स्थापितशृङ्गाररसं
@@ -2552,32 +2506,6 @@ Here ends Chapter XXII of Bharata’s Nāṭyaśāstra, which treats of Styles
 
 [^p103_m_7]: **भ**--अपीह
 </details>
-</details>
-
-<pb n="104"/>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ६८ अन्व्अर्थशिल्पयुक्तो</summary>
-
-अन्व्-अर्थ-शिल्प-युक्तो बहु-पुस्तोत्थान चित्रनेपथ्यः8a ।  
-संक्षिप्तवस्तु-विषयो ज्ञेयः संक्षिप्तको नाम ॥ ६८ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-[^p103_m_8]अन्वर्थशिल्पयुक्तो बहुपुस्तोत्थान चित्रनेपथ्यः8a ।  
-  
-संक्षिप्तवस्तुविषयो ज्ञेयः संक्षिप्तको नाम ।। ६८ ।।[^p104_m_star]
-
-[^p103_m_8]: **भ**--मातृकायां संक्षिप्तकेति स्त्रीलिङ्गशब्दप्रयोगात्...."युक्ता....नेपथ्या ....विषया....ज्ञेया" इति पाठः स्वीकृतः 8a. N भाण्डसंयुक्तः ।
-
-[^p104_m_star]: *1a After V. ६८, N. reads an additional verse (६३ N)
-
-> **पाठान्तरम् (पु. 104, *)**: पूर्वस्थितो विपद्येत नायको यत्र वा परिस्तिष्ठेत् ।
-
-> **पाठान्तरम् (पु. 104, *)**: संज्ञिप्तवस्तुविषयः--सोऽपि संक्षिप्तको ज्ञेयः ।।
-</details>
 
 <details><summary>अभिनवगुप्तः</summary>
 
@@ -2586,6 +2514,24 @@ Here ends Chapter XXII of Bharata’s Nāṭyaśāstra, which treats of Styles
 
 **अर्थेन** प्रयोजनेनानुगताः शिल्पयुक्ताः  
 कुशलशिल्पिविरचिताः अर्था यत्रेति ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्व्-अर्थ-शिल्प-युक्तो बहु-पुस्तोत्थान चित्रनेपथ्यः8a ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+[^p103_m_8]अन्वर्थशिल्पयुक्तो बहुपुस्तोत्थान चित्रनेपथ्यः8a ।
+
+[^p103_m_8]: **भ**--मातृकायां संक्षिप्तकेति स्त्रीलिङ्गशब्दप्रयोगात्...."युक्ता....नेपथ्या ....विषया....ज्ञेया" इति पाठः स्वीकृतः 8a. N भाण्डसंयुक्तः ।
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
 
 अत्रैव दिशं दर्शयति (**बहुपुस्तेति**) ।
 
@@ -2598,16 +2544,24 @@ Here ends Chapter XXII of Bharata’s Nāṭyaśāstra, which treats of Styles
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<pb n="104"/>
 
-1a
+<details open><summary>विश्वास-प्रस्तुतिः - ६८ सङ्क्षिप्तवस्तुविषयो</summary>
+
+संक्षिप्तवस्तु-विषयो ज्ञेयः संक्षिप्तको नाम ॥ ६८ ॥ 1a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-1a
+संक्षिप्तवस्तुविषयो ज्ञेयः संक्षिप्तको नाम ।। ६८ ।।[^p104_m_star]1a
+
+[^p104_m_star]: *1a After V. ६८, N. reads an additional verse (६३ N)
+
+> **पाठान्तरम् (पु. 104, *)**: पूर्वस्थितो विपद्येत नायको यत्र वा परिस्तिष्ठेत् ।
+
+> **पाठान्तरम् (पु. 104, *)**: संज्ञिप्तवस्तुविषयः--सोऽपि संक्षिप्तको ज्ञेयः ।।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -2675,6 +2629,16 @@ Here ends Chapter XXII of Bharata’s Nāṭyaśāstra, which treats of Styles
 दुरात्मन्, नेयं सीता स्वनाशाय कृत्येयं ह्रियते त्वया ।
 
 इति ।
+
+> **पाठान्तरम् (व्या, पु. 106, 1a)**: N. **भ**--वीरं भयानकं रौद्रं बीभत्सञ्च समाश्रिता । वृत्तिरारभटी ज्ञेया भारती करुणाद्भुते ।।
+
+> **पाठान्तरम् (व्या, पु. 106, 3)**: **च**--मातृकायां श्लोकद्वयं न विद्यते 3a.N सञ्चारिणो **मताः**
+
+> **पाठान्तरम् (व्या, पु. 106, 4)**: **भ** --त्रिधाविभक्तोऽभिनयो मयोक्तो **च**--प्रभवः सामासात्
+
+> **पाठान्तरम् (व्या, पु. 106, 5)**: a.N शरीरवाक्सन्धिकृतः समास्तन्
+
+> **पाठान्तरम् (व्या, पु. 106, 5)**: **भ**--नयप्रयोगं ।
 </details>
 </details>
 
@@ -2703,16 +2667,6 @@ Here ends Chapter XXII of Bharata’s Nāṭyaśāstra, which treats of Styles
 <details><summary>अभिनवगुप्तः</summary>
 
 सम्फेटस्योदाहरणं जटायुयुद्धादि सर्वम् (**कृत्यारावणे**) ।
-
-> **पाठान्तरम् (व्या, पु. 106, 1a)**: N. **भ**--वीरं भयानकं रौद्रं बीभत्सञ्च समाश्रिता । वृत्तिरारभटी ज्ञेया भारती करुणाद्भुते ।।
-
-> **पाठान्तरम् (व्या, पु. 106, 3)**: **च**--मातृकायां श्लोकद्वयं न विद्यते 3a.N सञ्चारिणो **मताः**
-
-> **पाठान्तरम् (व्या, पु. 106, 4)**: **भ** --त्रिधाविभक्तोऽभिनयो मयोक्तो **च**--प्रभवः सामासात्
-
-> **पाठान्तरम् (व्या, पु. 106, 5)**: a.N शरीरवाक्सन्धिकृतः समास्तन्
-
-> **पाठान्तरम् (व्या, पु. 106, 5)**: **भ**--नयप्रयोगं ।
 </details>
 </details>
 
@@ -2763,40 +2717,40 @@ Here ends Chapter XXII of Bharata’s Nāṭyaśāstra, which treats of Styles
 इति ।
 
 अत्र शमशब्दः शान्तरसपरिग्रह इति तद्वादिनो मन्यन्ते ।
+
+> **पाठान्तरम् (व्या, पु. 107, 2)**: *N इति भारतीये नाट्यशास्त्रे वृत्तिविकल्पो नामाध्याय **एक**विंशतितमः ।
 </details>
 </details>
 
 <pb n="106"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ७४ रौद्रे भयानके</summary>
-
-रौद्रे भयानके चैव विज्ञेयारभटी बुधैः ।  
-बीभत्से करुणे चैव भारतीय-संप्रकीर्तिता2a ॥ ७४ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-[^p106_m_1]रौद्रे भयानके चैव विज्ञेयारभटी बुधैः ।  
-[^p106_m_2]बीभत्से करुणे चैव भारतीयसंप्रकीर्तिता2a ।। ७४ ।।
-
-[^p106_m_1]: **भ**--भयानके च बीभत्से रौद्रे चारभटी भवेत्, **ट**--रौद्रे भयरसे चापि वृत्तिरारभटी स्मृता
-
-[^p106_m_2]: **न**--भारती चापि विज्ञेया करुणाद्भुतरूपयोः (**ज**--संश्रया) **भ**--भारती चापि विज्ञेया वीरहास्याद्भुताश्रया ट--सर्वेषु रसभावेषु भारती संप्रकीर्तिता ।
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-1a
+रौद्रे भयानके चैव विज्ञेयारभटी बुधैः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-1a
+[^p106_m_1]रौद्रे भयानके चैव विज्ञेयारभटी बुधैः ।
+
+[^p106_m_1]: **भ**--भयानके च बीभत्से रौद्रे चारभटी भवेत्, **ट**--रौद्रे भयरसे चापि वृत्तिरारभटी स्मृता
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - ७४ बीभत्से करुणे</summary>
+
+बीभत्से करुणे चैव भारतीय-संप्रकीर्तिता2a ॥ ७४ ॥ 1a
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+[^p106_m_2]बीभत्से करुणे चैव भारतीयसंप्रकीर्तिता2a ।। ७४ ।।1a
+
+[^p106_m_2]: **न**--भारती चापि विज्ञेया करुणाद्भुतरूपयोः (**ज**--संश्रया) **भ**--भारती चापि विज्ञेया वीरहास्याद्भुताश्रया ट--सर्वेषु रसभावेषु भारती संप्रकीर्तिता ।
 </details>
 </details>
 
@@ -2849,8 +2803,6 @@ Here ends Chapter XXII of Bharata’s Nāṭyaśāstra, which treats of Styles
 **समाश्रयेत्यन्ये** पठन्ति  
   
 अस्याध्यायस्याभिनयशेषभूततां स्यापयन्नध्यायार्थमुपसंहरति भाविनश्चार्थमासूत्रयति **वृत्त्यन्त एष** इति ।
-
-> **पाठान्तरम् (व्या, पु. 107, 2)**: *N इति भारतीये नाट्यशास्त्रे वृत्तिविकल्पो नामाध्याय **एक**विंशतितमः ।
 </details>
 </details>
 

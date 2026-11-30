@@ -740,6 +740,11 @@ These should be friends during [the Heroe’s] separation [from the beloved one]
 बाह्यश्चाभ्यन्तरश्चैव तयोर्वक्ष्यामि लक्षणम् ।  
 तत्र राजोपचारो यो भवेदाभ्यन्तरो हि सः ।। २७ ।।
 </details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+अथ परिवारभेदमाह **राजोपचार**मित्यादि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -770,11 +775,6 @@ These should be friends during [the Heroe’s] separation [from the beloved one]
 <details><summary>मूलम्</summary>
 
 अथ राजोपचारे च राज्ञामन्तःपुराश्रितम् ।। २८ ।।
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-अथ परिवारभेदमाह **राजोपचार**मित्यादि ।
 </details>
 </details>
 
@@ -1072,25 +1072,16 @@ These should be friends during [the Heroe’s] separation [from the beloved one]
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ४२ उत्थिताश् च</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उत्थिताश् च प्रमत्ताश् च त्यक्तालस्या न निष्ठुराः ।  
-मान्यामान्य-विशेषज्ञाः स्थापिता इति ताः स्मृताः ॥ ४२ ॥
+उत्थिताश् च प्रमत्ताश् च त्यक्तालस्या न निष्ठुराः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Manomohan Ghosh</summary>
-
-42-43. Ordinary wives of a king are those who have physical charm and young age, is violent [in sexual acts], full of amorous gestures and movements, expert in the enjoyment of love, jealous of rivals, [always] alert and ready [to act], free from indolence and cruelty, and capable of showing honours to person according to their status.
-</details>
-
 <details><summary>मूलम्</summary>
 
-उत्थिताश्च प्रमत्ताश्च त्यक्तालस्या न निष्ठुराः ।  
-[^p255_m_3]मान्यामान्यविशेषज्ञाः स्थापिता इति ताः स्मृताः ।। ४२ ।।
-
-[^p255_m_3]: **न**--अप्रमत्ता विवेकिन्यः
+उत्थिताश्च प्रमत्ताश्च त्यक्तालस्या न निष्ठुराः ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -1099,50 +1090,50 @@ These should be friends during [the Heroe’s] separation [from the beloved one]
 </details>
 </details>
 
+<details open><summary>विश्वास-प्रस्तुतिः - ४२ मान्यामान्यविशेषज्ञाः</summary>
+
+मान्यामान्य-विशेषज्ञाः स्थापिता इति ताः स्मृताः ॥ ४२ ॥*
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+[^p255_m_3]मान्यामान्यविशेषज्ञाः स्थापिता इति ताः स्मृताः ।। ४२ ।।*
+
+[^p255_m_3]: **न**--अप्रमत्ता विवेकिन्यः
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-*
+कुल-शील-लब्ध-पूजामृदवो नातिचोद्भटाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-*
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ४३ कुलशीललब्धपूजामृदवो</summary>
-
-कुल-शील-लब्ध-पूजामृदवो नातिचोद्भटाः ।  
-मध्यस्था निभृताः क्षान्ता भोगिन्य इति ताः स्मृताः ॥ ४३ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-[^p255_m_4]कुलशील[^p255_m_5]लब्धपूजामृदवो नातिचोद्भटाः ।  
-मध्यस्था निभृताः क्षान्ता भोगिन्य इति ताः स्मृताः[^p255_m_6] ।। ४३ ।।
+[^p255_m_4]कुलशील[^p255_m_5]लब्धपूजामृदवो नातिचोद्भटाः ।
 
 [^p255_m_4]: **न**--रूप
 
 [^p255_m_5]: **न**--कुलैः पूजा
-
-[^p255_m_6]: **न**--विश्रुताः
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४३ मध्यस्था</summary>
 
-*
+मध्यस्था निभृताः क्षान्ता भोगिन्य इति ताः स्मृताः ॥ ४३ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-*
+मध्यस्था निभृताः क्षान्ता भोगिन्य इति ताः स्मृताः[^p255_m_6] ।। ४३ ।।*
+
+[^p255_m_6]: **न**--विश्रुताः
 </details>
 </details>
 
@@ -1156,7 +1147,7 @@ These should be friends during [the Heroe’s] separation [from the beloved one]
 
 <details><summary>Manomohan Ghosh</summary>
 
-44-45. Concubines of the king are women who are honest (*dakṣā*) and clear [in their dealings], exalted, always brilliant with their scents and garlands, and who follow the wishes of the king and are always devoid of jealousy, are well-behaved, demand no honour, are gentle [in manners] and not very vain, and are sober, humble, and forbearing.
+42-43. Ordinary wives of a king are those who have physical charm and young age, is violent [in sexual acts], full of amorous gestures and movements, expert in the enjoyment of love, jealous of rivals, [always] alert and ready [to act], free from indolence and cruelty, and capable of showing honours to person according to their status.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1168,33 +1159,36 @@ These should be friends during [the Heroe’s] separation [from the beloved one]
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ४५ शयनासनभागज्ञाश्चतुरा</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शय-नासन-भाग-ज्ञाश्चतुरा मधुरास् तथा ।  
-दक्षाः सौम्याः स्फुटाः श्लिष्टा निभृताः शिल्प-कारिकाः ॥ ४५ ॥
+शयनासन-भागज्ञाश् चतुरा मधुरास् तथा ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Manomohan Ghosh</summary>
+
+44-45. Concubines of the king are women who are honest (*dakṣā*) and clear [in their dealings], exalted, always brilliant with their scents and garlands, and who follow the wishes of the king and are always devoid of jealousy, are well-behaved, demand no honour, are gentle [in manners] and not very vain, and are sober, humble, and forbearing.
+</details>
+
 <details><summary>मूलम्</summary>
 
-शयनासनभागज्ञाश्चतुरा [^p255_m_8]मधुरास्तथा ।  
-दक्षाः सौम्याः स्फुटाः श्लिष्टा निभृताः शिल्पकारिकाः ।। ४५ ।।
+शयनासनभागज्ञाश्चतुरा [^p255_m_8]मधुरास्तथा ।
 
 [^p255_m_8]: **न**--मुदिता
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ४५ दक्षाः सौम्याः</summary>
 
-*
+दक्षाः सौम्याः स्फुटाः श्लिष्टा निभृताः शिल्प-कारिकाः ॥ ४५ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-*
+दक्षाः सौम्याः स्फुटाः श्लिष्टा निभृताः शिल्पकारिकाः ।। ४५ ।।*
 </details>
 </details>
 
@@ -1570,7 +1564,6 @@ These should be friends during [the Heroe’s] separation [from the beloved one]
 <details><summary>मूलम्</summary>
 
 पूर्वराजानुचरितास्ता वृद्धा इति सुज्ञिताः[^p257_m_11] ।  
-  
 भाण्डागारेष्वधिकृता[^p258_m_1] श्चायुधाधिकृतास्तथा ।। ६२ ।।
 
 [^p257_m_11]: **ट** --स्थविरा इति ताः स्मृताः
@@ -1873,18 +1866,16 @@ These should be friends during [the Heroe’s] separation [from the beloved one]
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ७६ बलवान्</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बलवान् बुद्धि-संपन्नः सत्यवादी जितेन्द्रियः ।  
-दक्षः प्रगल्भो धृतिमान् विक्रान्तो मतिमाञ्छुचिः ॥ ७६ ॥
+बलवान् बुद्धि-संपन्नः सत्य-वादी जितेन्द्रियः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-बलवान् बुद्धिसंपन्नः सत्यवादी जितेन्द्रियः ।  
-दक्षः प्रगल्भो धृतिमान् विक्रान्तो मतिमाञ्छुचिः ।। ७६ ।।
+बलवान् बुद्धिसंपन्नः सत्यवादी जितेन्द्रियः ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -1895,22 +1886,22 @@ These should be friends during [the Heroe’s] separation [from the beloved one]
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७६ दक्षः प्रगल्भो</summary>
 
-*
+दक्षः प्रगल्भो धृतिमान् विक्रान्तो मतिमाञ्छुचिः ॥ ७६ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-*
+दक्षः प्रगल्भो धृतिमान् विक्रान्तो मतिमाञ्छुचिः ।। ७६ ।।*
 </details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ७७ दीर्घदर्शी</summary>
 
-दीर्घदर्शी महोत्साहः कृत-ज्ञः प्रियवाङ्मृदुः ।  
+दीर्घदर्शी महोत्साहः कृतज्ञः प्रियवाङ्मृदुः ।  
 लोक-पाल-व्रत-धरः कर्म-मार्ग-विशारदः ॥ ७७ ॥
 </details>
 
@@ -1922,6 +1913,13 @@ These should be friends during [the Heroe’s] separation [from the beloved one]
 लोकपालव्रतधरः [^p260_m_1]कर्ममार्गविशारदः ।। ७७ ।।
 
 [^p260_m_1]: **म**--शूरो दाक्षिण्यसंयुतः । कलाज्ञश्चाप्रमत्तश्च वृद्धसेव्यथ नीतिवित् ।
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+**अनुराग**वानिति प्रजासुः प्रजास्वयत्नानुरक्ताः, अनुरागेहि  
+  
+सार्वगुण्यमिति **कौटल्यः**, अव्यसनिभिः स्त्रीमद्यमृगयाक्षादावसक्ताः ।
 </details>
 </details>
 
@@ -1940,42 +1938,10 @@ These should be friends during [the Heroe’s] separation [from the beloved one]
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७९ ऊहापोहविचारी च</summary>
 
-ऊहापोह-विचारी च नाना-शिल्प-प्रयोजकः ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-ऊहापोहविचारी च नानाशिल्पप्रयोजकः ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-नीतिशास/?
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-नीतिशास/?
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-**अनुराग**वानिति प्रजासुः प्रजास्वयत्नानुरक्ताः, अनुरागेहि  
-  
-सार्वगुण्यमिति **कौटल्यः**, अव्यसनिभिः स्त्रीमद्यमृगयाक्षादावसक्ताः ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ७९ /त्रार्थकुशलस्</summary>
-
-/त्रार्थ-कुशलस् तथा चैवानुरागवान् ॥ ७९ ॥
+ऊहापोह-विचारी च नाना-शिल्प-प्रयोजकः ।  
+नीतिशास/?/त्रार्थ-कुशलस् तथा चैवानुरागवान् ॥ ७९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1989,7 +1955,8 @@ These should be friends during [the Heroe’s] separation [from the beloved one]
 
 <details><summary>मूलम्</summary>
 
-/त्रार्थकुशलस्तथा चैवानुरागवान् ।। ७९ ।।
+ऊहापोहविचारी च नानाशिल्पप्रयोजकः ।  
+नीतिशास/?/त्रार्थकुशलस्तथा चैवानुरागवान् ।। ७९ ।।
 </details>
 </details>
 

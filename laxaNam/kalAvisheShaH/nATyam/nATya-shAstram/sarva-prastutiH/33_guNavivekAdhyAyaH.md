@@ -445,6 +445,26 @@ title = "३३ गुणविवेकाध्यायः"
 **स्निग्ध** इत्यपरुषस्वरः ।
 
 उपचारान् **मधुर**शब्देन माधुर्यम् ।
+
+(तेन युक्तः स्वर)स्त्रे(स्ते)**नोपचितः** पूर्णः **कण्ठ**(**ण्ठो**)ऽस्येति नादोऽत्र कण्ठः ।
+
+तेनानुद्वेजको विश्रान्तिदश्च  
+यस्य स्वरः ।
+
+**लयो** द्रुतादि(:) ।
+
+(**ता**)लश्चञ्चत्पुटादि(:) ।
+
+**कला** आवापादिः ।
+
+**पाता**लः (**तः**)शम्यादिः ।
+
+**प्रमाणं**  
+चित्रादिमार्गः ।
+
+**योगो** योजना समपाण्यादिः ।
+
+एकत्वं विवक्षितमि**त्येके** ॥
 </details>
 </details>
 
@@ -474,26 +494,6 @@ title = "३३ गुणविवेकाध्यायः"
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
-
-(तेन युक्तः स्वर)स्त्रे(स्ते)**नोपचितः** पूर्णः **कण्ठ**(**ण्ठो**)ऽस्येति नादोऽत्र कण्ठः ।
-
-तेनानुद्वेजको विश्रान्तिदश्च  
-यस्य स्वरः ।
-
-**लयो** द्रुतादि(:) ।
-
-(**ता**)लश्चञ्चत्पुटादि(:) ।
-
-**कला** आवापादिः ।
-
-**पाता**लः (**तः**)शम्यादिः ।
-
-**प्रमाणं**  
-चित्रादिमार्गः ।
-
-**योगो** योजना समपाण्यादिः ।
-
-एकत्वं विवक्षितमि**त्येके** ॥
 
 २ ॥
 
@@ -1143,6 +1143,9 @@ title = "३३ गुणविवेकाध्यायः"
 १८ ।।
 
 **दन्त**यन्त्रसन्दंशात् **सन्दष्टः** ।
+
+काकोदुम्बरिकाम(मु)क्तं किन्तु स्व(र)तन्तुवीणाशब्देन च सादृश्यं  
+यस्यास्ति शब्दस्य स **काकी तुम्बकी** च ।।
 </details>
 </details>
 
@@ -1167,8 +1170,9 @@ title = "३३ गुणविवेकाध्यायः"
 
 <details><summary>अभिनवगुप्तः</summary>
 
-काकोदुम्बरिकाम(मु)क्तं किन्तु स्व(र)तन्तुवीणाशब्देन च सादृश्यं  
-यस्यास्ति शब्दस्य स **काकी तुम्बकी** च ।।
+१९-२० ।।
+
+समप्रहरणादिसव्यसाचिवद् द्वावपि प्रयोगसमौ स्वदेहिनस्तन्त्री विसारणयति ।।
 </details>
 </details>
 
@@ -1191,47 +1195,13 @@ title = "३३ गुणविवेकाध्यायः"
 
 <details><summary>अभिनवगुप्तः</summary>
 
-१९-२० ।।
-
-समप्रहरणादिसव्यसाचिवद् द्वावपि प्रयोगसमौ स्वदेहिनस्तन्त्री विसारणयति ।।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अन्ये तु ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-अन्ये तु ।
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
 २१ ।।
 </details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सम-प्रहरणे चैव जविनौ विशदौ तथा ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-समप्रहरणे चैव जविनौ विशदौ तथा ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - २१ जितश्रमौ</summary>
-
-जित-श्रमौ विकृष्टौ च मधुरौ स्वेद-वर्जितौ ।  
-तथा बृहन्-नखौ चैव ज्ञेयौ हस्तस्य वै गुणाः ॥ २१ ॥
+अन्ये तु ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1245,19 +1215,13 @@ title = "३३ गुणविवेकाध्यायः"
 
 <details><summary>मूलम्</summary>
 
-जितश्रमौ विकृष्टौ च मधुरौ स्वेदवर्जितौ ।  
-तथा बृहन्नखौ चैव ज्ञेयौ हस्तस्य वै गुणाः ।। २१ ।।
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-अध्यायार्थस्योपसंहारमन्यस्यासूत्रणं करोति ।
+अन्ये तु ।
 </details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इति ।
+सम-प्रहरणे चैव जविनौ विशदौ तथा ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1269,7 +1233,34 @@ title = "३३ गुणविवेकाध्यायः"
 
 <details><summary>मूलम्</summary>
 
+समप्रहरणे चैव जविनौ विशदौ तथा ।
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+अध्यायार्थस्योपसंहारमन्यस्यासूत्रणं करोति ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - २१ जितश्रमौ</summary>
+
+जित-श्रमौ विकृष्टौ च मधुरौ स्वेद-वर्जितौ ।  
+तथा बृहन्नखौ चैव ज्ञेयौ हस्तस्य वै गुणाः ॥  
+२१ ॥  
 इति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Manomohan Ghosh</summary>
+
+516\. The voice which being loud does not become harsh, is smooth (*snigdhā*). If at the highest point of the voice-registers, there occurs no discordance, then the voice is called sweet (*madhura*).
+</details>
+
+<details><summary>मूलम्</summary>
+
+जितश्रमौ विकृष्टौ च मधुरौ स्वेदवर्जितौ ।  
+तथा बृहन्नखौ चैव ज्ञेयौ हस्तस्य वै गुणाः ।। २१ ।। इति ।
 </details>
 </details>
 
@@ -1285,7 +1276,9 @@ title = "३३ गुणविवेकाध्यायः"
 
 <details><summary>Manomohan Ghosh</summary>
 
-516\. The voice which being loud does not become harsh, is smooth (*snigdhā*). If at the highest point of the voice-registers, there occurs no discordance, then the voice is called sweet (*madhura*).
+517-518. The voice which does not lapse into excess or defficiency, is called careful (*avadhānavān*).
+
+The voice which striking the head, the throat [and the chest] become sweet with reference to three places, provides always sweetness to the three voice-registers, is considered distinctly related to voice-registers (*tristhānaśobhī*).
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1307,43 +1300,8 @@ title = "३३ गुणविवेकाध्यायः"
 गान्धर्वम् एतत् कथितं मया तत् (वः)  
 पूर्वं यद् उक्तं प्रपितामहेन ।  
 कुर्याद् य एवं तु नरः प्रयोगे  
-सम्मानमग्यं लभते स लोके ॥ २३ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-517-518. The voice which does not lapse into excess or defficiency, is called careful (*avadhānavān*).
-
-The voice which striking the head, the throat [and the chest] become sweet with reference to three places, provides always sweetness to the three voice-registers, is considered distinctly related to voice-registers (*tristhānaśobhī*).
-</details>
-
-<details><summary>मूलम्</summary>
-
-गान्धर्वमेतत् कथितं मया तत् (वः)  
-पूर्वं यदुक्तं प्रपितामहेन[^p408_m_2] ।  
-कुर्याद् य एवं तु नरः प्रयोगे  
-सम्मानमग्यं लभते स लोके[^p408_m_3] ।। २३ ।।[^p408_m_star]
-
-[^p408_m_2]: **भ**. इह नारदेन ।
-
-[^p408_m_3]: **भ**. कुशलेषु गच्छेत् ।
-
-[^p408_m_star]: PP. 328-329 (G.O.S.) and pp. 393 - 402 (G.O.S) is a very very difficult track, where (N) seems to go completely astray. The comparision is given in Appendix -II
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
-
-एतदर्थं गानसिध्द्यर्थं **गान्धर्व**युक्तमिति  
-समासं **केचिदा**हुः ।
-
-**अन्ये तु गान्धर्वमि**ति सामान्यशब्दो लोक इह चामुत्र चेति शिवम् ।।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
+सम्मानमग्यं लभते स लोके ॥  
+२३ ॥  
 इति ।
 </details>
 
@@ -1358,15 +1316,26 @@ The voice which striking the head, the throat [and the chest] become sweet with 
 
 <details><summary>मूलम्</summary>
 
+गान्धर्वमेतत् कथितं मया तत् (वः)  
+पूर्वं यदुक्तं प्रपितामहेन[^p408_m_2] ।  
+कुर्याद् य एवं तु नरः प्रयोगे  
+सम्मानमग्यं लभते स लोके[^p408_m_3] ।। २३ ।।[^p408_m_star]  
+  
 इति ।
+
+[^p408_m_2]: **भ**. इह नारदेन ।
+
+[^p408_m_3]: **भ**. कुशलेषु गच्छेत् ।
+
+[^p408_m_star]: PP. 328-329 (G.O.S.) and pp. 393 - 402 (G.O.S) is a very very difficult track, where (N) seems to go completely astray. The comparision is given in Appendix -II
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
 
-२२-२३ ।।
+एतदर्थं गानसिध्द्यर्थं **गान्धर्व**युक्तमिति  
+समासं **केचिदा**हुः ।
 
-इति माहेश्वराभिनवगुप्ताचार्यविरचितायां नाट्यवेदवृत्तावभिनवभारत्यां  
-गुणविवेकाध्यायस् त्रयस्त्रिंशः ।।
+**अन्ये तु गान्धर्वमि**ति सामान्यशब्दो लोक इह चामुत्र चेति शिवम् ।।
 </details>
 </details>
 
@@ -1394,6 +1363,11 @@ Here ends the Chapter Thirty-two of the Nāṭyaśāstra, which treats of the Dh
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
+
+२२-२३ ।।
+
+इति माहेश्वराभिनवगुप्ताचार्यविरचितायां नाट्यवेदवृत्तावभिनवभारत्यां  
+गुणविवेकाध्यायस् त्रयस्त्रिंशः ।।
 
 ३३ ।।
 </details>

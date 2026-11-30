@@ -1414,9 +1414,7 @@ title = "२९ ततातोद्यविधानम्"
 [^p079_m_3]आरोही चावरोही च [^p079_m_4]स्थायिसञ्चारिणौ तथा ।  
 वर्णाश्चत्वार एवैते [^p079_m_5]ह्यलङ्कारास्तदाश्रयाः ।। १४ ।।
 
-[^p079_m_3]: **म**. अथ वर्णाः । आरोही
-
-    .......:
+[^p079_m_3]: **म**. अथ वर्णाः । आरोही …
 
 [^p079_m_4]: N: **ज**. स्थायी सञ्चार्यथापि च । **भ**. स्थायिसञ्चारिणः
 
@@ -4530,18 +4528,16 @@ Krama[^mg29_59_59]—when successive Kalās include one two, three; four, five, 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ७१ तिस्रस् तु</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तिस्रस् तु वृत्तयश् चित्रा दक्षिणा-वृत्ति-संज्ञिताः ।  
-वाद्य-गीतोभय-गुणा निर्दिष्टास्ता यथाक्रमम् ॥ ७१ ॥
+तिस्रस् तु वृत्तयश् चित्रा दक्षिणा-वृत्ति-संज्ञिताः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-तिस्रस्तु वृत्तयश्चित्रादक्षिणावृत्तिसंज्ञिताः ।  
-वाद्यगीतोभयगुणा निर्दिष्टास्ता यथाक्रमम् ।। ७१ ।।
+तिस्रस्तु वृत्तयश्चित्रादक्षिणावृत्तिसंज्ञिताः ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -4554,16 +4550,16 @@ Krama[^mg29_59_59]—when successive Kalās include one two, three; four, five, 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ७१ वाद्यगीतोभयगुणा</summary>
 
-*
+वाद्यगीतोभय-गुणा निर्दिष्टास्ता यथाक्रमम् ॥ ७१ ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-*[^p100_m_4]
+वाद्यगीतोभयगुणा निर्दिष्टास्ता यथाक्रमम् ।। ७१ ।।*[^p100_m_4]
 
 [^p100_m_4]: This verse in not read in (N). But (N) V.48 reads as: धातुभिः सह कर्तव्याः प्रयोगानामनुत्तरा । त्रिविधं । गीते कार्यं वाद्यं वीणासमुद्भवं तज्ज्ञैः ।। V.48 ab (N): V.72 cd (G.O.S) with ft. note 1-2(*P. 101). V. 48 cd(N): V. 76 ab(G.O.S.) (P.103).
 </details>
@@ -5599,7 +5595,7 @@ The Saṃghātaja strokes have the following varieties: two high, two low, low-h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दिङ्ग्ले गण-पति-पशु-पति-जम्बुक दिङ्ग्ले वर-भुज दिगिनिगि चा ।  
-तिति चादिनि निगिचा पशु-पति नितिचा ॥ ]
+तिति चादिनि निगिचा पशुपति नितिचा ॥ ]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -6899,7 +6895,7 @@ The Lalita relates to the Vyañjana Dhātus and is so called because of its grac
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तितिझलकुचझलदिगिनिगि गण-पति चा ।  
+तितिझलकुचझलदिगिनिगि गणपति चा ।  
 चलति क गणपति पशु-पति-सुर-पति चा ।
 </details>
 
@@ -10775,7 +10771,7 @@ The Pratiśuṣka[^mg29_112_112] is the Karaṇa which is played by means of one
 <details open><summary>विश्वास-प्रस्तुतिः - १४३ सकलैः सतलैर्</summary>
 
 सकलैः सतलैर् वाद्यं विस्तार-विद्ध-करण-संयुक्तम् ।  
-मार्गासारित-वाद्ये गुरु-लाघव-संचसयाच्चैव ॥ १४३ ॥
+मार्गासारित-वाद्ये गुरुलाघव-संचसयाच्चैव ॥ १४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

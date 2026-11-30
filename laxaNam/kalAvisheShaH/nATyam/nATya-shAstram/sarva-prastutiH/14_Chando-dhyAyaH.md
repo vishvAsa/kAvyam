@@ -624,8 +624,7 @@ The group of letters beginning with ‘ka’, are consonants. ka, kha, ga, gha, 
 <details open><summary>विश्वास-प्रस्तुतिः - ९ कखग3a</summary>
 
 कखग--3a  
-घङचछजझञटठडढणतथदधनपफबभमयरलवशषस-  
-हाः इति व्यञ्जन-वर्गाः ॥ ९
+घङचछजझञटठडढणतथदधनपफबभमयरलवशष-सहाः इति व्यञ्जन-वर्गाः ॥ ९
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -649,16 +648,14 @@ The group of letters beginning with ‘ka’, are consonants. ka, kha, ga, gha, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अष्टौ स्थानानि वर्णानामुरः कण्ठः शिरस्-तथा ।  
-जिह्वामूलं च दन्ताश् च नासिकोष्ठौ च तालु च ॥
+अष्टौ स्थानानि वर्णानामुरः कण्ठः शिरस्-तथा ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-[^p228_m_1]अष्टौ स्थानानि वर्णानामुरः कण्ठः शिरस्तथा ।  
-जिह्वामूलं च दन्ताश्च नासिकोष्ठौ च तालु च ।
+[^p228_m_1]अष्टौ स्थानानि वर्णानामुरः कण्ठः शिरस्तथा ।
 
 [^p228_m_1]: **भम**योर्विना सर्वासु मातृकासु --
 
@@ -694,14 +691,14 @@ The group of letters beginning with ‘ka’, are consonants. ka, kha, ga, gha, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-१०*
+जिह्वामूलं च दन्ताश् च नासिकोष्ठौ च तालु च ॥ १०*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-। १०*
+जिह्वामूलं च दन्ताश्च नासिकोष्ठौ च तालु च ।। १०*
 </details>
 </details>
 
@@ -1708,7 +1705,6 @@ The group of letters beginning with ‘ka’, are consonants. ka, kha, ga, gha, 
 <details><summary>मूलम्</summary>
 
 एवं नानार्थसंयुक्तैः [^p234_m_11]पादैर्वर्णविभूषितैः ।  
-  
 चतुर्भिस्तु भवेद्युक्तं[^p235_m_1] छन्दोवृत्ताभिधानवत्[^p235_m_2] ।। ४२
 
 [^p234_m_11]: **भ**--पदवर्ण **ड**-- पदैः ।
@@ -2947,7 +2943,6 @@ Metres have colours like white and the like.
 <details><summary>मूलम्</summary>
 
 शक्वरी द्व्यधिका [^p242_m_18]पञ्चत्रिका ज्ञेयातिशक्वरी ।  
-  
 एकाधिका तथाष्टिश्च द्व्यधिकात्यष्टिरुच्यते ।। ९४
 
 [^p242_m_18]: **म**--तस्यास्त्रिकाः पञ्चातिशक्वरी ।
@@ -3188,7 +3183,6 @@ Here ends Chapter XV of Bharata’s Nāṭyaśāstra, which treats of the Verbal
 <details><summary>मूलम्</summary>
 
 यत्रार्थस्य समाप्तिः [^p244_m_5]स्यात्स विराम इति स्मृतः ।  
-  
 [^p245_m_1]पादश्च पद्यतेर्धातोश्चतुर्भागः प्रकीर्तितः[^p245_m_2] ।। १०४
 
 [^p244_m_5]: **भ**--तु
@@ -3828,7 +3822,6 @@ Here ends Chapter XV of Bharata’s Nāṭyaśāstra, which treats of the Verbal
 <details><summary>मूलम्</summary>
 
 राश्यूनामार्धविषमां समासादभिनिर्दिशेत्[^p249_m_12] ।  
-  
 [^p250_m_1]समानां विषमाणां च संगुणय्य तथा स्फुटम्[^p250_m_2] ।। १२७
 
 [^p249_m_12]: **भ** --समासादपि निर्दिशेत् **ड**--समासादिति निर्दिशेत् ।
@@ -3922,7 +3915,6 @@ Here ends Chapter XV of Bharata’s Nāṭyaśāstra, which treats of the Verbal
 <details><summary>मूलम्</summary>
 
 जानीत समवृत्तानां संख्यां संक्षोपतस्तथा[^p250_m_11] ।  
-  
 [^p251_m_1]वृत्तार्धपरिमाणं तु छित्वार्धेन यथाक्रमम् ।। १३१
 
 [^p250_m_11]: **द** N--संख्या चाङ्गं समासतः **भ**-- व्याससंक्षेपतस्तथा ।
@@ -4031,7 +4023,7 @@ Here ends Chapter XV of Bharata’s Nāṭyaśāstra, which treats of the Verbal
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति भारतीये नाट्य-शास्त्रे वाचिकाभिनये  
-छन्दो विधानं नाम चतुर्-दशो ऽध्यायः ॥
+छन्दो विधानं नाम चतुर्-दशो ऽध्यायः ॥*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -4039,7 +4031,7 @@ Here ends Chapter XV of Bharata’s Nāṭyaśāstra, which treats of the Verbal
 <details><summary>मूलम्</summary>
 
 इति भारतीये नाट्यशास्त्रे वाचिकाभिनये  
-छन्दोविधानं नाम चतुर्दशोऽध्यायः[^p251_m_6] ।
+छन्दोविधानं नाम चतुर्दशोऽध्यायः[^p251_m_6] ।। *
 
 [^p251_m_6]: जादिबान्तेषु पञ्चदशोऽध्यायः **द**--श्लोकसंख्या आदितः २३७२ ।। *N.--वाचिकाभिनये छन्दोविधानं नामाध्यायः **पञ्चदशः** ।
 </details>
@@ -4053,18 +4045,5 @@ Here ends Chapter XV of Bharata’s Nāṭyaśāstra, which treats of the Verbal
 समाप्तिमगमत्
 
 [^p251_a_3]: **ख**--वृत्तौ ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-। *
 </details>
 </details>

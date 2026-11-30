@@ -295,35 +295,33 @@ title = "१३ कक्ष्यावृत्ति-धर्म्यभि
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-6आलोकश्चैव लोकश् च रसातलम् अथापि च ।  
-दैत्यनागालयाश्चैव गृहाणि भवनानि च ॥
+6आलोकश्चैव लोकश् च रसातलम् अथापि च ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-6आलोकश्चैव लोकश्च रसातलमथापि च ।  
-[^p198_m_10]दैत्यनागालयाश्चैव गृहाणि[^p198_m_11] भवनानि च[^p198_m_12] ॥
+6आलोकश्चैव लोकश्च रसातलमथापि च ।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+दैत्यनागालयाश्चैव गृहाणि भवनानि च ॥ ६*
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+[^p198_m_10]दैत्यनागालयाश्चैव गृहाणि[^p198_m_11] भवनानि च[^p198_m_12] ॥ ६*
 
 [^p198_m_10]: **ड**--दैत्यानामालयश्चैव
 
 [^p198_m_11]: **ड** --भुवनानि
 
 [^p198_m_12]: **भम**योः--भवनानि च । परिक्रमेण रङ्गस्य तथैवार्थवशेन च । बाह्यं वा--इत्यादि । *V.{(N): परिक्रमेण रङ्गस्य तथैवार्थवशेन च । द्वारं वा सन्निकृष्टं वा देशं समुपलक्षयेत् ॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-६*
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-६*
 </details>
 </details>
 
@@ -1010,7 +1008,7 @@ title = "१३ कक्ष्यावृत्ति-धर्म्यभि
 <details open><summary>विश्वास-प्रस्तुतिः - २९ रक्षोभूतपिशाचाश्</summary>
 
 रक्षो-भूत-पिशाचाश् च सर्वे हैमवताः स्मृताः ।  
-हेम-कूटे च गन्धर्वा विज्ञेयाः साप्सरो-गणाः ॥ २९
+हेमकूटे च गन्धर्वा विज्ञेयाः साप्सरो-गणाः ॥ २९
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1292,7 +1290,9 @@ Now [it is said] in this connexion (lit. there) that the Southern [countries] fa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राह--प्रवृत्तिरिति कस्मात् ?
+अत्राह--प्रवृत्तिरिति कस्मात् ?  
+उच्यते--5पृथिव्यां5a नानादेशवेष-भाषाचारा  
+वार्ताः ख्यापयतीति वृत्तिः प्रवृत्तिश् च निवेदने ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1308,34 +1308,16 @@ Now [it is said] in this connexion (lit. there) that the Southern [countries] fa
 
 <details><summary>मूलम्</summary>
 
-[^p205_m_3]अत्राह--प्रवृत्तिरिति कस्मात् ?
+[^p205_m_3]अत्राह--प्रवृत्तिरिति कस्मात् ? [^p205_m_4]उच्यते--5पृथिव्यां5a नाना[^p205_m_6]देशवेषभाषाचारा  
+वार्ताः ख्यापयतीति[^p205_m_7] वृत्तिः प्रवृत्तिश्च निवेदने ।
 
 [^p205_m_3]: **ड**, N--"अत्राह"--इति न दृश्यते
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-उच्यते--5पृथिव्यां5a नानादेशवेष-भाषाचारा  
-वार्ताः ख्यापयतीति वृत्तिः प्रवृत्तिश् च निवेदने ।  
-8 ।  
-अत्राह--यथा पृथिव्यां नानादेशाः
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-[^p205_m_4]उच्यते--5पृथिव्यां5a नाना[^p205_m_6]देशवेषभाषाचारा  
-वार्ताः ख्यापयतीति[^p205_m_7] वृत्तिः प्रवृत्तिश्च निवेदने ।8 । अत्राह--यथा पृथिव्यां [^p205_m_9]नानादेशाः
 
 [^p205_m_4]: **ड**--यथा पृथिव्या 5a--N-- पृथिव्यां नानादेशकृतान् वेषकृतान् [वार्ताः]स्थापयतीति प्रवृत्तिः
 
 [^p205_m_6]: **न**--देशकृतान् वेषकृतान्
 
 [^p205_m_7]: **ड**--वार्ताः प्रख्यापयन्तीति **म**--आख्यापयतीति 8 **म**--निवेदनम्
-
-[^p205_m_9]: **म**, N--बहवो ।
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -1366,23 +1348,56 @@ Now [it is said] in this connexion (lit. there) that the Southern [countries] fa
 
 <pb n="206"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३८ 8 अत्राहयथा</summary>
 
-सन्ति कथमासां चतुर्विधत्वमुपपन्नं,  
-समान-लक्षणश् चासां प्रयोगः ?
+8 । अत्राह--यथा पृथिव्यां नानादेशाः  
+सन्ति कथमासां चतुर्विधत्वमुपपन्नं, समान-लक्षणश् चासां प्रयोगः ? उच्यते--तत्तु  
+सत्यं, आसां समान-लक्षण-प्रयोगः ।  
+किं तु नाना-देश-वेष-भाषाचारो लोक इति  
+कृत्वा लोकानुमतेन वृत्ति-संश्रितस्य नाट्यस्य मया चतुर्विधत्वमभिहितं  
+भारत्यारभटी सात्त्वती कैशिकी चेति ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Manomohan Ghosh</summary>
+
+38-39. Kosala, Tosala[^mg14_7_7], Kaliṅga, Mosala[^mg14_8_8] and countries like Dramiḍa, Andhra, Mahā-vaiṇṇā[^mg14_9_9] and Vanavāsika which lie between the Southern Ocean and the Vindhya [mountain] are always to take to the Dākṣiṇātyā Local Usage[^mg14_10_10].
+
+[^mg14_7_7]: Aśoka’s Tosali.
+
+[^mg14_8_8]: Older name of Masulipaṭṭanam in Andhra.
+
+[^mg14_9_9]: Mahā-veṇṇā, a Skt. name of the Kṛṣṇa-veṇṇā river. The name indicates the attached river-valley.
+
+[^mg14_10_10]: Geographical names mentioned in this passage and the passages that follow, are mostly to be met with in the Purāṇas (sometimes with variant readings). For a discussion on the same see D.C. Sircar, ‘Text of the Puranic Lists of Peoples’ (IHQ. Vol. XXI. 1945, PP. 227-314).
+</details>
+
 <details><summary>मूलम्</summary>
 
-सन्ति [^p206_m_1]कथमासां चतुर्विधत्वमुपपन्नं[^p206_m_2], समानलक्षणश्चासां[^p206_m_3] प्रयोगः ?
+8 । अत्राह--यथा पृथिव्यां [^p205_m_9]नानादेशाः  
+सन्ति [^p206_m_1]कथमासां चतुर्विधत्वमुपपन्नं[^p206_m_2], समानलक्षणश्चासां[^p206_m_3] प्रयोगः ? [^p206_m_4]उच्यते--[^p206_m_5]तत्तु  
+सत्यं, आसां समानलक्षणप्रयोगः । किं तु नानादेशवेषभाषाचारो लोक इति  
+कृत्वा लोकानुमतेन वृत्तिसंश्रितस्य[^p206_m_6] नाट्यस्य मया [^p206_m_7]चतुर्विधत्वमभिहितं  
+[^p206_m_8]भारत्यारभटी सात्त्वती कैशिकी चेति ।। ३८ ।।
+
+[^p205_m_9]: **म**, N--बहवो ।
 
 [^p206_m_1]: **भ**--तदा **कथं** **ढ**--तथा कथमेषां
 
 [^p206_m_2]: **प**--समुपपन्नम्
 
 [^p206_m_3]: **ट**--लक्षणं चासां
+
+[^p206_m_4]: **म**, N--अत्रोच्यते एवमेतत्
+
+[^p206_m_5]: **प**--सत्यमेतत् **ट**--एवमेते
+
+[^p206_m_6]: **म**--वृत्तिं समाश्रितस्य प्रयोगस्य **ट**, N--संश्रितमस्य मया **ड**--लोकानुमतेऽनुवृत्तिसंश्रितस्य
+
+[^p206_m_7]: **म**--चतुष्टयमुपपादितं
+
+[^p206_m_8]: **म**--भारतीयसात्वत्यारभटीकैशिकीवृत्तिसंश्रितेषु प्रयोगेषु देशा अभिरताः **ड**--भारतीसात्वतीकैशिक्यारभटीवृत्ति संश्रितेष्वमीषु प्रयोगेष्बभिरता देशाः ।
 
 > **पाठान्तरम् (पु. 206, 1)**: **क**--अस्यैषा
 
@@ -1418,72 +1433,11 @@ Now [it is said] in this connexion (lit. there) that the Southern [countries] fa
 कर्तव्यः पूर्वरङ्गस्तु" इति पूर्वरङ्गस्य प्रयोगस्य गर्भाधानीयस्थानीय इत्युक्तम् ।
 
 तत्रैवाभ्युपगमपूर्वकमुत्तरमाह ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-उच्यते--तत्तु  
-सत्यं, आसां समान-लक्षण-प्रयोगः ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-[^p206_m_4]उच्यते--[^p206_m_5]तत्तु  
-सत्यं, आसां समानलक्षणप्रयोगः ।
-
-[^p206_m_4]: **म**, N--अत्रोच्यते एवमेतत्
-
-[^p206_m_5]: **प**--सत्यमेतत् **ट**--एवमेते
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
 
 **3तत्तु** **सत्य**मित्यादिना वेषादीनामित्यन्तेन  
 अभ्युपगमदेशादिशब्देन प्रवृत्तिमभिदधता ।
 
 **आसा**मिति व्याख्यातम् ।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः - ३८ किं तु</summary>
-
-किं तु नानादेश-वेष-भाषाचारो लोक इति  
-कृत्वा लोकानुमतेन वृत्ति-संश्रितस्य नाट्यस्य मया चतुर्विधत्वमभिहितं  
-भारत्यारभटी सात्त्वती कैशिकी चेति ॥ ३८ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Manomohan Ghosh</summary>
-
-38-39. Kosala, Tosala[^mg14_7_7], Kaliṅga, Mosala[^mg14_8_8] and countries like Dramiḍa, Andhra, Mahā-vaiṇṇā[^mg14_9_9] and Vanavāsika which lie between the Southern Ocean and the Vindhya [mountain] are always to take to the Dākṣiṇātyā Local Usage[^mg14_10_10].
-
-[^mg14_7_7]: Aśoka’s Tosali.
-
-[^mg14_8_8]: Older name of Masulipaṭṭanam in Andhra.
-
-[^mg14_9_9]: Mahā-veṇṇā, a Skt. name of the Kṛṣṇa-veṇṇā river. The name indicates the attached river-valley.
-
-[^mg14_10_10]: Geographical names mentioned in this passage and the passages that follow, are mostly to be met with in the Purāṇas (sometimes with variant readings). For a discussion on the same see D.C. Sircar, ‘Text of the Puranic Lists of Peoples’ (IHQ. Vol. XXI. 1945, PP. 227-314).
-</details>
-
-<details><summary>मूलम्</summary>
-
-किं तु नानादेशवेषभाषाचारो लोक इति  
-कृत्वा लोकानुमतेन वृत्तिसंश्रितस्य[^p206_m_6] नाट्यस्य मया [^p206_m_7]चतुर्विधत्वमभिहितं  
-[^p206_m_8]भारत्यारभटी सात्त्वती कैशिकी चेति ।। ३८ ।।
-
-[^p206_m_6]: **म**--वृत्तिं समाश्रितस्य प्रयोगस्य **ट**, N--संश्रितमस्य मया **ड**--लोकानुमतेऽनुवृत्तिसंश्रितस्य
-
-[^p206_m_7]: **म**--चतुष्टयमुपपादितं
-
-[^p206_m_8]: **म**--भारतीयसात्वत्यारभटीकैशिकीवृत्तिसंश्रितेषु प्रयोगेषु देशा अभिरताः **ड**--भारतीसात्वतीकैशिक्यारभटीवृत्ति संश्रितेष्वमीषु प्रयोगेष्बभिरता देशाः ।
-</details>
-
-<details><summary>अभिनवगुप्तः</summary>
 
 4**किंत्वि**त्यादिनोत्तरमाह ।
 
@@ -1593,25 +1547,11 @@ Now [it is said] in this connexion (lit. there) that the Southern [countries] fa
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-तद्यथा--
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-तद्यथा[^p207_m_6]--
-
-[^p207_m_6]: **ट**--यथा
-</details>
-</details>
-
 <pb n="208"/>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ३९ महेन्द्रो मलयः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३९ तद्यथा</summary>
 
+तद्यथा--  
 महेन्द्रो मलयः सह्यो मेकलः पालमञ्जरः ।  
 एतेषु संश्रिता देशास् ते ज्ञेया दक्षिणापथाः ॥ ३९
 </details>
@@ -1620,9 +1560,12 @@ Now [it is said] in this connexion (lit. there) that the Southern [countries] fa
 
 <details><summary>मूलम्</summary>
 
-महेन्द्रो मलयः सह्यो [^p207_m_7]मेकलः पालमञ्जरः[^p207_m_8] ।  
+तद्यथा[^p207_m_6]--  
   
+महेन्द्रो मलयः सह्यो [^p207_m_7]मेकलः पालमञ्जरः[^p207_m_8] ।  
 एतेषु संश्रिता देशास्ते ज्ञेया दक्षिणापथाः[^p208_m_1] ।। ३९
+
+[^p207_m_6]: **ट**--यथा
 
 [^p207_m_7]: **ड**--मेखलः **न**--मेलकः
 
@@ -1985,7 +1928,6 @@ Now [it is said] in this connexion (lit. there) that the Southern [countries] fa
 <details><summary>मूलम्</summary>
 
 हिमवत्संश्रिता ये तु[^p209_m_15] गङ्गायाश्चोत्तरां दिशम्[^p209_m_16] ।  
-  
 [^p210_m_1]ये श्रिता वै जनपदास्तेषु पाञ्चालमध्यमा ।। ५०
 
 [^p209_m_15]: **ट**--च
@@ -2766,7 +2708,6 @@ Now [it is said] in this connexion (lit. there) that the Southern [countries] fa
 <details><summary>मूलम्</summary>
 
 [^p215_m_4]स्वरालङ्कारसंयुक्त[^p215_m_5]मस्वस्थपुरुषाश्रयम् ।  
-  
 यदीदृशं भवेन्नाट्यं नाट्यधर्मी तु सा स्मृता ।। ७४
 
 [^p215_m_4]: **द**--सर्वालङ्कार
@@ -2909,20 +2850,16 @@ Here ends Chapter XIV of Bharata’s Nāṭyaśāstra, which treats of the Zones
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यागम्या प्रमदा भूत्वा गम्या भूमिषु युज्यते ।  
-गम्या भूमिष्वगम्या वा नाट्य-धर्मी तु सा स्मृता ॥
+यागम्या प्रमदा भूत्वा गम्या भूमिषु युज्यते ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-यागम्या प्रमदा भूत्वा गम्या भूमिषु युज्यते[^p217_m_1] ।  
-गम्या भूमिष्वगम्या वा नाट्यधर्मी तु[^p217_m_2] सा स्मृता ।।
+यागम्या प्रमदा भूत्वा गम्या भूमिषु युज्यते[^p217_m_1] ।
 
 [^p217_m_1]: **न**--योज्यते
-
-[^p217_m_2]: **प**--च
 
 > **पाठान्तरम् (पु. 217, *)**: after v ७९, 'N' has: शैलयानविमानानि चर्मवर्मायुधध्वजाः । मूर्तिमन्तः प्रयुज्यन्ते नाट्यधर्मी तु सा स्मृता ।। ६५ ।। 卐 after v ८०, 'N' has: आसन्रोक्तं च यदवाक्यं न श्रृणवन्ति परस्परम् । अनुक्तं श्रूयते यच्च नाट्यधर्मी तु सा स्मृता ।। ६७ ।।
 </details>
@@ -2937,33 +2874,31 @@ Here ends Chapter XIV of Bharata’s Nāṭyaśāstra, which treats of the Zones
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-७९*
+गम्या भूमिष्वगम्या वा नाट्य-धर्मी तु सा स्मृता ॥ ७९*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-७९*
+गम्या भूमिष्वगम्या वा नाट्यधर्मी तु[^p217_m_2] सा स्मृता ।। ७९*
+
+[^p217_m_2]: **प**--च
 </details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ललितैर् अङ्ग-विन्यासैस् तथोत्क्षिप्त-पद-क्रमैः ।  
-नृत्यते गम्यते चापि नाट्य-धर्मी तु सा स्मृता ॥
+ललितैर् अङ्ग-विन्यासैस् तथोत्क्षिप्त-पद-क्रमैः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-[^p217_m_3]ललितैरङ्गविन्यासैस्तथोत्क्षिप्तपदक्रमैः ।  
-नृत्यते गम्यते [^p217_m_4]चापि नाट्यधर्मी तु सा स्मृता ।।
+[^p217_m_3]ललितैरङ्गविन्यासैस्तथोत्क्षिप्तपदक्रमैः ।
 
 [^p217_m_3]: **ट**--यश्चाङ्गहारविन्यासैः
-
-[^p217_m_4]: **म**--चैव **ड**--यच्च
 </details>
 
 <details><summary>अभिनवगुप्तः</summary>
@@ -2976,21 +2911,26 @@ Here ends Chapter XIV of Bharata’s Nāṭyaśāstra, which treats of the Zones
 
 **च** शब्द  
 इवशब्दार्थः ।
-
-नृत्यत इव यद्गम्यते नृत्तसदृशी विशाखा सा या गतिरित्यर्थः, तद्भावे लटौ ।
 </details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-८०卐
+नृत्यते गम्यते चापि नाट्य-धर्मी तु सा स्मृता ॥ ८०卐
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-८०卐
+नृत्यते गम्यते [^p217_m_4]चापि नाट्यधर्मी तु सा स्मृता ।। ८०卐
+
+[^p217_m_4]: **म**--चैव **ड**--यच्च
+</details>
+
+<details><summary>अभिनवगुप्तः</summary>
+
+नृत्यत इव यद्गम्यते नृत्तसदृशी विशाखा सा या गतिरित्यर्थः, तद्भावे लटौ ।
 </details>
 </details>
 
@@ -3086,7 +3026,6 @@ Here ends Chapter XIV of Bharata’s Nāṭyaśāstra, which treats of the Zones
 <details><summary>मूलम्</summary>
 
 नाट्यधर्मीप्रवृत्तं हि सदा नाट्यं प्रयोजयेत् ।  
-  
 न ह्यङ्गाभिनयात्किञ्चिदृते[^p218_m_1] रागः[^p218_m_2] प्रवर्तते ।। ८४
 
 [^p218_m_1]: **म**--किंचिद्विना
@@ -3192,7 +3131,6 @@ Here ends Chapter XIV of Bharata’s Nāṭyaśāstra, which treats of the Zones
 <details><summary>मूलम्</summary>
 
 [^p218_m_7]उक्तो मयेहाभिनयो यथावच्छाखाकृतो यस्तु कृतोऽङ्गहारैः ।  
-  
 [^p219_m_1]पुनश्च वाक्याभिनयं [^p219_m_2]यथावद्वक्ष्ये स्वरव्यञ्जनवर्णयुक्तम् ।। ८७
 
 [^p218_m_7]: N--उक्तो मयाङ्गाभिनयो 卐 गुणाः लक्षणानि च .....चेष्टा वर्तनारूपाः-- मधूसूदनी
