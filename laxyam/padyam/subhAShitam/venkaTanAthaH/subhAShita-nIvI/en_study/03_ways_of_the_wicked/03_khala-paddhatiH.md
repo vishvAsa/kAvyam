@@ -228,7 +228,7 @@ Another meaning: This verse also refers to a snake. It swallows air, but emits p
 
 किञ्चिद् अपि अनुकूलम् अकुर्वतां दीनैः बाधितैः ‘अतिक्रूरो ऽयं पीडयति’ इति आक्रुष्ट-गुण-कर्मणां नष्ट-सत्त्व-गुणानां दर्शन-स्पर्शनादिकम् अघाय दुःखाय। अर्थान्तरं प्रतीयते। अकिञ्चित्कारिणां किञ्चिद् अपि कर्म अकुर्वताम् इष्टमरणेन बन्धुभिः आक्रुष्ट-गुण-कर्मणाम् उच्चैरुक्त-सद्-गुण-कर्मणां गत-सत्त्वानां गत-जीवानां शवानां दर्शन-स्पर्शनादिकम् अघाय अशुचित्वाय केवलम्। न किञ्चित् फलं ततः प्राप्यत इत्य् अर्थः।
 
-Those persons who do not perform even a single good deed, do not possess even a modicum of goodness in them and who, through their words and actions, cause others to cry out, “This cruel man is tormenting (us)” [[are |]]should be strictly avoided; even seeing or touching them leads to sin.
+Those persons who do not perform even a single good deed, do not possess even a modicum of goodness in them and who, through their words and actions, cause others to cry out, “This cruel man is tormenting (us)” [[are should|should]] be strictly avoided; even seeing or touching them leads to sin.
 
 [^89_78]: Amarakośa 1.1.145
 
@@ -236,7 +236,7 @@ Those persons who do not perform even a single good deed, do not possess even a 
 
 Another meaning: When a person, who may not have committed even the smallest sin, dies, his relatives and friends sing his praises and lament his demise. But when the soul has left a body, it is considered a sin to see or touch the corpse. The implication is that the body is of no further use.
 
-(Note: Even when he is alive, seeing or associating with a wicked man is a sin. Where a good man is concerned, seeing or [[his |]]touching his corpse alone construes a sin.)
+(Note: Even when he is alive, seeing or associating with a wicked man is a sin. Where a good man is concerned, seeing or [[his touching|touching]] his corpse alone construes a sin.)
 
 अधिकोन्नतैर् अपि सुदारुणान्वितैः  
 असकृद् भ्रमत् पशुगणाङ्घ्रि-पीडितैः।  

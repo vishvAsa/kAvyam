@@ -1,5 +1,6 @@
 +++
 title = "4. Ways of the Virtuous — Overview"
+proofreader = ["Gemini 4 Hydrogen"]
 +++
 
 
@@ -9,7 +10,7 @@ title = "4. Ways of the Virtuous — Overview"
 
 In the second section of the Subhāṣitanīvī, Vedāntadeśika portrays the positive traits of mankind, ranging from nobility or greatness (mahattva) to inquiry (parīkṣaṇa). As if to emphasise the point that humanity generally encourages positive qualities over negative traits, he has devoted seven paddhatis for this section. In all that Deśika wrote and practised, he believed in the eschewal of faults and inclusion of virtues.
 
-The sixth paddhati, named Mahāpuruṣa-paddhati, stresses the need for acquiring the right type of knowledge, citing the examples of noble and great men (mahāpuruṣas) who functionas role-models for the rest of the society. In a way, this first paddhati of the ‘virtue-group’ is a counter-balance to the first paddhati of the text, viz. Anipuṇapaddhati, which deals with ignoramuses.
+The sixth paddhati, named Mahāpuruṣa-paddhati, stresses the need for acquiring the right type of knowledge, citing the examples of noble and great men (mahāpuruṣas) who function as role-models for the rest of the society. In a way, this first paddhati of the ‘virtue-group’ is a counter-balance to the first paddhati of the text, viz. [[Anipuṇapaddhati|Anipuṇa-paddhati]], which deals with ignoramuses.
 
 Possessing the right type of knowledge, great men become objects of veneration and acquire great strength of character, an intuitive sense of balance and aplomb in the midst of adversity, all of which are qualities to emulate.
 

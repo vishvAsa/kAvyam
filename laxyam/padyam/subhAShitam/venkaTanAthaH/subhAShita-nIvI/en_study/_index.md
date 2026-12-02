@@ -1,5 +1,6 @@
 +++
 title = "+English Study (Narakesarīyam)"
+proofreader = ["Gemini 4 Hydrogen"]
 +++
 
 ## Details
