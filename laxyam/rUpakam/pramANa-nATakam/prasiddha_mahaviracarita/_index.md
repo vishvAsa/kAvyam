@@ -1,0 +1,4 @@
++++
+title = "+महावीरचरित"
+unicode_script = "devanagari"
++++
