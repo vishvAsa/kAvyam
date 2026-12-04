@@ -8,3 +8,8 @@ unicode_script = "devanagari"
 
 Chando Nushasana By Hemachandra Suri Commentary Chandascudamani Paryaya Edited By H D Velankar Sanskrit Prakrit Apabhramsa Bombay 1961 Singhi Jain Shastra Shiks; ed. H. D. Velankar; Singhi Jain Series; Singhi Jain Shastra Shikshapith, Bharatiya Vidya Bhavan; 1961 ([Pramāṇa (`in.vedanga.chanda.jaina-bauddha.chandonusasana`)](https://indike.org/pramana/in.vedanga.chanda.jaina-bauddha.chandonusasana), Scan of a printed edition hosted by the Internet Archive (archive.org); the ancient text is in the public domain; the edition's own matter (introduction, notes) may be under copyright — shown with attribution).
 </details>
+
+<details><summary>छन्दश्चूडामणि - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+Chando Nushasana By Hemachandra Suri Commentary Chandascudamani Paryaya Edited By H D Velankar Sanskrit Prakrit Apabhramsa Bombay 1961 Singhi Jain Shastra Shiks; ed. H. D. Velankar; Singhi Jain Series; Singhi Jain Shastra Shikshapith; 1961 ([Pramāṇa (`in.vedanga.chanda.jaina-bauddha.chandonusasana!svopajna`)](https://indike.org/pramana/in.vedanga.chanda.jaina-bauddha.chandonusasana!svopajna), Scan of a printed edition hosted by the Internet Archive (archive.org); the ancient text is in the public domain; the edition's own matter (introduction, notes) may be under copyright — shown with attribution).
+</details>
