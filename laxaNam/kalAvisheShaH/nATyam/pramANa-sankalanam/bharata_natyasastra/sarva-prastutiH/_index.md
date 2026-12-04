@@ -13,3 +13,8 @@ Proofread by Yeshayah Finkelstein. Nagar, R.S., Joshi, K.L., and Vedalankar, M.A
 
 श्रीनान्य-भूपाल-प्रणीतम् भरतभाष्यम् द्वितीयः खण्डः; ed. Chaitanya P. Desai; Indira Kala Sangit Vishwavidyalaya Granthamala; Indira Kala Sangit Vishwavidyalaya; 1976 ([Pramāṇa (`in.art.natya.bharata.natyasastra!nanyadeva`)](https://indike.org/pramana/in.art.natya.bharata.natyasastra!nanyadeva), Scan of a printed edition hosted by the Internet Archive (archive.org); the ancient text is in the public domain; the edition's own matter (introduction, notes) may be under copyright — shown with attribution).
 </details>
+
+<details><summary>अभिनवगुप्तः (अभिनवभारती) - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+ed. K. S. Ramaswami Shastri, Oriental Institute, Baroda, 1934–1956 ([Pramāṇa (`in.art.natya.bharata.natyasastra!abhinavabharati`)](https://indike.org/pramana/in.art.natya.bharata.natyasastra!abhinavabharati), Muktabodha Indological Research Institute, CC BY-NC 4.0; included with the Institute's permission (non-commercial, unaltered, credited)).
+</details>
