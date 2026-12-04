@@ -1,0 +1,10 @@
++++
+title = "+Die Hymnen des Rigveda, Bd. I: Metrische und textgeschichtliche Prolegomena"
+unicode_script = "devanagari"
++++
+
+
+<details><summary>Die Hymnen des Rigveda, Bd. I: Metrische und textgeschichtliche Prolegomena - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+Berlin: W. Hertz, 1888; scan on archive.org, OCR Gemini 3.1 Flash Lite; chapters and sections by Gemini 3.8 Flash ([Pramāṇa (`ins.literature.oldenberg-1888`)](https://indike.org/pramana/ins.literature.oldenberg-1888), Public domain in India: every author died before 1966 (Hermann Oldenberg †1920); published before 1931: public domain in the US).
+</details>
