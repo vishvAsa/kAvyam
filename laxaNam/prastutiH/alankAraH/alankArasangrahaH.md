@@ -7,6 +7,252 @@ sub-domain = "अलङ्कारशास्त्रम्"
 source_url = "https://www.ebharatisampat.in/read_chapter.php?bookid=MjYwODgzMTUxNjA2MTUy"
 
 +++
+## Introduction
+
+Alaṅkāra Saṅgraha of Amṛtānandayogin, a work dealing with all the aspects of Rhetoric, is now presented to the public for the first time in original Sanskrit. All the manuscript copies of this work available in different places are only fragments of the text containing a few chapters here and there, most of them containing chapters from 1 to 5 or 6. These manuscript copies are found deposited in various manuscript libraries all over India. It is said that Alaṅkāra Saṅgraha with an English translation was printed at Calcutta in 1887. Late M. Krishnamachariar stated that the above Calcutta publication consisted of only the first five chapters.[^iii_1] The manuscripts bearing the numbers 12794 and R. 2486 of the Government Oriental Manuscripts Library with the title Alaṅkāra Saṅgraha contain five and four chapters respectively. The five chapters of the former and the four of the latter put together make the nine chapters of the text, as the first five are from 1 to 5 and the other from 6 to 9. There is a manuscript in the Madras University Library containing ten chapters, but certain portions in 9th and 10th are missing in it. The Adyar Library manuscripts contain eleven chapters in all, but the last one is badly damaged and the matter could not be made out. A manuscript of the Gautami Library of Rajahmundry is said to contain nine chapters. Our Manuscript bearing the number 6280 of the S. V. O. Institute contains eleven chapters. This manuscript appears to contain the matter copied from the manuscripts available at Madras. A palm-leaf manuscript copy is also available in our S. V. O. Institute with the No. 6094 and it [[contins|contains]] only the first five chapters. The manuscript copy with the No. 6280 of our S. V. O. Institute contains the following chapters:
+
+1. वर्ण-गण-विचारः
+2. [[3og, diffida:|??]]
+3. रस-निर्णयः
+4. नेतृ-भेद-विचारः
+5. अलङ्कार-निर्णयः
+6. दोष-निर्णयः
+7. सन्ध्यङ्ग-निरूपणम्
+8. वृत्ति-निरूपणम्
+9. रूपक-निरूपणम्
+10. नाट्यालङ्कार-निरूपणम्
+11. चाटु-प्रबन्ध-लक्षणम्
+
+[^iii_1]: *History of Classical Sanskrit Literature* by M. Krishnamachariar, Page 767, Footnote.
+
+### Significance of the Alaṅkāra Saṅgraha
+
+Works on Alaṅkāra Śāstra generally deal with the technics of the Kāvyas of the Śravya type, the technics being Alaṅkāra, Guṇa, Doṣa, Vṛtti, Rasa etc., while Daśarūpaka provided the technics of Drama, the Dṛśya type of kāvya. Our author, Amṛtānandayogin, observing the eye to be a quicker route to the brain than the ear, has furnished information on Dramaturgy along with other topics of rhetoric. He has gathered the subject matter from various sources where they are limited and made the Alaṅkāra Saṅgraha a work of unique nature. Befitting the title, the Alaṅkāra Saṅgraha represents a concise compendium of all the writings on poetics and dramaturgy down to its times. Alaṅkāra Saṅgraha stands on a par with the standard texts such as Sāhitya Darpaṇa and Pratāparudrīya which furnish the technics of both the Śravya and Dṛśya types, but still it contains some more information on the qualities of the Sanskrit Alphabet and gaṇas of prosody — an important factor to be noted by all poets in their compositions. It also furnishes information about the varieties of poets according to their tastes in poetry and Literature. A chapter called Cāṭuprabandha-lakṣaṇa is also added in the end. These Cāṭuprabandhas might have been well appreciated by the literati of his time, their theme being mainly the praise of patrons or favourite deities.
+
+In treating of Dramaturgy, the author deals with the subject in a manner similar to the Sāhitya Darpaṇa, describing the Uparūpakas and Nāṭyālaṅkāras. Slight changes in names are seen in certain types of Uparūpakas when compared to the Sāhitya Darpaṇa. Most of the matter relating to Dramaturgy appears to be drafted from the Daśarūpaka and Nāṭya Śāstra. He quotes Kohala, the ancient author on Dramaturgy — `स्थाने प्रहसनस्याथ भागम् अप्य् आह कोहलः` — and none else. He gives illustrations from Rudraṭa, Dhanañjaya and quotes a verse from Dhvanyāloka, `यद्-वचनाहित` etc. and also verses of Dhanika such as `रति-क्रीडा-द्यूते` etc.
+
+Alaṅkāra Saṅgraha gives the names of the Rūpakas and Uparūpakas and gives the names of dramas containing acts up to ten:
+
+> [[मारीचवचनं|मारीच-वञ्चनं]] नाम पञ्चाङ्कं परिकीर्तितम् ।  
+> वेणी-संहार-संज्ञं तु षड्-अङ्कं नाटकं मतम् ॥  
+> शाकुन्तलं तु सप्ताङ्कम् अष्टाङ्कं नल-विक्रमम् ।  
+> देवी-परिणयाख्यानं नवाङ्कं परिकीर्तितम् ॥  
+> बाल-रामायणं नाम दशाङ्कं परिकीर्तितम् ॥  
+> *(Page 111, Alaṅkāra Saṅgraha)*
+
+Similarly for Uparūpakas as in Sāhitya Darpaṇa the names of all except Nāṭikā and Saṭṭikā are given.
+
+Troṭakam:
+
+> सप्ताङ्कं स्तम्भित-रम्भस् त्व् अष्टाङ्कं मदन-रेखा ।  
+> मेनका-नहुषाख्यं स्यान् [[नवाकं|नवाङ्कं]] परिकीर्तितम् ॥  
+> प्रकीर्त्यते परं प्राज्ञैः पञ्चाङ्कं विक्रमोर्वशी ॥  
+> *(Page 124, Alaṅkāra Saṅgraha)*
+
+[[Preikhanam|Preṅkhaṇam]] — वालि-वधम् (`निदर्शनम् इह ज्ञेयं वस्तु वालि-वधादिकम् ।` p. 124). Goṣṭhī — रैवत-मदनिकम्, [[Bhāyika|Bhāṇikā]] — काम-दत्ता. For Sallāpakam our author gives [[कनकबती- माधवम्|कनकवती-माधवम्]], while S.D. gives माया-कापालिकम्, and Kanakavatī for Śilpakam. Prasthānakam — शृङ्गार-तिलकम्; Kāvyam — यादवोदयः; Hallīśakam — केलि-रैवतकम्; [[Rācakam|Rāsakam]] — मेनकाद्विजम् while S.D. quotes मेनका-हितम्; Śrī Gaditam — क्रीडा-रसातलम्; Lāsikā — वीणावती, which S.D. names as Vilāsikā and says that it is read as विनायिका also and that it may be included in Durmallikā; Durmallī — बिन्दुमती; Nāṭyarāsakam — विलासवती.
+
+[[Piv]] More than the subject-matter furnished in S.D., Alaṅkāra Saṅgraha gives some elements of Pūrvaraṅga and five varieties of [[gapḍam|gaṇḍam]], a significant feature, of course the matter being adapted from Nāṭya Śāstra and other texts.
+
+Alaṅkāra Saṅgraha, though small without any discussions on the topics, is a fountain of Alaṅkāra Śāstra in its essentials and furnishes the students a fund of knowledge. The value of the treatise is enhanced by the fact that it quotes numerous verses as illustrations composed by eminent authors, sometimes from works such as [[Maricha Vañchana|Marīca Vañcana]], Vālivadha, Udāttarāghava, Nalavijaya, and Devīpariṇaya which were in vogue in those times but are no longer extant. It appears from the selection of his examples from different texts that the author must have been a versatile scholar, well acquainted with most of the eminent works in his days.
+
+### The Author, His Time and Works — His Date
+
+The author Amṛtānandayogin states in the introduction that he wrote the book Alaṅkāra Saṅgraha at the instance of Manva Bhūpa.[^v_1] Excepting the praise of his patron Manva, the author has not furnished any further personal details.[^v_2] Nowhere in the text did he mention his place and parentage. Being a philosopher, which is inferred from the name itself, he might not have furnished his personal details. As for the date of this work Alaṅkāra Saṅgraha, M. Krishnamachariar has stated in his *History of Classical Sanskrit Literature* that king Manva Bhūpa, son of Bhakti Bhūpa, probably lived about 1250 A.D.[^v_3] Amṛtānandayogin, being a contemporary of the king, may also be assigned to the same period. King Manva is said to be a devotee of Śiva [[aud|and]] in some texts the reading says that he is a devotee of Jina.[^v_4]
+
+[^v_1]: Page 105, lines 13–19.
+[^v_2]: Page 119, lines 18–21, verses 92–109.
+[^v_3]: "Amṛtānandayogin's Alaṅkāra Saṅgraha in 10 chapters is an extensive work written at the instance of King Manva, son of Bhakti Bhūpati who probably lived about 1280 A.D." (Page 767, *Classical Skt. Literature*).
+[^v_4]: Page 1, Alaṅkāra Saṅgraha.
+
+Some other facts prove that he is not later than 1400 A.D. Gaurana, the author of Lakṣaṇa Dīpikā, otherwise known as Prabandha Dīpikā, a work on Rhetoric in Sanskrit, quotes from Alaṅkāra Saṅgraha.[^v_5] Gaurana is said to be the son of Ayalumantrin, brother of Potana, the minister of Siṅgabhūpāla who lived about 1400 A.D. Lakṣaṇa Dīpikā is found in two versions in both of which the author's name is the same; but in one which is known as Prabandha Dīpikā and Padārtha Dīpikā the author states in the introduction that he is the son of Ayamaprabhu, brother of Mitarāja, the able minister of Siṅgaya Mādhava of Recharla family; in the other which is known as Lakṣaṇa Dīpikā, he is said to be the son of Ayalumantrin, brother of Potana, the minister.[^v_6] But both may be identical as Mitarāja may be a scribal mistake for Potarāja. So Amṛtānandayogin must have flourished before him.
+
+[^v_5]: `न प्रतापि भया सौख्य-मरणं [[शता पकृत् । पवर्ग|??]] इत्य् अलङ्कार-सङ्ग्रहे` — *Descriptive Catalogue of the Skt. Mss.*, Govt. Ori. Mss. Library, Madras, Vol. XXII Rhetoric, Page 8695.
+[^v_6]: > [[Zerdajandiaquierz: mansfer amudez: 11|??]]  
+> आसीत् तस्य महामात्यः स्वामि-कार्य-धुरंधरः ।  
+> मितराज इति ख्यातस् [[राजनीति|राज-नीति-]]युगन्धरः ॥  
+> मन्त्रि-चूडामणेस् तस्य सोदरस्यायम-प्रभोः ।  
+> गौरनार्य इति ख्यातस् तनयो नय-कोविदः ॥  
+> पदार्थ-दीपिका सेयं भाति लक्षण-दीपिका ॥  
+*(Page 8693, Descriptive Catalogue, Vol. XXII Rhetoric, of the Govt. Ori. Mss. Library, Madras).*
+
+Certain portions of a Telugu text on Rhetoric, called Kāvyālaṅkāracūḍāmaṇi, appear to have been based on the Alaṅkāra Saṅgraha. The former is a book of the early years of the 15th century. Amṛtānandayogin, therefore, can be placed anterior to that date.
+
+In one of the inscriptions in Nuzvid Taluk of Krishna Dt., the name of a king named Manva Bhūpa is found, and is said [[Pvi]] to have flourished about the 13th century. There are no details in the inscription to prove the identity of the two Manva Bhūpas.
+
+Amṛtānandayogin gives verses as illustrations which belong to Dhanika and certain portions of the work dealing with Dramaturgy are identical with Daśarūpaka. So he may be placed after [[Dhauika|Dhanika]]. Some of his examples are the same as those found in the Kāvyaprakāśa of the 12th century. In view of the [[obove|above]], Amṛtānandayogin may be assigned to the 13th century.
+
+The name Amṛtānanda is familiar and is found in other books. There are two others by the same [[game|name]]: one, the author of the commentary Yoginīhṛdayadīpa on Yoginīhṛdaya, a Tantric Text, and the other, the author of [[Sattrimṣat Tatva-Sandoha|Ṣaṭtriṃśat Tattva-Sandoha]], a philosophical work. Neither of these has mentioned the Alaṅkāra Saṅgraha or Manva Bhūpa for identification. Hence our author Amṛtānandayogin may be different from them.
+
+Amṛtānandayogin appears to be an Andhra. At the end of each chapter of the text, a verse is added, specially composed in praise of the dedicatee Manva Bhūpa. This practice is mostly observed by the poets of Āndhradeśa in their works. And there are a few texts in Sanskrit such as Pratāparudrīya, which are also by the Āndhras.
+
+### The Treatment of the Matter in Alaṅkāra Saṅgraha
+
+Our author Amṛtānandayogin has stated in the introductory verses that he composed this work at the instance of Manva [[Bnupa|Bhūpa]], a devotee of Śiva. In some palm-leaf manuscripts [[Mauva|Manva]] is said to be `जिन-पादाब्ज-[[षद् पदः|षट्-पदः]]`, and in others as `शिव-पादाब्ज-षट्-पदः`. So some [[bold|hold]] that he was a Jain according to the [[previons|previous]] reading. Most of the texts have the latter reading. It is stated that king Manva requested the scholar Amṛtānandayogin to furnish the world with a complete work, comprising all the topics of Rhetoric for the benefit of the scholars. Accordingly Amṛtānandayogin gathered the [[Pvii]] necessary and valuable information from various texts on the topics needed to make the work a Sarvālaṅkārasaṅgraha. Not going into the details and discussions on the topics, he has furnished very valuable information dividing the subject matter into the following eleven chapters.
+
+**Chapter 1:** This begins with a few introductory lines to make the readers acquainted with the dedicatee Manva Bhūpa and his request for the composition of this work. Then Amṛtānanda deals with the definition of kāvya[^vii_1] which is closer to Mammaṭa's definition, the qualities good and bad of all the letters of the Sanskrit Alphabet, and of all the [[gapas|gaṇas]] of Prosody. Works like Chandassāra have dealt with such topics, but not so thoroughly as was done here. A knowledge of the qualities of the letters [[aud|and]] gaṇas is quite essential for a good poet and so richly deserves description in a work of Alaṅkāra Śāstra.
+
+[^vii_1]: > तान्य् एव (वाक्यानि) कवि-क्लृप्तानि सार्थानि स-रसानि च ।  
+> सालङ्काराणि निर्दोषाण्य् [[आहु.|आहुः]] काव्यं मनीषिणः ॥
+
+**Chapter 2:** This deals with the definitions of various types of poets [[clas- sifed|classified]] under different varieties according to their tastes in Literary Compositions. The author has classified them into seven types as १. रौचिकः, २. वाचिकः, ३. आर्थः, ४. शिल्पिकः, ५. मार्दवानुगः, ६. विवेकी, ७. भूषणार्थी.  
+Then he treats of words and their connotation according to the context, thereby explaining the three Vṛttis ([[qua:|वृत्तयः]]) and Śaktigrāhakas. This subject has been dealt with in later texts like the Kāvyaprakāśa, Sāhitya Darpaṇa and Rasagaṅgādhara and in texts prior to his period such as the Vākyapadīya of Bhartṛhari.
+
+**Chapter 3:** Amṛtānanda treats in this chapter of Rasa and Bhāva and their varieties following his predecessors and explains that the Sthāyī Bhāvas develop into Rasas just as butter melts and takes the form of ghee, a very practical example. He has not attached any importance to Rasa and [[Pviii]] has included it in Alaṅkāra like his predecessors Bhāmaha and Daṇḍin. He dealt with all the varieties of Rasa, giving illustrations and admits the theory that Rasa resides or rests in spectators alone. The former writers on Rasa viewed it to be produced by Nāṭya and thereby to Dramatic compositions only. Our author following Rudraṭa and Rudrabhaṭṭa holds that Rasa is produced by other poetic compositions also and quotes the following in support of his view:
+
+> [[श्रूयमाण|श्रूयमाण-]]भावाद्यैः काव्येषु रस-सम्भवः ।  
+> [[श्यमानः|दृश्यमानः]] सदस्यानां नाटकेषु रसोदयः ॥  
+> *(Page 9, Alaṅkāra Saṅgraha)*
+
+Ānandavardhana who upholds the Dhvani theory includes Rasa in Dhvani and refutes the theory of Bhāmaha and [[Daudin|Daṇḍin]]. Our author nowhere mentions in the text about Dhvani, a [[predominent|predominant]] factor in poetics, by which it is suggested that he might have survived in the pre-Dhvani period, or if in the Dhvani period, it must be before it had taken a strong footing.
+
+**Chapter 4:** This chapter deals with the types of heroes, heroines and their qualities. Certain portions are taken verbatim from ancient texts for the purpose. While giving examples, our author very often quotes stanzas from Amarukam, wherever possible and from many other works, exhibiting his vast study of various texts of great authors. Much of the portion of Daśarūpaka has been adopted with slight modifications in this Chapter.
+
+**Chapter 5:** Our author deals with Rītis and Alaṅkāras in this chapter. Following Vāmana, Amṛtānanda holds that the soul of poetry is Rīti, and explains the ten [[gupas (:)|guṇas]] which constitute the four Rītis. Vāmana's predecessors have stated only two Rītis while [[Vāmaṇa|Vāmana]] introduced one more, the Pāñcālī. Rudraṭa introduced Lāṭī and numbered the Rītis as four. Amṛtānanda admits the view of Rudraṭa and expresses four Rītis only. Bhoja enumerates six Rītis, adding Avantī and Māgadhī to the four of Rudraṭa.
+
+[[Pix]] Our author then deals with Alaṅkāras relating to the [[Kayyas|Kāvyas]] of the Śravya type. Following Daṇḍin he quotes all the 35 Alaṅkāras and adds 8 more Pramāṇālaṅkāras, namely, प्रत्यक्षानुमान-शब्दोपमानार्थापत्त्य्-अभावासम्भवैतिह्याः. Regarding the text of this chapter, he quoted some definitions and examples from Daṇḍin. He has quoted as examples [[stauzas|stanzas]] from various texts of eminent poets.
+
+**Chapter 6:** This chapter mainly deals with the Doṣas. Our author mentions 15 Padadoṣas, 23 Vākyadoṣas, and 22 Arthadoṣas. He has furnished a list of Poetical conventions and some exceptions to the above doṣas in a very simple manner. He has in this chapter paid keen attention to pointing out the doṣas in detail. Viśvanātha has given a few more doṣas in his Sāhitya Darpaṇa. Most of the examples given for these doṣas in Kāvya Prakāśa of Mammaṭa agree with those of our author.
+
+**Chapter 7:** Amṛtānanda deals with Dramaturgy in this chapter. There is not much difference in the text of this chapter and that of the Daśarūpaka. Our author seems to have copied the text of the Daśarūpaka to some extent with slight modifications here and there, giving examples of his own or from texts of other authors. He also quotes some examples from texts now no longer extant, which reveal his scholarship.
+
+**Chapter 8:** This chapter deals with Vṛttis such as Kaiśikī etc., which are more prominent in dramas as Rasa is better felt in them than in Śravya Kāvyas. It is only with such view that Amṛtānanda included Rasa in Alaṅkāras such as Preyas, Ūrjasvī, and Rasavat, following the footsteps of Bhāmaha and [[Dapdin|Daṇḍin]]. In this chapter he mentions the place of each Vṛtti in the various types of Dramatic compositions. He has copied the matter from Daśarūpaka (the latter portion of the second prakāśa).
+
+**Chapter 9:** Our author deals with the varieties of Dramatic compositions, [[Ripakas|Rūpakas]] and [[Uparipakas|Uparūpakas]], in this [[Px]] chapter. Bharata in his Nāṭya Śāstra mentioned ten types of Rūpakas and fourteen types of Uparūpakas. Kohala is said to have stated twenty and Śāradātanaya named ten Rūpakas and twenty Uparūpakas. Viśvanātha quoted ten Rūpakas and eighteen Uparūpakas, and Agnipurāṇa specified twenty-seven, while Bhoja acknowledges twenty-four. Amṛtānanda mentions twenty-six varieties in all like Dattila who also mentioned the same number. [[Amitananda|Amṛtānanda]] copies Daśarūpaka for the definitions of all the ten Rūpakas and for the rest he might have sought help from other texts wherefrom Bhāvaprakāśa and Nāṭyadarpaṇa obtained the matter. Some stanzas relating to [[Puivaranga|Pūrvaraṅga]] and its elements, he has copied from Nāṭyaśāstra of Bharata, with slight verbal changes and has modified them into an easy understandable style.
+
+**Chapter 10:** This chapter deals entirely with Nāṭyālaṅkāras. Whereas Bharata mentioned thirty-six in the 16th chapter of his Nāṭyaśāstra, Śāradātanaya mentioned the Alaṅkāras as sixty-four out of which only fifty-four were defined. Viśvanātha in his Sāhityadarpaṇa named only thirty-three. The source wherefrom [[Amṛtānavda|Amṛtānanda]] has taken the matter for his Nāṭyālaṅkāras is not known as the definitions and examples differ in some respects from other texts.
+
+**Chapter 11:** This chapter deals with [[Chatu praband has|Cāṭu-prabandhas]] which are otherwise known as Kṣudra-prabandhas. Here Kṣudra does not mean low or mean, but little. Kāvyas, the themes of which are small or short, mainly devoted to the praise of a King or a deity, are meant by the term. The source from which our author has gathered matter is not known. Much of the text in this chapter is missing. In this the definition of Udāharaṇa, one of the Kṣudra-prabandhas, is dealt with, and the names of some more belonging to this category were also given. Works like Nāgabhūpālīyam have a chapter on these Kṣudra-prabandhas, but the treatment appears to be different.
+
+### The Present Edition
+
+The present edition of Alaṅkārasaṅgraha is based on the following manuscripts:
+
+1. A transcript found in the Library of the S. V. O. Institute, Tirupati, bearing the No. 6280.
+2. A palm-leaf manuscript in the Library of S. V. O. I., bearing the No. 6094.
+3. Two transcripts of the Madras Government Oriental Manuscripts Library.
+
+Most of the readings of the two manuscripts of the Madras Govt. [[Orienta|Oriental]] Manuscripts Library have been entered in the transcript of the S. V. O. Institute, bearing the No. 6280. This transcript appears to possess almost all the readings of the various manuscripts available at Madras.
+
+While marking the different readings of the text, the readings of the Palm-leaf manuscript are designated as A, and the other readings are of the transcript 6280.
+
+In editing this work the printed copy of Alaṅkārasaṅgraha containing the first five chapters published at Calcutta could not be made use of, as it was not available. The Adyar Library commenced its publication through its Journal the *Brahma Vidyā*, just at the time when our book was reaching the end in printing, and as such, we regret very much that we could not make use of it for the present edition.
+
+I take this opportunity to thank the Reader in Sanskrit Sri Manavalli Ramakrishna Kavi M.A. and our esteemed Director Sri P. V. Ramanujaswami, M.A. for helping me by their valuable suggestions, and the Devasthanam authorities for sanctioning the publication of the same.
+
+P. Balakrishnamurti
+
+## [[अलङ्कारसङ्गहस्य|अलङ्कार-सङ्ग्रहस्य]] विषयानुक्रमणिका
+
+### प्रथम-परिच्छेदे
+
+- मङ्गलाचरणम्
+- उपोद्घातः
+- काव्य-लक्षणम्
+- छन्दो-विषयः
+- वर्ण-फल-विचारः
+- गण-फल-विचारः
+- कविः, सप्त-कवि-भेदाः
+- कवित्व-निदानम्
+
+### द्वितीय-परिच्छेदे
+
+- वाक्यार्थ-विषयः
+- शक्ति-ग्राहकाः (अर्थ-निर्णायकाः)
+
+### तृतीय-परिच्छेदे
+
+- ज्ञानोदय-क्रमः
+- रस-स्वरूपम्
+- स्थायी-भावाः
+- रस-भेदाः उत्पत्तिश् च
+- विभावादि-भावाः
+- चक्षुः-प्रीतिः, मनः-सक्तिः, [[सुङ्कल्पः|सङ्कल्पः]], जागरः, तनुता, विषय-द्वेषः, त्रपा-नाशः, मोहः, मूर्छा, मृतिः
+- हास्य-रस-विषयः, करुण-रस-विषयः, रौद्र-रस-विषयः, वीर-रस-विषयः, भयानक-रस-विषयः, बीभत्स-रस-विषयः, अद्भुत-रस-विषयः, शान्त-रस-विषयः
+- रसानां वर्णाः, अधिष्ठान-देवताश् च
+- रसाद् रसान्तरोत्पत्तिः
+- वैरि-रसाः
+
+### चतुर्थ-परिच्छेदे
+
+- नेतृ-साधारण-गुणाः, नेतृ-भेदाः
+- विभाव-भेदः, अनुभावाः, सात्त्विक-भावाः, [[व्यमिचरिभावा:|व्यभिचारि-भावाः]], रसाश्रयः
+- [[खारविभावादयः|शृङ्गार-विभावादयः]], [[वारद्वैविध्यम्|शृङ्गार-द्वैविध्यम्]], [[सम्भोगश्वारः|सम्भोग-शृङ्गारः]], [[विप्रलम्भश्वारः|विप्रलम्भ-शृङ्गारः]]
+- [[कामदृशाः|काम-दशाः]]
+- धीरोदात्तः, [[धोरललितः|धीर-ललितः]], धीर-शान्तः, धीरोद्धतः
+- [[खारनायकाः|शृङ्गार-नायकाः]] — दक्षिणः, शठः, [[TE:|धृष्टः]], अनुकूलः
+- नेतृ-सहायकाः — पीठ-मर्दः, विटः, विदूषकः
+- प्रति-नायकः
+- सात्त्विका नायक-गुणाः — शोभा, विलासः, माधुर्यम्, गाम्भीर्यम्, स्थैर्यम्, तेजः, ललितम्, औदार्यम्
+- नायिका-भेदाः — स्वीया, अन्या, कन्या, साधारणा
+- स्वीया-भेदाः — मुग्धा, मध्या, प्रगल्भा
+- मध्या-भेदाः — धीरा (मध्या), धीराधीरा (मध्या), अधीरा (मध्या), मध्यायाः षड्-विधत्वम्
+- प्रगल्भा-भेदाः — प्रगल्भ-धीरा, प्रगल्भ-धीराधीरा, प्रगल्भा अधीरा, प्रगल्भायाः षड्-विधत्वम्
+- अष्ट-विध-नायिकाः — स्वाधीन-पतिका, वासक-सज्जिका, कलहान्तरिता, विप्रलब्धा, प्रोषित-भर्तृका, विरहोत्कण्ठिता, खण्डिता, अभिसारिका
+- नायिका-सहायिन्यः
+- नायिकालङ्काराः — शरीरजा अलङ्काराः (सत्त्व-लक्षणम्, भावः, हावः, हेला), सप्तालङ्कृतयः (अयत्नजाः — शोभा, कान्तिः, दीप्तिः, माधुर्यम्, प्रागल्भ्यम्, औदार्यम्, धैर्यम्), स्वाभाविकालङ्काराः (लीला, विलासः, विच्छित्तिः, विभ्रमः, [[किलिकिश्चितम्|किल-किञ्चितम्]], मोहायितम्, कुट्टमितम्, बिब्बोकः, ललितम्, [[निहृतम्|विहृतम्]])
+
+### पञ्चम-परिच्छेदे
+
+- रीतिः तद्-भेदाश् च — वैदर्भी रीतिः, गौडी रीतिः, पाञ्चाली रीतिः, लाटी रीतिः
+- काव्य-गुणाः — श्लेषः, प्रसादः, समता, माधुर्यम्, सुकुमारता, अर्थ-व्यक्तिः, उदारता, ओजः, कान्तिः, समाधिः, गुण-योजना
+- अर्थालङ्काराः — स्वभावोक्तिः, उपमा, रूपकम्, दीपकम्, आवृत्तिः, आक्षेपः, विभावना, समासोक्तिः, अतिशयोक्तिः, उत्प्रेक्षा, हेतुः, सूक्ष्मः, लेशः (लवः), क्रमः, प्रेयः, रसवत्, ऊर्जस्वी, पर्यायोक्तम्, समाहितम्, उदात्तम्, अपह्नुतिः, श्लिष्टम्, विशेषोक्तिः, तुल्य-योगिता, विरोधः, अप्रस्तुत-स्तुतिः, ब्याज-स्तुतिः, निदर्शनम्, अर्थान्तर-न्यासः, [[यतिरेकः|व्यतिरेकः]], [[सहोतिः|सहोक्तिः]], [[परिष्टत्तिः|परिवृत्तिः]], आशीः, वक्रोक्तिः, [[सकुरः|सङ्करः]]
+- प्रमाणालङ्काराः — प्रत्यक्षम्, तद्-भेदौ (सविकल्पकम्, निर्विकल्पकम्), प्रत्यक्षालङ्कारः, अनुमानम् तद्-भेदौ, आगमः, उपमानम्, उपमान-द्वैविध्यम्, अर्थापत्तिः, अभावः (अभाव-भेदाः), सम्भवः, ऐतिह्यम्
+
+### षष्ठ-परिच्छेदे
+
+- श्रुति-कष्टादि-दोषाः — श्रुति-कटुः, असमर्थम्, च्युत-संस्कृति, अवाचकम्, निरर्थकम्, अप्रयुक्तम्, अश्लीलम् (तद्-भेदाः), प्रसिद्धि-हतम्, ग्राम्यम्, नेयार्थम्, अनुचितार्थम्, अक्रमम्, [[अभतपदार्थम्|अमत-पदार्थम्]], सन्दिग्धम्, क्लिष्टम्, अप्रस्तुतार्थम्, विरुद्ध-मति-कृत्, अप्रतीतम्
+- पदैक-देश-दोषाः — श्रुति-कटु, निरर्थकम्
+- वाक्य-दोषाः — प्रतिकूल-वर्णम्, उपहत-लुप्त-विसर्गम्, विसन्धि, हत-वृत्तम्, न्यून-पदम्, अधिक-पदम्, कथित-पदम्, [[पतत्प्रवर्षम्|पतत्-प्रकर्षम्]], समाप्त-पुनरात्तम्, अर्थान्तरैक-वाचकम्, अभवन्-मत-योगम्, अनभिहित-वाच्यम्, अस्थान-स्थ-पदम्, अस्थान-स्थ-समासम्, सङ्कीर्णम्, गर्भितम्, [[भमप्रक्रमभू|भग्न-प्रक्रमम्]], रस-च्युतम्, अविमृष्ट-विधेयांशम्, अपार्थः, कष्टः, अवाचकम्
+- अर्थ-दोषाः — [[अलम्|अश्लीलम्]] (जुगुप्सा), [[व्याहृतः|व्याहतः]], पुनरुक्तः, दुष्क्रमः, [[माम्यः|ग्राम्यः]], अमङ्गलम्, सन्दिग्धः, निर्हेतुः, प्रसिद्धि-विरुद्धः, विद्या-विरुद्धः, [[म्यर्थीकृतः|व्यर्थी-कृतः]], स-नियमः, अनियमः, विशेषे अविशेषः, अविशेषे विशेषः, साकाङ्क्षः, उक्ति-विरुद्धः, त्यक्त-पुनः-स्वीकृतः, अश्लील-विध्य्-अनुवाद-निवृत्तः, सह-चर-भिन्नम्
+- दोषाणां गुणत्वम् — श्रुति-कटु-क्लिष्टासमर्थ-नेयार्थावाचकानां गुणत्वम्, निरर्थकस्य गुणत्वम्, अश्लीलस्य गुणत्वम्, सन्दिग्धस्य गुणत्वम्, अप्रतीतस्य गुणत्वम्, पुनरुक्तस्य गुणत्वम्, न्यून-पदस्य गुणत्वम्, अधिक-पदस्य गुणत्वम्, कथित-पदस्य गुणत्वम्, गर्भितस्य गुणत्वम्, प्रसिद्धि-विरुद्धस्य गुणत्वम्, निर्हेतोर् गुणत्वम्
+- कवि-समयानि
+- रस-दोषाः — आभासत्वम्, रस-भावानां [[खशब्दमहणम्|स्व-शब्द-ग्रहणम्]], कष्ट-कल्पना, अनुभाव-विभावयोः व्यक्तिः, प्रतिकूल-ग्रहः, दीप्त्य्-आदि-विषमः
+
+### सप्तम-परिच्छेदे
+
+- वस्तु-विषयः
+- बीजाद्य्-अर्थ-प्रकृतयः — बीजम्, बिन्दुः, पताका (पताका-स्थानकम्), प्रकरी, कार्यम्
+- अवस्थाः — आरम्भः, प्रयत्नः, प्राप्त्याशा, नियताप्तिः, फलागमः
+- सन्धि-लक्षणम्, पञ्च सन्धयः
+- मुख-सन्धिः, मुख-सन्ध्यङ्गानि — उपक्षेपः, परिकरः, परिन्यासः, विलोभनम्, युक्तिः, प्राप्तिः, समाधानम्, विधानम्, परिभावः, उद्भेदः, [[मेदः|भेदः]], करणम्
+- प्रति-मुख-सन्धिः, प्रति-मुख-सन्ध्यङ्गानि — विलासः, परिसर्पः, विधूतम्, [[श्रमः|शमः]], नर्म, नर्म-द्युतिः, प्रगमः, निरोधः, पर्युपासनम्, पुष्पम्, [[वजम्|वज्रम्]], उपन्यासः, वर्ण-संहारणम्
+- गर्भ-सन्धिः, गर्भ-सन्ध्यङ्गानि — अभूताहरणम्, मार्गः, रूपम्, उदाहरणम्, क्रमः, सङ्ग्रहः, अनुमानम्, तोटकम्, अधि-बलम्, संभ्रमः, आक्षेपः
+- [[भवमर्शसन्धिः|अवमर्श-सन्धिः]], अवमर्शाङ्गानि — अपवादः, संफेटः, विद्रवः, द्रवः, शक्तिः, [[युतिः|द्युतिः]], प्रसङ्गः, छलनम्, व्यवसायः, निरोधनम्, प्ररोचना, विचलनम्, आदानम्
+- [[निर्वहणसन्थिः|निर्वहण-सन्धिः]], निर्वहणानि — सन्धिः, विबोधः, [[प्रथनम्|ग्रथनम्]], निर्णयः, परिभाषणम्, प्रसादः, आनन्दः, समयः, कृतिः, भाषणम्, [[उपगुंभनम्|उपगूहनम्]], पूर्व-भावः, संहारः, प्रशस्तिः
+- [[अज्ञानां प्रयोजनानि|अङ्गानां प्रयोजनानि]]
+- अर्थोपक्षेपकानि — विष्कम्भः (विष्कम्भ-द्वैविध्यम्), चूलिका, [[भहास्यम्|अङ्कास्यम्]], अङ्कावतारः, प्रवेशकः
+- श्राव्य-वस्तु-त्रैविध्यम् — सर्व-श्राव्यम्, अश्राव्यम्, नियत-श्राव्यम् (जनान्तिकम्, अपवारितम्, आकाश-भाषितम्)
+
+### अष्टम-परिच्छेदे
+
+- वृत्तिः तद्-भेदाश् च — भारती वृत्तिः (भारती-वृत्त्य्-अङ्गानि), सात्त्वती वृत्तिः (सात्त्वत्य्-अङ्गानि), आरभटी वृत्तिः (आरभट्य्-अङ्गानि — संक्षिप्तिः, संफेटः, वस्तूत्थापनकम्, अवपातनम्), कैशिकी वृत्तिः (कैशिक्य्-अङ्गानि — नर्म, तत्-त्रैविध्यम्, नर्म-स्फुञ्जः / नर्म-सन्दः, नर्म-स्फोटः, नर्म-गर्भः)
+- वृत्ति-नियमः
+
+### नवम-परिच्छेदे
+
+- नाट्य-प्रशंसा, रूपक-विषयः, रूपकस्य भेदाः, उपरूपकाणां भेदाः
+- नाटकस्य प्रथम-प्रतिपादने हेतुः
+- पूर्व-रङ्ग-स्वरूपम्, नान्द्या आवश्यकता, नान्दी-स्वरूपम्, नान्द्य्-अनन्तर-कर्तव्यता
+- प्ररोचना, आमुखम्, आमुख-भेदाः, आमुख-संख्या — संलापकः, कथोद्धातः, उत्थापकः, प्रवृत्तकम्, सङ्घात्यः, प्रयोगातिशयः, परिवर्तकः, वीथ्य्-अङ्गानि
+- सूत्र-धार-निर्गमनम्
+- नाटक-रचना-परिपाटी — नाटकादीनां संज्ञा, प्रकरणादि-संज्ञा, नाटिकादीनां संज्ञा, नाटकेति-वृत्त-स्वरूपम्, नायकस्य रसानुचितं त्याज्यम्, अङ्क-लक्षण-सन्धि-विभागाः, विष्कम्भकादि-प्रयोगः, अनुलक्षणम्, अङ्गि-रस-पोषणम्, संस्कृतादि-पाठ्य-नियमः, आमन्त्रण-प्रकारः, वस्तु-विच्छेदन-निषेधः, रस-तिरोधान-निषेधः, वीर-शृङ्गारयोर् अन्यतर-रसाश्रयणम्, प्रत्यक्षाप्रदर्शनीयानि, नायक-वध-सूचन-निषेधः, आवश्यकं न त्याज्यम्, अङ्के पात्र-संख्या, निर्गमश् च, नाटके अङ्क-संख्या, प्रकरणे वस्तु-नायकौ, प्रकरण-नायिका
+- भाण-लक्षणम्, लास्याङ्गानि — गेय-पदम्, स्थित-पाठ्यम्, आसीनम्, पुष्प-गन्धिका, प्रच्छेदकः, त्रि-गूढम्, सैन्धवम्, द्वि-गूढम्, उत्तमोत्तमकम्, उक्त-प्रत्युक्तकम्
+- प्रहसन-लक्षणम् — शुद्ध-प्रहसनम्, विकृत-प्रहसनम्, संकीर्ण-प्रहसनम्, प्रहसने रसः
+- डिम-लक्षणम्, व्यायोग-लक्षणम्, समवकार-लक्षणम्
+- वीथी-लक्षणम्, वीथ्य्-अङ्गानि — उद्घात्यम्, अवलगितम्, प्रपञ्चः, त्रि-गतम्, छलम्, वाक्-केलिः, अधि-बलम्, गण्डम् (गण्ड-भेदाः — प्रतिहार-गण्डः, रहो-गण्डः, हर्ष-गण्डः, प्रतिभा-गण्डः, व्याहृत-गण्डः), अवस्यन्दितम्, नालिका, असत्-प्रलापः, व्याहारः, मृदवः
+- उत्सृष्टिकाङ्क-लक्षणम्, ईहामृग-लक्षणम्, नाटिका-लक्षणम्, सट्टकम्, त्रोटकम्, [[प्रेणम्|प्रेङ्खणम्]], गोष्ठी, भाणिका, संलापकः, प्रस्थानम्, काव्यम्, हल्लीशकम्, रासकम्, श्री-गदितम्, लासिका, दुर्मल्ली, नाट्य-रासकम्, उल्लाप्यम्
+
+### दशम-परिच्छेदे
+
+- नाट्यालङ्काराः — सिद्धिः, प्राप्तिः, विचारः, अनुनयः, उद्दिष्टम्, दाक्षिण्यम्, प्रसिद्धिः, गर्हणम्, पश्चात्तापः, स्पृहा, क्षोभः, आक्रन्दः, परिहारः, नीतिः, उत्तेजनम्, शोभा, अभिमानः, संशयः, तुल्य-तर्कः, अक्षमा, अध्यवसायः, अतिशयः, गुण-कीर्तनम्, पृच्छा, विमर्शः, युक्तिः, प्रोत्साहनम्, साहाय्यम्, निवेदनम्, अभिज्ञानम्
+
+### एकादश-परिच्छेदे
+
+- चाटु-प्रबन्धाः — मुक्तकम्, द्विकम्, त्रिकम्, पञ्चकम्, अष्टकम्, नवकम्, गज-माला, रत्न-माला, नामावळी, इन्दु-कला, तारावळी, त्रिंशिका, पञ्चाशिका, शतकम्, अष्टोत्तर-शतम्
+- उदाहरण-लक्षणम् — विभक्त्य्-अधिष्ठात्र्यः, कल्याणी, उत्फुल्लकवती, भोगावली, वृत्त-गन्धि, गुणावली, रगला, चक्र-वालः, त्याग-घोषणम्, चतुर्-भद्रम्
+
+## अलङ्कारसङ्ग्रहः
+
 [[अलङ्कारसङ्ग्रहः	Source: [EB](https://www.ebharatisampat.in/read_chapter.php?bookid=MjYwODgzMTUxNjA2MTUy)]]
 
 \[
