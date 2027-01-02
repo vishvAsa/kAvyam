@@ -65,4 +65,17 @@ Tags: Subhashita, Subhashitaniivi, Vedantadeshika, G S S Murthy
 ಸುಭಾಷಿತಗಳ ಗಂಟು ಸುಭಾಷಿತನೀವೀ. ಈ ಕಿರುಕಾವ್ಯವನ್ನು ನಿಗಮಾನ್ತದೇಶಿಕರು ರಾಜಮಹೇಂದ್ರಿಯ ರಾಜನಾದ ಶಿಂಗ ಭೂಪಾಲನಿಗೆ ಅವನು ದೇಶಿಕರಬಳಿ ಕಳುಹಿಸಿಕೊಟ್ಟ ವೈಷ್ಣವರಜೊತೆಯಲ್ಲಿ ಕಳುಹಿಸಿಕೊಟ್ಟರೆಂದು ವ್ಯಾಖ್ಯಾನಕಾರರು ಬರೆದಿದ್ದಾರೆ. ಈ ಕಾವ್ಯದಲ್ಲಿ ಹನ್ನೆರಡು ಪದ್ಧತಿಗಳು ಇವೆ. ಪದ್ಧತಿಯೆಂದರೆ ಮಾರ್ಗ ಅಥವಾ ಸಾಲು ಎಂದು. ಸಂಸ್ಕೃತಕೃತಿಗಳಲ್ಲಿ ಅಧ್ಯಾಯಗಳನ್ನು ಪದ್ಧತಿಯೆಂದು ಕರೆಯುವುದುಂಟು. ಪ್ರತಿ ಪದ್ಧತಿಯಲ್ಲೂ ಹನ್ನೆರಡು ಶ್ಲೋಕಗಳಿವೆ. ಒಟ್ಟು ಈ ಕಿರು ಕಾವ್ಯದಲ್ಲಿ ೧೪೪ ಶ್ಲೋಕಗಳು ಮಾತ್ರ. ಕಾವ್ಯದ ಎಲ್ಲ ಶ್ಲೋಕಗಳೂ ನೀತಿಬೊಧಕಗಳೇ. ಮೊದಲು ಐದು ಪದ್ಧತಿಗಳಲ್ಲಿ ದುರ್ವೃತ್ತಿ ದುರ್ಗುಣಗಳನ್ನು ವಿವರಿಸಲಾಗಿದೆ. ಉಳಿದ ಏಳು ಪದ್ಧತಿಗಳು ಸದ್ವೃತ್ತಿ ಸುಗುಣಗಳ ಪ್ರಶಂಸೆಗೆ ಮೀಸಲು.
 </details>
 
+<details><summary>सुभाषितनीवि - विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
+Subhashitanivi Of Shriman Vedanta Desika; 1908 ([Pramāṇa (`in.darsana.visistadvaita.vadakalai.desika-stotra.subhasitanivi`)](https://indike.org/pramana/in.darsana.visistadvaita.vadakalai.desika-stotra.subhasitanivi), Scan of a printed edition hosted by the Internet Archive (archive.org); the ancient text is in the public domain; the edition's own matter (introduction, notes) may be under copyright — shown with attribution).
+</details>
+
+<details><summary>रत्नपेटिका - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+Subhashitnivi Of Vedant Deshik With Ratna Peti Explanation By Shrinivas Suri 1908 Vani Vilas Press; ed. M. T. Narasimha Aiyangar; Sri Vani Vilas Press; 1908 ([Pramāṇa (`in.darsana.visistadvaita.vadakalai.desika-stotra.subhasitanivi!ratnapetika`)](https://indike.org/pramana/in.darsana.visistadvaita.vadakalai.desika-stotra.subhasitanivi!ratnapetika), Scan of a printed edition hosted by the Internet Archive (archive.org); the ancient text is in the public domain; the edition's own matter (introduction, notes) may be under copyright — shown with attribution).
+</details>
+
+<details><summary>सुभाषितनीवीटीका - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+Subhashitanivi Of Shriman Vedanta Desika; 1908 ([Pramāṇa (`in.darsana.visistadvaita.vadakalai.desika-stotra.subhasitanivi!subhasitanivitika`)](https://indike.org/pramana/in.darsana.visistadvaita.vadakalai.desika-stotra.subhasitanivi!subhasitanivitika), Scan of a printed edition hosted by the Internet Archive (archive.org); the ancient text is in the public domain; the edition's own matter (introduction, notes) may be under copyright — shown with attribution).
+</details>
